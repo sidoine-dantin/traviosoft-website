@@ -140,5 +140,31 @@ export const home: SiteContent['home'] = {
     { k: 'For', v: 'Tailor-made agencies and DMCs' },
     { k: 'Data', v: 'A private space per agency, hosted in the EU' },
     { k: 'Languages', v: 'Documents in Spanish, Catalan, English, French and Italian' }
-  ]
+  ],
+  docs: {
+      "title": "Every document of the trip",
+      "lead": "Each one is made from the quote and carries your logo, so the amounts match up to the final invoice.",
+      "aria": "The documents of the Andalucía trip: travel proposal, deposit email, deposit invoice, hotel booking request, guide’s service sheet and final invoice.",
+      "quote": "Travel proposal",
+      "payKind": "Email",
+      "payTitle": "Deposit for your trip",
+      "payDue": "Due by 3 February 2027",
+      "payButton": "Pay online",
+      "depositInvoice": "Deposit invoice",
+      "depositLine": "Deposit received",
+      "paid": "Paid",
+      "bookingKind": "Booking request",
+      "bookingTitle": "Hotel in Seville old town",
+      "bookingDates": "3 to 6 May 2027 · 3 nights",
+      "bookingRoom": "1 double room · 2 adults",
+      "confirmed": "Confirmed",
+      "sheetKind": "Service sheet",
+      "sheetTitle": "Mosque-Cathedral of Córdoba",
+      "sheetWhen": "Tuesday 4 May · 9:30",
+      "sheetMeet": "Meeting point: Puerta del Perdón",
+      "sheetPax": "2 travellers",
+      "finalInvoice": "Final invoice",
+      "tripTotal": "Trip total",
+      "balanceDue": "To pay"
+  }
 };

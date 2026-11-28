@@ -861,3 +861,54 @@ html.motion .facts.in > div { opacity: 1; translate: 0 0; }
   .lead-video.wide { display: none; }
   .lead-video.phone { display: block; }
 }
+
+/* ---------- home: the fan of documents of one trip (DocFan) ----------
+   Sizes are in container units so the fan keeps its shape at every width; under 860 px it shows
+   three documents (proposal, booking request, final invoice) large enough to read. */
+.docs-lead { font-size: 18px; margin-top: 16px; max-width: 46ch; }
+.fan { container-type: inline-size; position: relative; margin-top: 56px; border-radius: var(--radius); background: var(--deep); overflow: hidden; aspect-ratio: 100 / 40; }
+.fan::before { content: ""; position: absolute; width: 62cqw; aspect-ratio: 1; border-radius: 50%; background: var(--green); opacity: .6; right: -16cqw; bottom: -34cqw; }
+.fan-slot { position: absolute; top: 7.5cqw; left: calc(5cqw + var(--i) * 14.8cqw); width: 17.8cqw; z-index: var(--z); transform-origin: 50% 140%; transform: translateY(var(--y)) rotate(var(--r)); }
+.fan-slot:hover { z-index: 20; }
+.doc { position: relative; background: var(--white); color: var(--ink); border-radius: 1.1cqw; padding: 1.4cqw 1.4cqw 1.6cqw; min-height: 21cqw; font-size: 1.02cqw; line-height: 1.35;
+  box-shadow: 0 .1cqw .2cqw rgba(1, 30, 22, .18), 0 1.4cqw 3cqw -.8cqw rgba(1, 22, 16, .55); transition: box-shadow 200ms var(--ease-enter); }
+.fan-slot:hover .doc { box-shadow: 0 .1cqw .2cqw rgba(1, 30, 22, .2), 0 2.2cqw 4.4cqw -.8cqw rgba(1, 22, 16, .7); }
+.doc p { margin: 0; }
+/* the document's name, on a tab on top of it */
+.df-to { position: absolute; bottom: 100%; left: 1.3cqw; padding: .45em .9em .4em; border-radius: .7cqw .7cqw 0 0; background: var(--tint); color: var(--deep); font-weight: 650; font-size: .92em; white-space: nowrap; }
+.df-head { display: flex; align-items: center; gap: .6em; color: var(--muted); font-size: .9em; margin-bottom: 1.5cqw !important; }
+.df-ag { display: inline-flex; align-items: center; gap: .5em; font-weight: 700; color: var(--deep); white-space: nowrap; }
+.df-ag b { width: 1.5cqw; height: 1.5cqw; border-radius: .4cqw; background: var(--deep); }
+.doc h3 { font-family: var(--display); font-weight: 700; font-size: 1.5em; line-height: 1.12; margin: 0 0 .45em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.df-sub { color: var(--muted); margin-top: .25em !important; }
+.df-money { font-family: var(--figure); font-weight: 700; font-size: 1.3em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.df-money small { font-family: var(--body); font-size: .62em; font-weight: 600; color: var(--muted); }
+.df-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: .6em; margin-top: 2.4cqw !important; }
+.df-foot > span:first-child { display: grid; font-weight: 650; }
+.df-foot small { color: var(--muted); font-weight: 500; font-size: .85em; }
+.df-big { margin-top: 1.2cqw !important; color: var(--green); }
+.df-big .df-money { font-size: 2.5em; letter-spacing: -.02em; }
+.df-btn { display: inline-block; margin-top: 1.2cqw !important; background: var(--green); color: var(--white); border-radius: 999px; padding: .7em 1.2em; font-weight: 650; text-box-trim: trim-both; text-box-edge: cap alphabetic; }
+.df-row { display: flex; justify-content: space-between; align-items: baseline; gap: .6em; padding: .5em .7em; margin-top: .3em !important; }
+.df-row .df-money { font-size: 1.15em; }
+.df-due { background: var(--tint); border-radius: .6cqw; font-weight: 700; }
+.df-status { display: inline-flex; align-items: center; gap: .45em; margin-top: 1.6cqw !important; color: var(--green); font-weight: 650; }
+.df-status i { width: .7em; height: .7em; border-radius: 50%; background: var(--green); }
+@container (max-width: 900px) {
+  .fan-slot { display: none; width: 50cqw; top: 15cqw; transform-origin: 50% 50%; }
+  .fan-slot:nth-child(1), .fan-slot:nth-child(4), .fan-slot:nth-child(6) { display: block; }
+  .fan-slot:nth-child(1) { left: 5cqw; --r: -5deg; --y: 3cqw; --z: 1; }
+  .fan-slot:nth-child(4) { left: 25cqw; --r: 0deg; --y: 0cqw; --z: 2; }
+  .fan-slot:nth-child(6) { left: 45cqw; --r: 5deg; --y: 3cqw; --z: 3; }
+  .doc { font-size: 2.75cqw; border-radius: 3cqw; padding: 3.4cqw; min-height: 56cqw; }
+  .df-to { left: 3cqw; border-radius: 2cqw 2cqw 0 0; font-size: .8em; }
+  .df-head { margin-bottom: 4cqw !important; }
+  .df-ag b { width: 4cqw; height: 4cqw; border-radius: 1.1cqw; }
+  .df-foot { margin-top: 6cqw !important; }
+  .df-due { border-radius: 1.6cqw; }
+  .df-status { margin-top: 4cqw !important; }
+}
+@media (max-width: 940px) { .fan { aspect-ratio: 100 / 86; margin-top: 40px; } }
+/* the fan opens from one pile, in the order the documents go out */
+html.motion .fan .fan-slot { transform: translate(calc((2.5 - var(--i)) * 14.8cqw), 3cqw) rotate(0deg); transition: transform 450ms var(--ease-enter); transition-delay: calc(var(--i) * 35ms); }
+html.motion .fan.in .fan-slot { transform: translateY(var(--y)) rotate(var(--r)); }

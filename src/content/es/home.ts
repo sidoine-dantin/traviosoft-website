@@ -140,5 +140,31 @@ export const home: SiteContent['home'] = {
     { k: 'Para', v: 'Agencias a medida y DMC' },
     { k: 'Datos', v: 'Un espacio privado por agencia, alojado en la UE' },
     { k: 'Idiomas', v: 'Documentos en español, catalán, inglés, francés e italiano' }
-  ]
+  ],
+  docs: {
+      "title": "Todos los documentos del viaje",
+      "lead": "Cada uno sale del presupuesto y lleva tu logo, así que los importes coinciden hasta la factura final.",
+      "aria": "Los documentos del viaje por Andalucía: propuesta de viaje, email de la señal, factura de señal, solicitud de reserva al hotel, bono de servicio del guía y factura final.",
+      "quote": "Propuesta de viaje",
+      "payKind": "Email",
+      "payTitle": "Señal de tu viaje",
+      "payDue": "Antes del 3 de febrero de 2027",
+      "payButton": "Pagar online",
+      "depositInvoice": "Factura de señal",
+      "depositLine": "Señal recibida",
+      "paid": "Pagada",
+      "bookingKind": "Solicitud de reserva",
+      "bookingTitle": "Hotel en el casco antiguo de Sevilla",
+      "bookingDates": "Del 3 al 6 de mayo de 2027 · 3 noches",
+      "bookingRoom": "1 habitación doble · 2 adultos",
+      "confirmed": "Confirmada",
+      "sheetKind": "Bono de servicio",
+      "sheetTitle": "Mezquita-Catedral de Córdoba",
+      "sheetWhen": "Martes 4 de mayo · 9:30",
+      "sheetMeet": "Punto de encuentro: Puerta del Perdón",
+      "sheetPax": "2 viajeros",
+      "finalInvoice": "Factura final",
+      "tripTotal": "Total del viaje",
+      "balanceDue": "A pagar"
+  }
 };

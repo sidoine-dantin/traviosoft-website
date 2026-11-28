@@ -140,5 +140,31 @@ export const home: SiteContent['home'] = {
     { k: 'Per', v: 'Agenzie su misura e DMC' },
     { k: 'Dati', v: 'Uno spazio privato per agenzia, ospitato nell’UE' },
     { k: 'Lingue', v: 'Documenti in spagnolo, catalano, inglese, francese e italiano' }
-  ]
+  ],
+  docs: {
+      "title": "Tutti i documenti del viaggio",
+      "lead": "Ognuno nasce dal preventivo e porta il tuo logo, così gli importi coincidono fino alla fattura finale.",
+      "aria": "I documenti del viaggio in Andalusia: proposta di viaggio, email dell’acconto, fattura di acconto, richiesta di prenotazione all’hotel, voucher di servizio della guida e fattura finale.",
+      "quote": "Proposta di viaggio",
+      "payKind": "Email",
+      "payTitle": "Acconto del tuo viaggio",
+      "payDue": "Entro il 3 febbraio 2027",
+      "payButton": "Paga online",
+      "depositInvoice": "Fattura di acconto",
+      "depositLine": "Acconto ricevuto",
+      "paid": "Pagata",
+      "bookingKind": "Richiesta di prenotazione",
+      "bookingTitle": "Hotel nel centro storico di Siviglia",
+      "bookingDates": "Dal 3 al 6 maggio 2027 · 3 notti",
+      "bookingRoom": "1 camera doppia · 2 adulti",
+      "confirmed": "Confermata",
+      "sheetKind": "Voucher di servizio",
+      "sheetTitle": "Moschea-Cattedrale di Cordova",
+      "sheetWhen": "Martedì 4 maggio · 9:30",
+      "sheetMeet": "Punto d’incontro: Puerta del Perdón",
+      "sheetPax": "2 viaggiatori",
+      "finalInvoice": "Fattura finale",
+      "tripTotal": "Totale del viaggio",
+      "balanceDue": "Da pagare"
+  }
 };

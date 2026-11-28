@@ -140,5 +140,31 @@ export const home: SiteContent['home'] = {
     { k: 'Para', v: 'Agências à medida e DMC' },
     { k: 'Dados', v: 'Um espaço privado por agência, alojado na UE' },
     { k: 'Línguas', v: 'Documentos em espanhol, catalão, inglês, francês e italiano' }
-  ]
+  ],
+  docs: {
+      "title": "Todos os documentos da viagem",
+      "lead": "Cada um parte do orçamento e tem o seu logótipo, por isso os valores coincidem até à fatura final.",
+      "aria": "Os documentos da viagem pela Andaluzia: proposta de viagem, email do adiantamento, fatura de adiantamento, pedido de reserva ao hotel, voucher de serviço do guia e fatura final.",
+      "quote": "Proposta de viagem",
+      "payKind": "Email",
+      "payTitle": "Adiantamento da sua viagem",
+      "payDue": "Até 3 de fevereiro de 2027",
+      "payButton": "Pagar online",
+      "depositInvoice": "Fatura de adiantamento",
+      "depositLine": "Adiantamento recebido",
+      "paid": "Paga",
+      "bookingKind": "Pedido de reserva",
+      "bookingTitle": "Hotel no centro histórico de Sevilha",
+      "bookingDates": "De 3 a 6 de maio de 2027 · 3 noites",
+      "bookingRoom": "1 quarto duplo · 2 adultos",
+      "confirmed": "Confirmado",
+      "sheetKind": "Voucher de serviço",
+      "sheetTitle": "Mesquita-Catedral de Córdova",
+      "sheetWhen": "Terça-feira, 4 de maio · 9h30",
+      "sheetMeet": "Ponto de encontro: Puerta del Perdón",
+      "sheetPax": "2 viajantes",
+      "finalInvoice": "Fatura final",
+      "tripTotal": "Total da viagem",
+      "balanceDue": "A pagar"
+  }
 };

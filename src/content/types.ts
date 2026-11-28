@@ -299,6 +299,8 @@ export type SiteContent = {
     baTitle: string; beforeTitle: string; beforeScraps: { i: ScrapIcon; t: string }[]; afterTitle: string; afterBody: string;
     priceTitle: string; priceBody: string; priceImport: string; priceFree: string; priceFreeNote: string; extraUserLine: string; coin1: string; coin2: string; coinUsers: string; priceNote: string; priceLink: string;
     facts: { k: string; v: string }[];
+    /** The fan of documents one trip produces (DocFan), between "Before and after" and Pricing. */
+    docs: DocFanText;
   };
   jobs: Record<JobSlug, JobPage>;
   ai: AiText;
@@ -347,4 +349,15 @@ export type SiteContent = {
   };
   articles: Article[];
   glossary: GlossaryTerm[];
+};
+
+/** Words on the fanned documents of the home's sample trip (DocFan). Trip name, travellers, dates and "Total due" come from home.proposal. */
+export type DocFanText = {
+  title: string; lead: string; aria: string;
+  quote: string;
+  payKind: string; payTitle: string; payDue: string; payButton: string;
+  depositInvoice: string; depositLine: string; paid: string;
+  bookingKind: string; bookingTitle: string; bookingDates: string; bookingRoom: string; confirmed: string;
+  sheetKind: string; sheetTitle: string; sheetWhen: string; sheetMeet: string; sheetPax: string;
+  finalInvoice: string; tripTotal: string; balanceDue: string;
 };

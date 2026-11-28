@@ -140,5 +140,31 @@ export const home: SiteContent['home'] = {
     { k: 'Pour', v: 'Agences sur mesure et DMC' },
     { k: 'Données', v: 'Un espace privé par agence, hébergé dans l’UE' },
     { k: 'Langues', v: 'Documents en espagnol, catalan, anglais, français et italien' }
-  ]
+  ],
+  docs: {
+      "title": "Tous les documents du voyage",
+      "lead": "Chacun part du devis et porte votre logo, et les montants concordent jusqu’à la facture finale.",
+      "aria": "Les documents du voyage en Andalousie : proposition de voyage, e-mail d’acompte, facture d’acompte, demande de réservation à l’hôtel, fiche de service du guide et facture finale.",
+      "quote": "Proposition de voyage",
+      "payKind": "E-mail",
+      "payTitle": "Acompte de votre voyage",
+      "payDue": "À régler avant le 3 février 2027",
+      "payButton": "Payer en ligne",
+      "depositInvoice": "Facture d’acompte",
+      "depositLine": "Acompte reçu",
+      "paid": "Payée",
+      "bookingKind": "Demande de réservation",
+      "bookingTitle": "Hôtel du centre historique de Séville",
+      "bookingDates": "Du 3 au 6 mai 2027 · 3 nuits",
+      "bookingRoom": "1 chambre double · 2 adultes",
+      "confirmed": "Confirmée",
+      "sheetKind": "Fiche de service",
+      "sheetTitle": "Mosquée-Cathédrale de Cordoue",
+      "sheetWhen": "Mardi 4 mai · 9 h 30",
+      "sheetMeet": "Rendez-vous : Puerta del Perdón",
+      "sheetPax": "2 voyageurs",
+      "finalInvoice": "Facture finale",
+      "tripTotal": "Total du voyage",
+      "balanceDue": "Reste à payer"
+  }
 };
