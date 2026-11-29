@@ -2,7 +2,7 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Logiciel pour agences de voyages sur mesure et DMC',
+  metaTitle: 'Traviosoft · Logiciel pour agences de voyages sur mesure et DMC',
   metaDescription:
     `Demandes, devis avec vos marges, réservations, programmes, paiements et factures au même endroit, pour les agences de voyages sur mesure et les DMC.`,
   title: 'Logiciel pour agences de voyages sur mesure et DMC',

@@ -2,7 +2,7 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Software for tailor-made travel agencies and DMCs',
+  metaTitle: 'Traviosoft · Software for tailor-made travel agencies and DMCs',
   metaDescription:
     `Requests, quotes with your margins, bookings, client itineraries, payments and invoices in one place, for tailor-made travel agencies and DMCs.`,
   title: 'Software for tailor-made travel agencies and DMCs',

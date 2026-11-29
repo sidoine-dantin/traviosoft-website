@@ -2,7 +2,7 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Gestionale per agenzie di viaggio su misura e DMC',
+  metaTitle: 'Traviosoft · Gestionale per agenzie di viaggio su misura e DMC',
   metaDescription:
     `Richieste, preventivi con i tuoi margini, prenotazioni, itinerari, pagamenti e fatture in un unico posto, per agenzie di viaggio su misura e DMC.`,
   title: 'Gestionale per agenzie di viaggio su misura e DMC',
