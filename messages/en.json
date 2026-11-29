@@ -634,7 +634,7 @@
       ]
     },
     "subprocessors": {
-      "intro": "These are the companies that process personal data for us when an agency uses the Traviosoft application. We tell our customers by email at least 30 days before we add or replace one.",
+      "intro": "These are the companies that process personal data for us when an agency uses the Traviosoft application. We tell our customers by email, at the address given in their order form, at least 15 days before we add or replace one.",
       "sections": [
         {
           "heading": "Hosting and storage",

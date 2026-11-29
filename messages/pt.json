@@ -634,7 +634,7 @@
       ]
     },
     "subprocessors": {
-      "intro": "Estas são as empresas que tratam dados pessoais por nossa conta quando uma agência utiliza a aplicação Traviosoft. Avisamos os nossos clientes por email pelo menos 30 dias antes de acrescentar ou substituir uma.",
+      "intro": "Estas são as empresas que tratam dados pessoais por nossa conta quando uma agência utiliza a aplicação Traviosoft. Avisamos os nossos clientes por email, no endereço indicado na sua nota de encomenda, pelo menos 15 dias antes de acrescentar ou substituir uma.",
       "sections": [
         {
           "heading": "Alojamento e armazenamento",

@@ -634,7 +634,7 @@
       ]
     },
     "subprocessors": {
-      "intro": "Voici les entreprises qui traitent des données personnelles pour nous quand une agence utilise l'application Traviosoft. Nous prévenons nos clients par courriel au moins 30 jours avant d'en ajouter ou d'en remplacer une.",
+      "intro": "Voici les entreprises qui traitent des données personnelles pour nous quand une agence utilise l'application Traviosoft. Nous prévenons nos clients par courriel, à l'adresse indiquée dans leur bon de commande, au moins 15 jours avant d'en ajouter ou d'en remplacer une.",
       "sections": [
         {
           "heading": "Hébergement et stockage",
