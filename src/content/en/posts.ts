@@ -355,7 +355,7 @@ const invoicing: Article = {
   lead: 'In a travel agency, the invoice comes at the end of a chain: the quote the client accepts, the deposit and the balance, the costs of each supplier, and then the files the accountant receives. This page follows that chain for one tailor-made trip.',
   updated: '2026-11-28',
   card: 'Deposit and final invoices, credit notes, the margin per trip and the accountant’s files.',
-  related: ['eu-vat-travel', 'invoicing-france', 'invoicing-spain', 'quote-with-margins', 'net-commissionable-rates'],
+  related: ['eu-vat-travel', 'invoicing-france', 'invoicing-spain', 'invoicing-uk', 'quote-with-margins', 'net-commissionable-rates'],
   blocks: [
     { type: 'callout', text: INV_DISCLAIMER },
     { type: 'h2', text: 'What sets travel agency invoicing apart', id: 'specifics' },
