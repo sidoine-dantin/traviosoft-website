@@ -38,7 +38,7 @@
       "item1_title": "Presupuestos que llevan horas",
       "item1_text": "Cada presupuesto se reconstruye desde cero en Excel o Word, los márgenes se recalculan a mano, y el resultado final no siempre tiene el aspecto profesional que querrías enviar al cliente.",
       "item2_title": "El seguimiento de pagos a ojo",
-      "item2_text": "¿Quién ha pagado la señal? ¿Quién falta por pagar el resto antes de la salida? Sin una herramienta dedicada, este seguimiento vive en una hoja de cálculo o en tu memoria, con el riesgo de olvidar un recordatorio.",
+      "item2_text": "¿Quién ha pagado el anticipo? ¿Quién falta por pagar el resto antes de la salida? Sin una herramienta dedicada, este seguimiento vive en una hoja de cálculo o en tu memoria, con el riesgo de olvidar un recordatorio.",
       "item3_title": "Coordinación de proveedores dispersa entre correos y mensajes",
       "item3_text": "Guías, hoteles, transportistas: cada dato importante (contacto, documento, idioma, tarifa) está disperso en hilos de conversación y archivos adjuntos."
     },
@@ -160,7 +160,7 @@
         "title": "Sabe siempre quién te debe todavía",
         "benefit": "Una vista clara de quién ha pagado, quién no, y qué debes a tus proveedores.",
         "points": [
-          "Ves de un vistazo quién ha pagado la señal y a quién le falta el resto antes de la salida",
+          "Ves de un vistazo quién ha pagado el anticipo y a quién le falta el resto antes de la salida",
           "Divides un viaje en plazos con sus fechas, y asocias un enlace de pago a cada uno",
           "Sigues tus facturas de clientes y proveedores con estados claros, en el mismo sitio"
         ],

@@ -58,7 +58,7 @@ export const home: SiteContent['home'] = {
     {"rec": "Andalucía · 2 viajeros", "title": "La solicitud", "body": "Llega a la lista de solicitudes, con cuánto tiempo lleva esperando y el siguiente paso.", "go": "Ver las solicitudes", "job": "sell#requests"},
     {"rec": "Margen {margin} EUR", "title": "El presupuesto", "body": "Cada línea parte del coste del proveedor. Ves tu margen en el viaje antes de enviar el presupuesto.", "go": "Ver los presupuestos", "job": "sell#quotes"},
     {"rec": "Hotel en Sevilla: confirmado", "title": "Las reservas", "body": "Cuando el cliente acepta, cada proveedor recibe su solicitud de reserva, y su respuesta queda guardada con el viaje.", "go": "Ver las reservas", "job": "book#order"},
-    {"rec": "Señal {deposit} EUR: pagada", "title": "Los pagos", "body": "Los vencimientos salen del presupuesto aceptado. El cliente paga desde el enlace del correo.", "go": "Ver los pagos", "job": "get-paid#schedule"},
+    {"rec": "Anticipo {deposit} EUR: pagado", "title": "Los pagos", "body": "Los vencimientos salen del presupuesto aceptado. El cliente paga desde el enlace del correo.", "go": "Ver los pagos", "job": "get-paid#schedule"},
     {"rec": "Factura final: {total} EUR", "title": "La factura", "body": "Sale del presupuesto aceptado, con los mismos importes.", "go": "Ver las facturas", "job": "get-paid#invoices"}
   ],
   sitTitle: "Según su forma de trabajar",
@@ -110,7 +110,7 @@ export const home: SiteContent['home'] = {
     { i: 'sheet', t: 'Tarifas_2026_FINAL_v3.xlsx' },
     { i: 'doc', t: 'Presupuesto Olabarri.docx' },
     { i: 'chat', t: 'WhatsApp: "¿ha confirmado el hotel?"' },
-    { i: 'bank', t: '¿Señal? mirar el banco' },
+    { i: 'bank', t: '¿Anticipo? mirar el banco' },
     { i: 'book', t: 'Números de factura en una libreta' },
     { i: 'mail', t: '42 emails sin leer' },
     { i: 'sheet', t: 'Rooming_list_Müller (2).xlsx' },
