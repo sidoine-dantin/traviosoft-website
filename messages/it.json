@@ -585,7 +585,7 @@
           "heading": "Cosa raccogliamo",
           "body": [
             "Il tuo account: il tuo nome, il tuo indirizzo email professionale, il tuo ruolo, l’agenzia a cui appartieni e le tue impostazioni. La tua password è conservata solo in forma cifrata.",
-            "Registri di sicurezza: quando accedi e usi l’applicazione, registriamo data e ora, il tuo indirizzo IP e il tuo browser, per proteggere il tuo account ed esaminare gli usi impropri.",
+            "Registri di sicurezza: quando accedi e usi l’applicazione, registriamo data e ora, il tuo indirizzo IP e il tuo browser, per proteggere il tuo account ed esaminare gli usi impropri. Quando accedi da un nuovo browser, ricaviamo dal tuo indirizzo IP un luogo approssimativo (città e paese). Questo luogo compare nell’email che ti avvisa, così riconosci facilmente un accesso che non è tuo.",
             "Uso dell’applicazione: se la tua agenzia lo lascia attivo, registriamo quali schermate e funzioni vengono usate. Tutti i testi e i valori sullo schermo sono mascherati: vediamo clic e pagine, mai i dati della tua agenzia. Quando qualcosa non funziona, riceviamo anche un rapporto tecnico di errore.",
             "I tuoi messaggi: ciò che scrivi al nostro supporto e i suggerimenti che ci invii.",
             "L’assistente IA: quando lo usi, la tua domanda, la cronologia della conversazione e i dati dell’agenzia che l’assistente consulta per rispondere sono inviati al fornitore di IA scelto dalla tua agenzia. Conserviamo una traccia di ogni azione dell’assistente, senza chiavi di accesso, token e numeri di carta."
@@ -659,6 +659,7 @@
           "heading": "Traduzione e indirizzi",
           "body": [
             "DeepL SE (Germania): traduzione di testi su richiesta di un utente.",
+            "KEPTAGO LTD, con il nome Geoapify (Cipro), dati trattati nell’Unione europea: suggerimenti di indirizzi durante la digitazione, e luogo approssimativo (città e paese) di un accesso da un nuovo browser, ricavato dall’indirizzo IP. Riceve solo il testo digitato o l’indirizzo IP, mai un nome né un indirizzo email.",
             "komoot GmbH (Germania): suggerimenti di indirizzi durante la digitazione. Riceve solo il testo digitato."
           ]
         },

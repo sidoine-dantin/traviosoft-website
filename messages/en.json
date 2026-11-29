@@ -585,7 +585,7 @@
           "heading": "What we collect",
           "body": [
             "Your account: your name, your professional email address, your role, the agency you belong to and your settings. Your password is stored only in encrypted form.",
-            "Security records: when you sign in and use the application, we record the date and time, your IP address and your browser, to protect your account and look into misuse.",
+            "Security records: when you sign in and use the application, we record the date and time, your IP address and your browser, to protect your account and look into misuse. When you sign in from a new browser, we work out an approximate place (city and country) from your IP address. That place appears in the email that tells you about the sign-in, so you can easily recognise one that was not you.",
             "How the application is used: if your agency leaves this on, we record which screens and functions are used. Every text and value on screen is masked, so we see clicks and pages, never your agency's data. When something fails, we also receive a technical error report.",
             "Your messages: what you write to our support and the suggestions you send us.",
             "The AI assistant: when you use it, your question, the conversation so far and the agency data the assistant reads to answer it are sent to the AI provider your agency chose. We keep a record of each action the assistant takes, with access keys, tokens and card numbers removed."
@@ -659,6 +659,7 @@
           "heading": "Translation and addresses",
           "body": [
             "DeepL SE (Germany): translation of texts when a user asks for it.",
+            "KEPTAGO LTD, trading as Geoapify (Cyprus), data processed in the European Union: address suggestions while a user types an address, and the approximate place (city and country) of a sign-in from a new browser, worked out from the IP address. It receives only the text typed or the IP address, never a name or an email address.",
             "komoot GmbH (Germany): address suggestions while a user types an address. It receives only the text typed."
           ]
         },
