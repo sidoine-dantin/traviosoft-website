@@ -358,6 +358,6 @@ export const resources: SiteContent['resources'] = {
   glossaryTitle: 'Glosario',
   glossaryMetaTitle: 'Glosario de términos de viajes a medida',
   glossaryMeta:
-    'Definiciones claras de los términos que usan las agencias de viajes a medida y las DMC: tarifa neta, comisión, hoja de servicio, rooming list, señal y más.',
+    'Definiciones claras de los términos que usan las agencias de viajes a medida y las DMC: tarifa neta, comisión, hoja de servicio, rooming list, anticipo y más.',
   glossaryLead: 'Las palabras que usas a diario y las que usa el software, en una línea cada una.'
 };
