@@ -18,7 +18,16 @@ export const SOFTWARE_ID = `${baseUrl}/#software`;
 export const PROFILES = [
   'https://www.linkedin.com/company/traviosoft',
   'https://www.facebook.com/profile.php?id=61596856733846',
-  'https://www.instagram.com/traviosoft/'
+  'https://www.instagram.com/traviosoft/',
+  'https://www.youtube.com/@Traviosoft'
+];
+
+/** The same profiles as visible links in the footer, in this order. */
+export const SOCIAL_LINKS = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/traviosoft' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@Traviosoft' },
+  { label: 'Instagram', href: 'https://www.instagram.com/traviosoft/' },
+  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61596856733846' }
 ];
 
 /** Other spellings people type for the brand, so search engines read them as the same name. */
