@@ -10,6 +10,9 @@ import type { BrandFanText } from '@/content/types';
  * the middle, a contrasting band at the bottom with the travellers, the dates and the total.
  */
 const LOOK = ['sand', 'deep', 'yellow', 'paper', 'green'] as const;
+// Each card turned on its own centre, as in the reference: alternate directions, middle one turned too, outer ones most.
+const TURN = [-10, 7, -7, 5, 13];
+const LIFT = [2.6, 0.6, 0, 1.2, 3.2];
 
 export function BrandFan({ d, agency, kind, locale }: { d: BrandFanText; agency: string; kind: string; locale: string }) {
   const eur = (v: number) => new Intl.NumberFormat(locale, { maximumFractionDigits: 0 }).format(v);
@@ -21,9 +24,9 @@ export function BrandFan({ d, agency, kind, locale }: { d: BrandFanText; agency:
         return (
           <div key={i} className={`bf-slot bf-${LOOK[i % LOOK.length]}`} aria-hidden="true" style={{
             '--i': i,
-            // the reference's fan: the outer cards turn out and drop, the middle one stands highest and in front
-            '--r': `${(off * 7).toFixed(1)}deg`,
-            '--y': `${(Math.abs(off) * Math.abs(off) * 1.1 + Math.abs(off) * 0.6).toFixed(2)}cqw`,
+            // the reference's stack: every card turned, the middle one highest and in front
+            '--r': `${TURN[i % TURN.length]}deg`,
+            '--y': `${LIFT[i % LIFT.length]}cqw`,
             '--z': 10 - Math.round(Math.abs(off) * 2) - (off > 0 ? 1 : 0),
           } as React.CSSProperties}>
             <article className="bf-card">

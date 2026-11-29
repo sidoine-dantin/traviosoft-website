@@ -871,7 +871,7 @@ html.motion .facts.in > div { opacity: 1; translate: 0 0; }
    of the same hue, as on the reference's cards and the ads; never two hues, never white or black. */
 .docs-lead { font-size: 18px; margin-top: 16px; max-width: 46ch; }
 .bfan { container-type: inline-size; position: relative; margin-top: 56px; border-radius: var(--radius); background: var(--tint); aspect-ratio: 100 / 50; }
-.bf-slot { position: absolute; top: 4.5cqw; left: calc(38cqw + (var(--i) - 2) * 17cqw); width: 24cqw; z-index: var(--z); transform-origin: 50% 130%; transform: translateY(var(--y)) rotate(var(--r)); }
+.bf-slot { position: absolute; top: 4.5cqw; left: calc(38cqw + (var(--i) - 2) * 17cqw); width: 24cqw; z-index: var(--z); transform-origin: 50% 50%; transform: translateY(var(--y)) rotate(var(--r)); }
 .bf-slot:hover { z-index: 20; }
 .bf-card { --c: var(--white); --c2: #E9EEEA; --fg: var(--ink); --band: var(--green); --bandfg: var(--white);
   position: relative; display: flex; flex-direction: column; aspect-ratio: 68 / 100; overflow: hidden; border-radius: 1.6cqw; padding: 1.8cqw 1.8cqw 0; font-size: 1.12cqw; line-height: 1.3;
