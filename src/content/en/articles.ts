@@ -414,11 +414,11 @@ const best: Article = {
   key: 'best-dmc-software',
   kind: 'best',
   slug: 'best-dmc-software',
-  metaTitle: 'Best software for DMCs and inbound agencies (2026)',
+  metaTitle: 'Travel agency and DMC software compared (2026)',
   metaDescription:
-    'An independent comparison of Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio, GIAV and Excel: who each is for, published prices, languages and strengths.',
-  title: 'Best software for DMCs and inbound agencies (2026)',
-  lead: 'For a DMC or tailor-made agency, the options are Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio and GIAV; many agencies also start with Excel and Word. This guide compares them using public facts: who each is for, price, languages and what each does best.',
+    'Travel agency software compared (Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio, GIAV and Excel): who each is for, published prices, languages and strengths.',
+  title: 'Travel agency and DMC software compared (2026)',
+  lead: 'For a tailor-made travel agency or a DMC, the options are Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio and GIAV; many agencies also start with Excel and Word. This guide compares them using public facts: who each is for, price, languages and what each does best.',
   updated: UPDATED,
   card: 'Eight options compared: who each is for, published prices, languages and strengths.',
   blocks: [
@@ -495,8 +495,8 @@ const best: Article = {
     {
       type: 'faq',
       items: [
-        { q: 'What is the best software for a DMC or tailor-made agency?', a: ['It depends on the agency’s way of working and its market. The table above shows who each tool is for, its price and its languages.'] },
-        { q: 'How much does DMC software cost?', a: [`Published prices range from ${PRICES.classic.yearly} EUR a month for ${PRICES.usersIncluded} users (Traviosoft Classic) to 75 EUR per user a month plus a 1,990 EUR onboarding pack (Ezus). Tourplan, Lemax and Kaptio give their prices on request.`] },
+        { q: 'Which software suits a tailor-made travel agency or a DMC?', a: ['It depends on the agency’s way of working and its market. The table above shows who each tool is for, its price and its languages.'] },
+        { q: 'How much does travel agency software cost?', a: [`Published prices range from ${PRICES.classic.yearly} EUR a month for ${PRICES.usersIncluded} users (Traviosoft Classic) to 75 EUR per user a month plus a 1,990 EUR onboarding pack (Ezus). Tourplan, Lemax and Kaptio give their prices on request.`] },
         { q: 'Do I need travel-specific software or will a general ERP do?', a: ['A general ERP is built for bookkeeping; travel software adds quotes with margin per service and a booking list per trip. Many agencies use both.'] }
       ]
     },

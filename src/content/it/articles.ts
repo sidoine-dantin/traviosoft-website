@@ -413,8 +413,8 @@ const best: Article = {
   metaTitle: 'Gestionale per agenzie di viaggio e DMC: confronto (2026)',
   metaDescription:
     'Un confronto tra Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio, GIAV ed Excel: a chi si rivolge ciascuno, prezzi pubblicati, lingue e punti di forza.',
-  title: 'Il miglior gestionale per DMC e agenzie incoming (2026)',
-  lead: 'Per una DMC o un’agenzia di viaggi su misura, le opzioni sono Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio e GIAV; molte agenzie cominciano anche con Excel e Word. Questa guida li confronta su dati pubblici: a chi si rivolge ciascuno, prezzo, lingue e cosa fa meglio.',
+  title: 'Gestionale per agenzie di viaggio e DMC: confronto (2026)',
+  lead: 'Per un’agenzia di viaggi su misura o una DMC, le opzioni sono Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio e GIAV; molte agenzie cominciano anche con Excel e Word. Questa guida li confronta su dati pubblici: a chi si rivolge ciascuno, prezzo, lingue e cosa fa meglio.',
   updated: UPDATED,
   card: 'Otto opzioni a confronto: a chi si rivolge ciascuna, prezzi pubblicati, lingue e punti di forza.',
   blocks: [
@@ -491,8 +491,8 @@ const best: Article = {
     {
       type: 'faq',
       items: [
-        { q: 'Qual è il miglior gestionale per una DMC o un’agenzia su misura?', a: ['Dipende dal modo di lavorare dell’agenzia e dal suo mercato. La tabella qui sopra mostra a chi si rivolge ciascuno strumento, il prezzo e le lingue.'] },
-        { q: 'Quanto costa un gestionale per DMC?', a: [`I prezzi pubblicati vanno da ${PRICES.classic.yearly} EUR al mese per ${PRICES.usersIncluded} utenti (Traviosoft Classic) a 75 EUR per utente al mese più un pacchetto di onboarding da 1.990 EUR (Ezus). Tourplan, Lemax e Kaptio comunicano i prezzi su richiesta.`] },
+        { q: 'Quale gestionale per un’agenzia di viaggi su misura o una DMC?', a: ['Dipende dal modo di lavorare dell’agenzia e dal suo mercato. La tabella qui sopra mostra a chi si rivolge ciascuno strumento, il prezzo e le lingue.'] },
+        { q: 'Quanto costa un gestionale per agenzie di viaggio?', a: [`I prezzi pubblicati vanno da ${PRICES.classic.yearly} EUR al mese per ${PRICES.usersIncluded} utenti (Traviosoft Classic) a 75 EUR per utente al mese più un pacchetto di onboarding da 1.990 EUR (Ezus). Tourplan, Lemax e Kaptio comunicano i prezzi su richiesta.`] },
         { q: 'Serve un gestionale specifico per i viaggi o basta un ERP generico?', a: ['Un ERP generico è pensato per la contabilità; un gestionale per i viaggi aggiunge preventivi con margine per servizio e un elenco di prenotazioni per viaggio. Molte agenzie usano entrambi.'] }
       ]
     },

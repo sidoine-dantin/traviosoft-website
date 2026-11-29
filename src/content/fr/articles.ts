@@ -414,11 +414,11 @@ const best: Article = {
   key: 'best-dmc-software',
   kind: 'best',
   slug: 'meilleur-logiciel-dmc',
-  metaTitle: 'Meilleur logiciel pour DMC et réceptifs (2026)',
+  metaTitle: 'Logiciel agence de voyages et DMC : comparatif (2026)',
   metaDescription:
-    'Comparatif indépendant de Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio, GIAV et Excel : pour qui, prix publiés, langues et points forts de chacun.',
-  title: 'Meilleur logiciel pour DMC et réceptifs (2026)',
-  lead: 'Pour un DMC ou une agence sur mesure, les options sont Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio et GIAV ; beaucoup d’agences commencent aussi avec Excel et Word. Ce guide les compare avec des données publiques : pour qui, prix, langues et points forts de chacun.',
+    'Comparatif des logiciels d’agence de voyages (Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio, GIAV et Excel) : pour qui, prix publiés, langues et points forts de chacun.',
+  title: 'Logiciels pour agences de voyages et DMC : comparatif (2026)',
+  lead: 'Pour une agence de voyages sur mesure ou un DMC, les options sont Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio et GIAV ; beaucoup d’agences commencent aussi avec Excel et Word. Ce guide les compare avec des données publiques : pour qui, prix, langues et points forts de chacun.',
   updated: UPDATED,
   card: 'Huit options comparées : pour qui, prix publiés, langues et points forts.',
   blocks: [
@@ -495,8 +495,8 @@ const best: Article = {
     {
       type: 'faq',
       items: [
-        { q: 'Quel est le meilleur logiciel pour un DMC ou une agence sur mesure ?', a: ['Cela dépend de la façon de travailler de l’agence et de son marché. Le tableau ci-dessus indique pour qui est chaque outil, son prix et ses langues.'] },
-        { q: 'Combien coûte un logiciel pour DMC ?', a: [`Les prix publiés vont de ${PRICES.classic.yearly} EUR par mois pour ${PRICES.usersIncluded} utilisateurs (Traviosoft Classic) à 75 EUR par utilisateur et par mois plus un pack d’onboarding de 1 990 EUR (Ezus). Tourplan, Lemax et Kaptio donnent leurs prix sur demande.`] },
+        { q: 'Quel logiciel pour une agence de voyages sur mesure ou un DMC ?', a: ['Cela dépend de la façon de travailler de l’agence et de son marché. Le tableau ci-dessus indique pour qui est chaque outil, son prix et ses langues.'] },
+        { q: 'Combien coûte un logiciel d’agence de voyages ?', a: [`Les prix publiés vont de ${PRICES.classic.yearly} EUR par mois pour ${PRICES.usersIncluded} utilisateurs (Traviosoft Classic) à 75 EUR par utilisateur et par mois plus un pack d’onboarding de 1 990 EUR (Ezus). Tourplan, Lemax et Kaptio donnent leurs prix sur demande.`] },
         { q: 'Faut-il un logiciel spécifique au voyage ou un ERP généraliste suffit-il ?', a: ['Un ERP généraliste est conçu pour la comptabilité ; un logiciel de voyage ajoute des devis avec marge par prestation et une liste de réservations par voyage. Beaucoup d’agences utilisent les deux.'] }
       ]
     },
