@@ -109,9 +109,7 @@ export default async function HomePage({ params }: Props) {
       </section>
       <section className="band home-band fan-band">
         <div className="wrap">
-          <h2 className="h2" data-reveal style={{ color: 'var(--green)', maxWidth: '18ch' }}>{h.fan.title}</h2>
-          <p className="docs-lead muted" data-reveal>{h.fan.lead}</p>
-          <BrandFan d={h.fan} agency={h.proposal.agency} kind={h.proposal.kind} locale={loc} />
+          <BrandFan d={h.fan} agency={h.proposal.agency} kind={h.proposal.kind} locale={loc} cta={c.nav.demo} />
         </div>
       </section>
       <section className="band home-band">

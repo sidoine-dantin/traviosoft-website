@@ -864,45 +864,64 @@ html.motion .facts.in > div { opacity: 1; translate: 0 0; }
 }
 
 /* ---------- home: the stacked-card showcase (BrandFan) ----------
-   The owner's reference method: one card design duplicated, each copy in its own colour (here the
-   colour of a brand), turned a little and overlapped, the middle one highest and in front, soft
-   shadows. Sizes are in container units so the fan keeps its shape at every width.
-   Named exception to "no gradients" (DESIGN.md): each card shades from its colour to a darker tone
-   of the same hue, as on the reference's cards and the ads; never two hues, never white or black. */
+   Built like the owner's reference: one card design in several colours, each turned on its own centre,
+   overlapping, the middle one highest and in front, soft coloured shadows, placed on a framed layout
+   (top bar, large centred title, cards over its foot and past the frame's sides, dark pill, bottom row).
+   Sizes are in container units so the whole frame keeps its shape at every width.
+   Named exception to "no gradients" (DESIGN.md, home only): each card has a soft glow of palette colours,
+   as on the reference's cards; never white or black. */
 .docs-lead { font-size: 18px; margin-top: 16px; max-width: 46ch; }
-.bfan { container-type: inline-size; position: relative; margin-top: 56px; border-radius: var(--radius); background: var(--tint); aspect-ratio: 100 / 50; }
-.bf-slot { position: absolute; top: 4.5cqw; left: calc(38cqw + (var(--i) - 2) * 17cqw); width: 24cqw; z-index: var(--z); transform-origin: 50% 50%; transform: translateY(var(--y)) rotate(var(--r)); }
+.bfan { container-type: inline-size; position: relative; border-radius: calc(var(--radius) * 1.4); background: var(--white);
+  box-shadow: 0 1px 2px rgba(1, 40, 30, .05), 0 24px 60px -28px rgba(1, 40, 30, .22); padding: 0 0 2.6cqw; text-align: center; }
+.bf-bar { display: flex; justify-content: space-between; align-items: center; gap: 2cqw; padding: 2.2cqw 4.4cqw; font-size: max(12px, 1.05cqw); color: var(--muted); text-align: left; }
+.bf-logo { display: inline-flex; align-items: center; gap: .6em; font-weight: 700; color: var(--ink); }
+.bf-logo b { width: 1.5em; height: 1.5em; border-radius: .45em; background: var(--green); }
+.bf-links { display: flex; gap: 3.2cqw; }
+.bf-title { font-family: var(--display); font-weight: 700; color: var(--ink); font-size: 5.6cqw; line-height: 1; letter-spacing: -.035em; margin: 3.4cqw auto 0; max-width: 17ch; text-wrap: balance; position: relative; z-index: 1; }
+.bf-stage { position: relative; height: 41cqw; margin-top: -2.2cqw; z-index: 2; }
+.bf-slot { position: absolute; top: 2cqw; left: calc(39.25cqw + (var(--i) - 2) * 19.5cqw); width: 21.5cqw; z-index: var(--z); transform-origin: 50% 50%; transform: translateY(var(--y)) rotate(var(--r)); }
 .bf-slot:hover { z-index: 20; }
-.bf-card { --c: var(--white); --c2: #E9EEEA; --fg: var(--ink); --band: var(--green); --bandfg: var(--white);
-  position: relative; display: flex; flex-direction: column; aspect-ratio: 68 / 100; overflow: hidden; border-radius: 1.6cqw; padding: 1.8cqw 1.8cqw 0; font-size: 1.12cqw; line-height: 1.3;
-  background: linear-gradient(150deg, var(--c) 35%, var(--c2)); color: var(--fg);
-  box-shadow: 0 .15cqw .3cqw rgba(1, 40, 30, .14), 0 1.2cqw 2.4cqw -.6cqw rgba(1, 40, 30, .22), 0 3cqw 5cqw -2cqw rgba(1, 40, 30, .3); transition: box-shadow 200ms var(--ease-enter); }
-.bf-slot:hover .bf-card { box-shadow: 0 .15cqw .3cqw rgba(1, 40, 30, .16), 0 1.8cqw 3.4cqw -.6cqw rgba(1, 40, 30, .3), 0 4.4cqw 7cqw -2cqw rgba(1, 40, 30, .4); }
-.bf-sand .bf-card { --c: #DCEAE3; --c2: #C6DACF; --band: var(--deep); }
-.bf-deep .bf-card { --c: var(--deep); --c2: #012A21; --fg: var(--white); --band: var(--yellow); --bandfg: var(--deep); }
-.bf-yellow .bf-card { --c: var(--yellow); --c2: #C9DE3A; --fg: var(--deep); --band: var(--deep); }
-.bf-paper .bf-card { --c: var(--white); --c2: #E4EBE6; }
-.bf-green .bf-card { --c: var(--green); --c2: #014837; --fg: var(--white); --band: #DCEAE3; --bandfg: var(--deep); }
+.bf-card { --c: var(--white); --g1: #FCFDFB; --g2: #DCEAE3; --fg: var(--ink); --band: var(--green); --bandfg: var(--white); --glow: rgba(1, 93, 71, .28);
+  position: relative; display: flex; flex-direction: column; aspect-ratio: 63 / 100; overflow: hidden; border-radius: 1.5cqw; padding: 1.7cqw 1.6cqw 0; font-size: 1.08cqw; line-height: 1.3; text-align: left;
+  background: radial-gradient(120% 70% at 18% 8%, var(--g1), transparent 60%), radial-gradient(110% 80% at 92% 78%, var(--g2), transparent 62%), var(--c); color: var(--fg);
+  box-shadow: 0 .1cqw .25cqw rgba(1, 40, 30, .12), 0 1.4cqw 2.6cqw -.8cqw rgba(1, 40, 30, .2), 0 2.6cqw 5cqw -1.4cqw var(--glow); transition: box-shadow 200ms var(--ease-enter); }
+.bf-slot:hover .bf-card { box-shadow: 0 .1cqw .25cqw rgba(1, 40, 30, .14), 0 2cqw 3.4cqw -.8cqw rgba(1, 40, 30, .28), 0 3.6cqw 6.4cqw -1.4cqw var(--glow); }
+.bf-sand .bf-card { --c: #DCEAE3; --g1: #F3F7F4; --g2: #B9D3C6; --band: var(--deep); --glow: rgba(1, 93, 71, .3); }
+.bf-deep .bf-card { --c: var(--deep); --g1: #0B6B52; --g2: #021F18; --fg: var(--white); --band: var(--yellow); --bandfg: var(--deep); --glow: rgba(1, 58, 45, .45); }
+.bf-yellow .bf-card { --c: var(--yellow); --g1: #F2FAB0; --g2: #8FD39F; --fg: var(--deep); --band: var(--green); --bandfg: var(--white); --glow: rgba(160, 210, 60, .55); }
+.bf-paper .bf-card { --c: var(--white); --g1: #FCFDFB; --g2: #D6E6DD; --band: var(--tint); --bandfg: var(--deep); --glow: rgba(1, 93, 71, .22); }
+.bf-green .bf-card { --c: var(--green); --g1: #2E8C66; --g2: #9CCB5A; --fg: var(--white); --band: var(--deep); --bandfg: var(--white); --glow: rgba(1, 93, 71, .45); }
 .bf-card p { margin: 0; }
-.bf-top { display: flex; justify-content: space-between; align-items: flex-start; gap: .8em; font-size: .92em; }
-.bf-ag { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .25em .5em; font-weight: 700; }
-.bf-ag b { width: 1.6cqw; height: 1.6cqw; border-radius: .45cqw; background: currentColor; }
-.bf-ag em { font-style: normal; font-weight: 500; opacity: .8; }
-.bf-kind { opacity: .75; white-space: nowrap; }
-.bf-card h3 { font-family: var(--display); font-weight: 700; font-size: 2.05em; line-height: 1.08; letter-spacing: -.01em; margin: auto 0 1.4cqw; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.bf-band { margin: 0 -1.8cqw; padding: 1.3cqw 1.8cqw 1.5cqw; background: var(--band); color: var(--bandfg); display: flex; justify-content: space-between; align-items: flex-end; gap: .8em; }
+.bf-top { display: flex; justify-content: space-between; align-items: flex-start; gap: .8em; font-size: .86em; }
+.bf-ag { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .15em .5em; font-weight: 700; }
+.bf-ag b { width: 1.5cqw; height: 1.5cqw; border-radius: .42cqw; background: currentColor; }
+.bf-ag em { grid-column: 2; font-style: normal; font-weight: 500; opacity: .8; }
+.bf-kind { opacity: .75; text-align: right; max-width: 9em; }
+.bf-ag { white-space: nowrap; }
+.bf-card h3 { font-family: var(--display); font-weight: 700; font-size: 1.75em; line-height: 1.1; letter-spacing: -.01em; margin: auto 0 1.3cqw; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.bf-band { margin: 0 -1.6cqw; padding: 1.2cqw 1.6cqw 1.4cqw; background: var(--band); color: var(--bandfg); display: flex; justify-content: space-between; align-items: flex-end; gap: .8em; }
 .bf-band p:first-child { display: grid; gap: .15em; min-width: 0; }
-.bf-band p:first-child span { opacity: .8; font-size: .92em; }
-.bf-total { font-family: var(--figure); font-weight: 700; font-size: 1.35em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bf-band p:first-child span { opacity: .8; font-size: .9em; }
+.bf-total { font-family: var(--figure); font-weight: 700; font-size: 1.3em; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bf-total small { font-family: var(--body); font-size: .6em; font-weight: 600; opacity: .8; }
+.bf-cta { margin: .6cqw 0 0; position: relative; z-index: 3; }
+.bf-btn { display: inline-flex; align-items: center; background: var(--ink); color: var(--white); text-decoration: none; font-weight: 600; font-size: max(14px, 1.25cqw); padding: 1em 1.8em; border-radius: 999px; box-shadow: 0 10px 24px -12px rgba(20, 35, 30, .6); transition: background-color 150ms var(--ease-enter); }
+.bf-btn:hover { background: var(--deep); }
+.bf-foot { margin: 2.4cqw auto 0; padding: 0 4.4cqw; max-width: 60ch; color: var(--muted); font-size: max(14px, 1.15cqw); }
 @container (max-width: 700px) {
-  .bf-slot { width: 54cqw; top: 7cqw; left: calc(23cqw + (var(--i) - 2) * 30cqw); }
-  .bf-card { font-size: 2.6cqw; border-radius: 3.4cqw; padding: 3.8cqw 3.8cqw 0; }
-  .bf-ag b { width: 3.4cqw; height: 3.4cqw; border-radius: 1cqw; }
+  .bf-bar { padding: 4cqw 5cqw; font-size: 3.4cqw; }
+  .bf-links { display: none; }
+  .bf-title { font-size: 9.4cqw; margin-top: 4cqw; max-width: 13ch; padding: 0 4cqw; }
+  .bf-stage { height: 92cqw; margin-top: -1cqw; }
+  .bf-slot { width: 46cqw; top: 6cqw; left: calc(27cqw + (var(--i) - 2) * 38cqw); }
+  .bf-card { font-size: 2.4cqw; border-radius: 3.4cqw; padding: 3.8cqw 3.6cqw 0; }
+  .bf-ag b { width: 3.2cqw; height: 3.2cqw; border-radius: 1cqw; }
   .bf-card h3 { margin-bottom: 3cqw; }
-  .bf-band { margin: 0 -3.8cqw; padding: 2.8cqw 3.8cqw 3.2cqw; }
+  .bf-band { margin: 0 -3.6cqw; padding: 2.8cqw 3.6cqw 3.2cqw; }
+  .bf-cta { margin-top: 2cqw; }
+  .bf-btn { font-size: 4cqw; }
+  .bf-foot { font-size: 3.8cqw; margin-top: 6cqw; padding: 0 6cqw 3cqw; }
 }
-@media (max-width: 760px) { .bfan { aspect-ratio: 100 / 106; margin-top: 40px; } }
 /* the cards open from one pile, the middle one first */
-html.motion .bfan .bf-slot { transform: translate(calc((2 - var(--i)) * 17cqw), 3cqw) rotate(0deg); transition: transform 450ms var(--ease-enter); transition-delay: calc(var(--i) * 35ms); }
+html.motion .bfan .bf-slot { transform: translate(calc((2 - var(--i)) * 19.5cqw), 3cqw) rotate(0deg); transition: transform 450ms var(--ease-enter); transition-delay: calc(var(--i) * 35ms); }
 html.motion .bfan.in .bf-slot { transform: translateY(var(--y)) rotate(var(--r)); }
