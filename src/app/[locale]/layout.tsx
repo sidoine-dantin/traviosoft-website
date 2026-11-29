@@ -119,7 +119,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     url: baseUrl,
     logo: { '@type': 'ImageObject', url: `${baseUrl}/logo.png`, width: 512, height: 512 },
     description: c.footer.tagline,
-    email: 'hola@traviosoft.com',
+    email: 'contact@traviosoft.com',
     sameAs: PROFILES
   };
   const site = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE_ID, name: siteName, url: `${baseUrl}/`, inLanguage: routing.locales, publisher: { '@id': ORG_ID } };

@@ -153,7 +153,7 @@ export const demo: SiteContent['demo'] = {
   bookCta: 'Choose a time',
   bookCalendarBody: '30 minutes on Google Meet, in English or French. The invitation arrives by email.',
   emailAltLabel: 'Or write to',
-  email: 'hola@traviosoft.com',
+  email: 'contact@traviosoft.com',
   faq: [
     {
       q: 'Is there a free trial?',
@@ -239,7 +239,7 @@ export const faqPage: SiteContent['faqPage'] = {
   metaDescription:
     'What Traviosoft does, what it costs, where your data is hosted and how switching from Excel works.',
   title: 'Frequently asked questions',
-  lead: 'If your question is not here, write to hola@traviosoft.com.',
+  lead: 'If your question is not here, write to contact@traviosoft.com.',
   groups: [
     {
       title: 'Product',
