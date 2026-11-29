@@ -8,11 +8,12 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { JsonLd } from '@/components/site/json-ld';
 import { Consent } from '@/components/site/consent';
+import { AdSourceCapture } from '@/components/site/ad-source';
 import { ScrollTop } from '@/components/site/scroll-top';
 import { PRICES } from '@/content/prices';
 import { getContent } from '@/content';
-import { LANG_TAG, type Locale } from '@/content/types';
-import { baseUrl, siteName } from '@/lib/seo';
+import { LANG_TAG, JOB_ORDER, type Locale } from '@/content/types';
+import { baseUrl, siteName, ORG_ID, SITE_ID, SOFTWARE_ID, PROFILES } from '@/lib/seo';
 import '../globals.css';
 
 const bricolage = Bricolage_Grotesque({
@@ -45,6 +46,8 @@ export const viewport: Viewport = {
   themeColor: '#F7F8F6'
 };
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return routing.locales.map(locale => ({ locale }));
 }
@@ -63,6 +66,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   const software = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': SOFTWARE_ID,
     name: siteName,
     url: `${baseUrl}/${locale}`,
     applicationCategory: 'BusinessApplication',
@@ -102,16 +106,31 @@ export default async function LocaleLayout({ children, params }: Props) {
         }
       }
     ],
-    publisher: { '@type': 'Organization', name: siteName, url: baseUrl }
+    image: `${baseUrl}/og/${locale}.png`,
+    publisher: { '@id': ORG_ID }
   };
-  const org = { '@context': 'https://schema.org', '@type': 'Organization', name: siteName, url: baseUrl, logo: `${baseUrl}/icon.svg` };
-  const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: siteName, url: baseUrl, inLanguage: routing.locales };
+  // One organisation for every page and language, so search engines and AI tools tie the
+  // site, the software and the public profiles to the same company.
+  const org = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: siteName,
+    url: baseUrl,
+    logo: { '@type': 'ImageObject', url: `${baseUrl}/logo.png`, width: 512, height: 512 },
+    description: c.footer.tagline,
+    email: 'hola@traviosoft.com',
+    sameAs: PROFILES
+  };
+  const site = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE_ID, name: siteName, url: `${baseUrl}/`, inLanguage: routing.locales, publisher: { '@id': ORG_ID } };
 
-  const jobs = (['sell', 'book', 'get-paid', 'setup'] as const).map(s => ({
+  // The four product pages sit under Product; the AI assistant has its own item beside it.
+  const jobs = JOB_ORDER.filter(s => s !== 'ai-assistant').map(s => ({
     slug: s,
     name: c.jobs[s].name,
     menuLine: c.jobs[s].menuLine
   }));
+  const ai = { slug: 'ai-assistant', name: c.jobs['ai-assistant'].name };
 
   return (
     <html lang={LANG_TAG[locale as Locale] ?? locale} className={`${bricolage.variable} ${schibsted.variable}`}>
@@ -120,11 +139,12 @@ export default async function LocaleLayout({ children, params }: Props) {
         <JsonLd data={site} />
         <JsonLd data={software} />
         <NextIntlClientProvider messages={messages}>
-          <Header locale={c.locale} labels={c.nav} jobs={jobs} />
+          <Header locale={c.locale} labels={c.nav} jobs={jobs} ai={ai} />
           <main id="main">{children}</main>
           <Footer c={c} />
           <ScrollTop />
-          <Consent text={c.footer.consent.text} accept={c.footer.consent.accept} refuse={c.footer.consent.refuse} more={c.footer.consent.more} policy={c.footer.consent.policy} />
+          <Consent labels={c.footer.consent} />
+          <AdSourceCapture />
         </NextIntlClientProvider>
       </body>
     </html>

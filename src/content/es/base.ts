@@ -25,7 +25,9 @@ export const footer: SiteContent['footer'] = {
   privacy: 'Privacidad',
   terms: 'Condiciones',
   notice: 'Aviso legal',
-  hosted: 'Alojado en la UE',
+  appPrivacy: 'Privacidad de la app',
+  subprocessors: 'Subencargados',
+  hosted: 'Alojado en servidores en Francia',
   rights: 'Traviosoft',
   /** blog posts shown in the footer, with short labels */
   posts: [
@@ -39,10 +41,19 @@ export const footer: SiteContent['footer'] = {
     { label: 'Software para agencias en España', href: '/guides/software-agencias-viajes-espana' }
   ],
   consent: {
-    text: 'Con tu consentimiento, usamos cookies publicitarias para medir las visitas que llegan desde nuestros anuncios y mostrarte nuestros anuncios en otros sitios. Puedes cambiar tu elección cuando quieras al pie de cada página.',
-    accept: 'Aceptar',
-    refuse: 'Rechazar',
-    more: 'Más información',
+    title: 'Cookies',
+    text: 'Usamos cookies necesarias, por ejemplo para recordar tu idioma. Con tu consentimiento, también usamos cookies publicitarias para medir nuestros anuncios y mostrarlos en otros sitios.',
+    accept: 'Aceptar todas',
+    refuse: 'Solo necesarias',
+    preferences: 'Preferencias',
+    necessary: 'Necesarias',
+    necessaryText: 'Recordar tu idioma y tu elección sobre las cookies.',
+    alwaysOn: 'Siempre activas',
+    measure: 'Medición de anuncios',
+    measureText: 'Google Ads cuenta las visitas y las demos reservadas que llegan desde nuestros anuncios.',
+    retarget: 'Anuncios en otros sitios',
+    retargetText: 'LinkedIn, Meta y Google recuerdan tu visita para que nuestros anuncios vuelvan a encontrarte en sus sitios.',
+    save: 'Guardar mi elección',
     settings: 'Configurar cookies',
     policy: 'Política de privacidad'
   }
@@ -60,6 +71,9 @@ export const common: SiteContent['common'] = {
   backToResources: 'Todos los recursos',
   allResources: 'Ver todos los recursos',
   perMonth: 'EUR / mes',
+  aiAsk: 'O pídeselo a tu asistente de IA',
+  aiSee: 'Mira cómo',
+  demoLine: 'Míralo con tus propios viajes',
   notFound: {
     title: 'Página no encontrada',
     body: 'No hay nada en esta dirección.'
@@ -141,12 +155,12 @@ export const visuals: SiteContent['visuals'] = {
     conWebsite: 'Web', conWebsiteSub: 'Solicitudes desde tu web', conAccounting: 'Contabilidad', conAccountingSub: 'Ventas, compras, pagos', conAi: 'Asistente IA', on: 'Activo',
     numLocale: 'es-ES', date1: '14 mar', date2: '12 abr', date3: '9 may',
     net: 'Coste neto', commission: 'Comisión de la agencia 10%', sellPrice: 'Precio de venta',
-    commTitle: 'Comisiones · Viajes Norte · abril', trip2Name: 'Lisboa → Oporto, 6 días',
+    commTitle: 'Comisiones · Agencia colaboradora · abril', trip2Name: 'Lisboa → Oporto, 6 días',
     rooming: 'Rooming list · Hotel Alfonso XIII', double: 'Doble', twin: 'Twin', single: 'Individual',
     supplierDue: 'Proveedor · vence', toPay: 'Por pagar',
     mailSubject: 'Tu presupuesto · Andalucía, 8 días', mailBody: 'Señal del 30% para confirmar el viaje.', payDeposit: 'Pagar la señal',
     settings: 'Ajustes', langs: 'Idiomas', currencies: 'Monedas',
-    smith: 'Familia Smith', atlas: 'Atlas Travel', books: 'Tu contabilidad',
+    smith: 'Familia Whitcombe', atlas: 'Familia Brooks', books: 'Tu contabilidad',
     countryTitle: 'Ajustes por país', vatScheme: 'Régimen especial de agencias de viajes', einvoice: 'Facturación electrónica', einvoiceNote: 'Según lo que exige tu país'
   }
 };

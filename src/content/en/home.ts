@@ -2,15 +2,15 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Traviosoft: software for tailor-made travel agencies and DMCs',
+  metaTitle: 'Software for tailor-made travel agencies and DMCs',
   metaDescription:
-    `Requests, quotes with your margins, bookings, client itineraries, payments and invoices in one place. For tailor-made travel agencies and DMCs. From ${PRICES.classic.yearly} EUR a month, hosted in the EU.`,
+    `Requests, quotes with your margins, bookings, client itineraries, payments and invoices in one place, for tailor-made travel agencies and DMCs.`,
   title: 'Software for tailor-made travel agencies and DMCs',
   sub: 'Requests, quotes, bookings, payments and invoices, in one place.',
   proposal: {
     "agency": "Your agency",
     "kind": "Travel proposal",
-    "trip": "Andalusia, 8 days",
+    "trip": "Andalucía, 8 days",
     "meta": [
       "2 travellers",
       "8 days",
@@ -49,66 +49,66 @@ export const home: SiteContent['home'] = {
         "day": "Day 2 · Tuesday 4 May",
         "k": "Activity",
         "t": "Mosque-Cathedral of Córdoba",
-        "s": "Your guide: Lucía"
+        "s": "Your guide: Valentina"
       }
     ]
   },
   tripTitle: "The journey of a trip in Traviosoft",
   moments: [
-    {"rec": "Andalusia · 2 travellers", "title": "The request", "body": "It lands in the list of requests, with how long it has waited and what comes next.", "go": "See requests", "job": "sell"},
-    {"rec": "Margin {margin} EUR", "title": "The quote", "body": "Each line starts from the supplier’s cost. You see the margin on the trip before you send the proposal.", "go": "See quotes", "job": "sell"},
-    {"rec": "Hotel in Seville: confirmed", "title": "The bookings", "body": "Once the client accepts, each supplier gets its request, and the answer is saved on the line.", "go": "See bookings", "job": "book"},
-    {"rec": "Deposit {deposit} EUR: paid", "title": "The payments", "body": "The payment schedule comes from the accepted quote. The client pays from the link in the email.", "go": "See payments", "job": "get-paid"},
-    {"rec": "Final invoice: {total} EUR", "title": "The invoice", "body": "It takes the lines of the accepted quote.", "go": "See invoices", "job": "get-paid"}
+    {"rec": "Andalucía · 2 travellers", "title": "The request", "body": "It lands in the list of requests, with how long it has waited and what comes next.", "go": "See requests", "job": "sell#requests"},
+    {"rec": "Margin {margin} EUR", "title": "The quote", "body": "Each line starts from the supplier’s cost. You see your margin on the trip before you send the quote.", "go": "See quotes", "job": "sell#quotes"},
+    {"rec": "Hotel in Seville: confirmed", "title": "The bookings", "body": "Once the client accepts, each supplier gets its booking request, and the answer is kept with the trip.", "go": "See bookings", "job": "book#order"},
+    {"rec": "Deposit {deposit} EUR: paid", "title": "The payments", "body": "The payment schedule comes from the accepted quote. The client pays from the link in the email.", "go": "See payments", "job": "get-paid#schedule"},
+    {"rec": "Final invoice: {total} EUR", "title": "The invoice", "body": "Made from the accepted quote, with the same amounts.", "go": "See invoices", "job": "get-paid#invoices"}
   ],
   sitTitle: "However you work",
   situations: [
     {
       "t": "I sell to agencies, not to travellers",
       "s": "Commissions, net rates and the agency that brings the client on each quote.",
-      "job": "sell"
+      "job": "sell#partners"
     },
     {
       "t": "I run groups",
       "s": "Traveller list, rooming list and a form each traveller fills in.",
-      "job": "book"
+      "job": "book#groups"
     },
     {
       "t": "My suppliers bill in dollars or dirhams",
-      "s": "Costs in their currency, prices in yours, with the rate of the quote kept.",
-      "job": "sell"
+      "s": "Costs in their currency, prices in yours. Each quote keeps its exchange rate.",
+      "job": "setup#currencies"
     },
     {
       "t": "I work with guides and drivers",
-      "s": "A service sheet sent to the guide, and their payment followed with the trip.",
-      "job": "book"
+      "s": "The guide gets the day’s details by email, and what you owe them stays with the trip.",
+      "job": "book#suppliers"
     },
     {
       "t": "My clients pay in instalments",
       "s": "Payment dates set in the quote, reminders and online payment.",
-      "job": "get-paid"
+      "job": "get-paid#schedule"
     },
     {
       "t": "I invoice under the margin scheme",
-      "s": "VAT worked out on your margin, with the scheme’s mention on the invoice.",
-      "job": "get-paid"
+      "s": "VAT worked out on your margin, with the scheme’s wording on the invoice.",
+      "job": "setup#country"
     },
     {
       "t": "My rates change with the season",
       "s": "Prices by season, age or day, and the quote takes the price of the trip dates.",
-      "job": "sell"
+      "job": "sell#catalogue"
     },
     {
       "t": "We have several brands or companies",
-      "s": "Each one has its own documents, invoice mentions and numbering.",
-      "job": "setup"
+      "s": "Each one has its own logo, documents and invoice numbers.",
+      "job": "setup#brands"
     }
   ],
   baTitle: 'Before and after',
   beforeTitle: 'Today',
   beforeScraps: [
     { i: 'sheet', t: 'Rates_2026_FINAL_v3.xlsx' },
-    { i: 'doc', t: 'Quote Smith.docx' },
+    { i: 'doc', t: 'Quote Whitcombe.docx' },
     { i: 'chat', t: 'WhatsApp: "did the hotel confirm?"' },
     { i: 'bank', t: 'Deposit? check the bank' },
     { i: 'book', t: 'Invoice numbers in a notebook' },

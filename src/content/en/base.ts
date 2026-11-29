@@ -25,7 +25,9 @@ export const footer: SiteContent['footer'] = {
   privacy: 'Privacy',
   terms: 'Terms',
   notice: 'Legal notice',
-  hosted: 'Hosted in the EU',
+  appPrivacy: 'App privacy',
+  subprocessors: 'Sub-processors',
+  hosted: 'Hosted on servers in France',
   rights: 'Traviosoft',
   /** blog posts shown in the footer, with short labels */
   posts: [
@@ -37,10 +39,19 @@ export const footer: SiteContent['footer'] = {
   ],
   localLinks: [],
   consent: {
-    text: 'With your consent, we use advertising cookies to measure visits from our ads and to show you our ads on other sites. You can change your choice at any time at the bottom of every page.',
-    accept: 'Accept',
-    refuse: 'Refuse',
-    more: 'Learn more',
+    title: 'Cookies',
+    text: 'We use necessary cookies, for example to remember your language. With your consent, we also use advertising cookies to measure our ads and show them on other sites.',
+    accept: 'Accept all',
+    refuse: 'Necessary only',
+    preferences: 'Preferences',
+    necessary: 'Necessary',
+    necessaryText: 'Remember your language and your cookie choice.',
+    alwaysOn: 'Always on',
+    measure: 'Ad measurement',
+    measureText: 'Google Ads counts the visits and demo bookings that come from our ads.',
+    retarget: 'Ads on other sites',
+    retargetText: 'LinkedIn, Meta and Google remember your visit, so our ads can reach you again on their sites.',
+    save: 'Save choices',
     settings: 'Cookie settings',
     policy: 'Privacy policy'
   }
@@ -58,6 +69,9 @@ export const common: SiteContent['common'] = {
   backToResources: 'All resources',
   allResources: 'See all resources',
   perMonth: 'EUR / month',
+  aiAsk: 'Or ask your AI assistant',
+  aiSee: 'See how',
+  demoLine: 'See it with your own trips',
   notFound: {
     title: 'Page not found',
     body: 'There is nothing at this address.'
@@ -139,12 +153,12 @@ export const visuals: SiteContent['visuals'] = {
     conWebsite: 'Website', conWebsiteSub: 'Requests from your site', conAccounting: 'Accounting', conAccountingSub: 'Sales, purchases, payments', conAi: 'AI assistant', on: 'On',
     numLocale: 'en-GB', date1: '14 Mar', date2: '12 Apr', date3: '9 May',
     net: 'Net cost', commission: 'Partner commission 10%', sellPrice: 'Selling price',
-    commTitle: 'Commission · Viajes Norte · April', trip2Name: 'Lisboa → Porto, 6 days',
+    commTitle: 'Commission · Partner agency · April', trip2Name: 'Lisboa → Porto, 6 days',
     rooming: 'Rooming list · Hotel Alfonso XIII', double: 'Double', twin: 'Twin', single: 'Single',
     supplierDue: 'Supplier · due', toPay: 'To pay',
     mailSubject: 'Your quote · Andalucía, 8 days', mailBody: 'Deposit 30% to confirm the trip.', payDeposit: 'Pay the deposit',
     settings: 'Settings', langs: 'Languages', currencies: 'Currencies',
-    smith: 'Smith family', atlas: 'Atlas Travel', books: 'Your accounts',
+    smith: 'Whitcombe family', atlas: 'Brooks family', books: 'Your accounts',
     countryTitle: 'Country settings', vatScheme: 'Travel agency VAT scheme', einvoice: 'E-invoicing', einvoiceNote: 'As your country requires'
   }
 };

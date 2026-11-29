@@ -1,4 +1,6 @@
 import { ScrapIcon } from '@/components/site/scrap-icon';
+import { Parallax } from '@/components/site/parallax';
+import { RouteTraveller } from '@/components/site/route-traveller';
 import { HomeMotion } from '@/components/site/home-motion';
 import type { Metadata } from 'next';
 import { setRequestLocale } from 'next-intl/server';
@@ -22,8 +24,8 @@ export default async function HomePage({ params }: Props) {
   const c = getContent(locale);
   const h = c.home;
   const loc = c.visuals.ex.numLocale;
-  // The sample trip of the hero: cost 2210, margin 452, total 2662, 30% deposit 798.60.
-  const money = (v: number) => new Intl.NumberFormat(loc, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(v);
+  // The sample trip of the hero: cost 2210, margin 450, total 2660, 30% deposit 798 (whole euros, they add up).
+  const money = (v: number) => new Intl.NumberFormat(loc, { maximumFractionDigits: 0 }).format(v);
 
   return (
     <>
@@ -36,13 +38,19 @@ export default async function HomePage({ params }: Props) {
         <div className="hero-stage">
           {/* Background: two soft circles and the dotted route of a trip, with two stops. */}
           <svg className="hero-bg" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-            <circle cx="160" cy="560" r="300" fill="var(--deep)" opacity=".55" />
-            <circle cx="1320" cy="90" r="220" fill="var(--cream)" opacity=".07" />
-            <path d="M-20 520 C 180 420, 260 160, 520 120 S 980 260, 1140 120 S 1380 60, 1470 140" fill="none" stroke="var(--yellow)" strokeWidth="4" strokeDasharray="0 16" strokeLinecap="round" opacity=".7" />
-            <circle cx="520" cy="120" r="9" fill="var(--yellow)" />
-            <circle cx="1140" cy="120" r="9" fill="var(--yellow)" />
+            {/* data-depth: how much slower than the page each layer moves while scrolling (Parallax). */}
+            <g data-depth=".35"><circle cx="160" cy="560" r="300" fill="var(--deep)" opacity=".55" /></g>
+            <g data-depth=".2"><circle cx="1320" cy="90" r="220" fill="var(--cream)" opacity=".07" /></g>
+            <g data-depth=".1">
+              <path data-route d="M-20 520 C 180 420, 260 160, 520 120 S 980 260, 1140 120 S 1380 60, 1470 140" fill="none" stroke="var(--yellow)" strokeWidth="4" strokeDasharray="0 16" strokeLinecap="round" opacity=".7" />
+              <circle cx="520" cy="120" r="9" fill="var(--yellow)" />
+              {/* This stop travels along the line with the scroll (RouteTraveller). */}
+              <circle data-route-dot cx="1140" cy="120" r="9" fill="var(--yellow)" />
+            </g>
           </svg>
-          <HeroTrip p={h.proposal} amount={2662} locale={loc} />
+          <Parallax anchor="top" />
+          <RouteTraveller />
+          <HeroTrip p={h.proposal} amount={2660} locale={loc} />
         </div>
       </header>
 
@@ -54,7 +62,7 @@ export default async function HomePage({ params }: Props) {
               <li key={i} className="moment" data-reveal>
                 <span className="moment-dot" aria-hidden="true" />
                 <h3>{m.title}</h3>
-                <span className="moment-rec">{m.rec.replace('{margin}', money(452)).replace('{deposit}', money(798.6)).replace('{total}', money(2662))}</span>
+                <span className="moment-rec">{m.rec.replace('{margin}', money(450)).replace('{deposit}', money(798)).replace('{total}', money(2660))}</span>
                 <p>{m.body}</p>
                 <Link href={`/${m.job}`} className="arrow" style={{ color: 'var(--green)' }}><span className="arr-t">{m.go}</span><span className="arr" aria-hidden="true">→</span></Link>
               </li>

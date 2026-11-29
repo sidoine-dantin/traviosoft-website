@@ -5,6 +5,18 @@ import { routing } from '@/i18n/routing';
 export const baseUrl = 'https://traviosoft.com';
 export const siteName = 'Traviosoft';
 
+/** Date the site's pages last changed, for the sitemap. Bump it when page copy changes,
+ *  so search engines can trust the dates (a new date on every build teaches them to ignore it). */
+export const SITE_UPDATED = '2026-11-27';
+
+/** Stable ids that tie the schema.org blocks of every page together. */
+export const ORG_ID = `${baseUrl}/#organization`;
+export const SITE_ID = `${baseUrl}/#website`;
+export const SOFTWARE_ID = `${baseUrl}/#software`;
+
+/** Traviosoft's own public profiles, for the Organization schema (sameAs). Add each one once it is live. */
+export const PROFILES = ['https://www.linkedin.com/company/traviosoft'];
+
 /** Pages that exist in every locale, with the same path. */
 export const pagePaths = [
   '',
@@ -12,6 +24,7 @@ export const pagePaths = [
   '/book',
   '/get-paid',
   '/setup',
+  '/ai-assistant',
   '/pricing',
   '/demo',
   '/switch',
@@ -20,7 +33,9 @@ export const pagePaths = [
   '/glossary',
   '/legal/privacy',
   '/legal/terms',
-  '/legal/notice'
+  '/legal/notice',
+  '/legal/app-privacy',
+  '/legal/subprocessors'
 ] as const;
 
 export function localizedUrl(locale: string, path: string) {
@@ -43,6 +58,7 @@ export function buildMetadata({ locale, path, title, description, alternates }: 
   for (const [l, p] of Object.entries(paths)) if (p !== undefined) languages[LANG_TAG[l as Locale] ?? l] = localizedUrl(l, p);
   const xDefault = paths[routing.defaultLocale] ?? paths[locale] ?? path;
   const url = localizedUrl(locale, path);
+  const image = { url: `${baseUrl}/og/${locale}.png`, width: 1200, height: 630, alt: siteName };
 
   return {
     title,
@@ -51,8 +67,8 @@ export function buildMetadata({ locale, path, title, description, alternates }: 
       canonical: url,
       languages: { ...languages, 'x-default': localizedUrl(paths[routing.defaultLocale] ? routing.defaultLocale : locale, xDefault) }
     },
-    openGraph: { title, description, url, siteName, locale: (LANG_TAG[locale as Locale] ?? locale).replace('-', '_'), type: 'website' },
-    twitter: { card: 'summary_large_image', title, description }
+    openGraph: { title, description, url, siteName, locale: (LANG_TAG[locale as Locale] ?? locale).replace('-', '_'), type: 'website', images: [image] },
+    twitter: { card: 'summary_large_image', title, description, images: [image.url] }
   };
 }
 

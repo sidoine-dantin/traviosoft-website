@@ -62,7 +62,7 @@ const compares: Cmp[] = [
     other: 'Excel e Word',
     metaTitle: 'Traviosoft o Excel e Word per un’agenzia di viaggi',
     metaDescription:
-      'Excel e Word sono il punto di partenza di quasi tutte le agenzie di viaggi. Confrontiamo preventivi, margini, prenotazioni e fatture per capire quando conviene un gestionale pensato per i viaggi.',
+      'Excel e Word sono il punto di partenza di quasi tutte le agenzie. Preventivi, margini, prenotazioni e fatture: quando conviene un gestionale per i viaggi.',
     title: 'Traviosoft o Excel e Word: quando passare a un gestionale per agenzie di viaggi',
     lead: 'Excel e Word sono flessibili, conosciuti e bastano a molte agenzie che vendono pochi viaggi all’anno. Quando entrano in gioco più persone, stagioni di prezzo e numerazione delle fatture, un gestionale pensato per i viaggi se ne occupa al posto tuo.',
     card: 'Foglio di calcolo o gestionale: quando conviene passare e quando no.',
@@ -76,7 +76,7 @@ const compares: Cmp[] = [
       ['Versioni del preventivo', 'Ogni versione è salvata e si può riaprire', 'Un file per versione'],
       ['Prenotazioni ai fornitori', 'Un elenco per viaggio con stati che si aggiornano da soli', 'Una colonna o un documento a parte'],
       ['Fatture', 'Create dal viaggio, numerate per società, con note di credito', 'Il tuo modello di fattura'],
-      ['Regole fiscali spagnole', 'Diciture REAV, attivate per paese', 'Da impostare nel tuo modello'],
+      ['Regole fiscali spagnole', 'Il regime IVA delle agenzie di viaggio (REAV) in fattura', 'Da impostare nel tuo modello'],
       ['Programma per il cliente', 'Una pagina da condividere, giorno per giorno, nella sua lingua', 'Un PDF o un file Word inviato per email'],
       ['Dati', 'Uno spazio separato per la tua agenzia, ospitato nell’UE', 'I tuoi file, dovunque li conservi']
     ],
@@ -109,7 +109,7 @@ const compares: Cmp[] = [
     metaDescription:
       'Confrontiamo Traviosoft ed Ezus: a chi si rivolge ciascuno, prezzi pubblicati, lingue e avvio, e cosa fa meglio ciascuno per DMC e agenzie su misura.',
     title: 'Traviosoft o Ezus: un confronto indipendente per DMC e agenzie incoming',
-    lead: 'Ezus è un gestionale francese affermato per DMC, con molti clienti, prezzi pubblici e assistenza in cinque lingue. Traviosoft mostra un solo prezzo con gli utenti inclusi e aggiunge le diciture REAV per le agenzie in Spagna.',
+    lead: 'Ezus è un gestionale francese affermato per DMC, con molti clienti, prezzi pubblici e assistenza in cinque lingue. Traviosoft mostra un solo prezzo con gli utenti inclusi e aggiunge il regime IVA spagnolo delle agenzie di viaggio (REAV) per le agenzie in Spagna.',
     card: 'Due strumenti con prezzi pubblici: a chi si rivolge ciascuno e cosa include.',
     basis:
       'I dati di Ezus provengono dal suo sito e da elenchi pubblici, verificati il 3 novembre 2026. I prezzi cambiano: controlla sempre le pagine prezzi aggiornate di entrambi. Il numero di clienti di Ezus è quello che pubblica.',
@@ -129,14 +129,14 @@ const compares: Cmp[] = [
     ],
     usBetter: [
       'Vuoi un solo prezzo con gli utenti inclusi, e configurazione e importazione incluse con la fatturazione annuale.',
-      'La tua agenzia è in Spagna e vuoi le diciture REAV sulle fatture.',
+      'La tua agenzia è in Spagna e vuoi il regime IVA spagnolo delle agenzie di viaggio (REAV) sulle fatture.',
       'Lavori soprattutto in spagnolo e francese e vuoi documenti e modelli di email nella lingua del cliente.',
       'Preferisci uno strumento costruito intorno al percorso di un viaggio: richiesta, preventivo con margine, prenotazione, pagamento e fattura.'
     ],
     switching: SWITCH('Ezus'),
     faq: [
       { q: 'Come sono i prezzi di ciascuno?', a: [`Traviosoft Classic costa ${PRICES.classic.yearly} EUR al mese con fatturazione annuale, ${PRICES.usersIncluded} utenti inclusi, con configurazione e importazione incluse. Ezus Professional costa 75 EUR per utente al mese, con un pacchetto di onboarding da 1.990 EUR che include un avviamento guidato. Controlla le pagine prezzi aggiornate di entrambi.`] },
-      { q: 'Ezus funziona per la Spagna?', a: ['Sì. Ezus ha un sito e un’assistenza in spagnolo. Traviosoft include anche le diciture REAV per le agenzie in Spagna.'] },
+      { q: 'Ezus funziona per la Spagna?', a: ['Sì. Ezus ha un sito e un’assistenza in spagnolo. Traviosoft include anche il regime IVA spagnolo delle agenzie di viaggio (REAV) per le agenzie in Spagna.'] },
       { q: 'Posso provarli entrambi?', a: ['Entrambi funzionano con una demo.'] }
     ]
   },
@@ -155,7 +155,7 @@ const compares: Cmp[] = [
     rows: [
       ['Pensato per', 'Agenzie incoming, DMC e agenzie su misura', 'Gestione di agenzie di viaggi in Spagna, soprattutto dettaglianti'],
       ['Prezzo', `Classic da ${PRICES.classic.yearly} EUR al mese, ${PRICES.usersIncluded} utenti inclusi`, 'Su richiesta'],
-      ['Conosciuto per', 'Preventivi con margine per riga, un catalogo stagionale, una pagina programma per il cliente e REAV', 'Una lunga storia con le agenzie di viaggi in Spagna']
+      ['Conosciuto per', 'Preventivi con margine per riga, un catalogo stagionale, una pagina programma per il cliente e il regime IVA spagnolo delle agenzie di viaggio (REAV)', 'Una lunga storia con le agenzie di viaggi in Spagna']
     ],
     otherBetter: [
       'Sei un’agenzia dettagliante che vende biglietteria, hotel e pacchetti di tour operator. Uno strumento pensato per quel lavoro di solito è più adatto.',
@@ -204,7 +204,7 @@ const compares: Cmp[] = [
       'Il tuo lavoro quotidiano è calcolare, inviare e seguire preventivi di viaggio con margine.',
       'Ti serve un catalogo con prezzi stagionali e più fornitori per servizio.',
       'Vuoi un elenco di prenotazioni per viaggio, voucher di servizio e un programma per il cliente.',
-      'La tua agenzia applica il REAV e vuoi le diciture su ogni fattura in automatico.'
+      'La tua agenzia applica il regime IVA delle agenzie di viaggio (REAV) e vuoi le diciture su ogni fattura in automatico.'
     ],
     switching:
       'Traviosoft gestisce il viaggio, dalla richiesta alla fattura, ed esporta un riepilogo Excel o uno zip di fatture PDF, che il commercialista può importare in Holded o in un altro programma di contabilità. La pagina [Passare a Traviosoft](/switch) descrive i passaggi.',
@@ -242,7 +242,7 @@ const compares: Cmp[] = [
     usBetter: [
       'Vuoi preventivare, prenotare e fatturare tutto il viaggio in un solo sistema ed essere operativo con una configurazione breve.',
       'Vuoi vedere il prezzo e gli utenti inclusi prima di chiedere una demo.',
-      'Il tuo mercato è la Spagna e vendi in spagnolo e francese, con il REAV.',
+      'Il tuo mercato è la Spagna e vendi in spagnolo e francese, con il regime IVA delle agenzie di viaggio (REAV).',
       'Vuoi che importiamo prodotti, prezzi e fornitori dai tuoi fogli di calcolo durante la configurazione.'
     ],
     switching: SWITCH('Lemax'),
@@ -258,9 +258,9 @@ const compares: Cmp[] = [
     other: 'Tourwriter',
     metaTitle: 'Traviosoft o Tourwriter per DMC e travel designer',
     metaDescription:
-      'Tourwriter è un software neozelandese per DMC di lusso e travel designer. Confrontiamo a chi si rivolge ciascuno, piani, prezzi, lingue e cosa fa meglio ciascuno.',
+      'Tourwriter è un software neozelandese per DMC di lusso e travel designer. A chi si rivolge ciascuno, piani, prezzi, lingue e punti di forza a confronto.',
     title: 'Traviosoft o Tourwriter: due strumenti per costruire viaggi',
-    lead: 'Tourwriter è un software neozelandese noto per i suoi programmi di viaggio curati, pensato per DMC di lusso e travel designer che lavorano in inglese. Traviosoft ha prezzi in euro con gli utenti inclusi, lavora in spagnolo e francese e include il REAV.',
+    lead: 'Tourwriter è un software neozelandese noto per i suoi programmi di viaggio curati, pensato per DMC di lusso e travel designer che lavorano in inglese. Traviosoft ha prezzi in euro con gli utenti inclusi, lavora in spagnolo e francese e include il regime IVA delle agenzie di viaggio (REAV).',
     card: 'Programmi di lusso curati in inglese e uno strumento con prezzi in euro in spagnolo e francese.',
     basis:
       'I dati di Tourwriter provengono dal suo sito (pagine piani e azienda), verificati il 3 novembre 2026. I suoi prezzi sono prezzi "a partire da" in dollari USA, per utente, con un preventivo per ogni team, quindi il totale reale può essere diverso.',
@@ -278,7 +278,7 @@ const compares: Cmp[] = [
     ],
     usBetter: [
       'Vuoi un prezzo in euro con gli utenti inclusi in ogni piano.',
-      'La tua agenzia è in Spagna e vuoi il REAV integrato.',
+      'La tua agenzia è in Spagna e vuoi il regime IVA delle agenzie di viaggio (REAV) integrato.',
       'I tuoi clienti parlano spagnolo o francese e vuoi preventivi ed email nella loro lingua.',
       'Vuoi configurazione e importazione incluse con la fatturazione annuale.'
     ],
@@ -334,7 +334,7 @@ const compares: Cmp[] = [
     other: 'Kaptio',
     metaTitle: 'Traviosoft o Kaptio per tour operator e viaggi su misura',
     metaDescription:
-      'Kaptio è un software per viaggi di più giorni: crociere, treni, tour di gruppo e viaggi su misura. Confrontiamo a chi si rivolge ciascuno, azienda, prezzo e avvio.',
+      'Kaptio è un software per viaggi di più giorni: crociere, treni, tour di gruppo e su misura. A chi si rivolge ciascuno, azienda, prezzo e avvio a confronto.',
     title: 'Traviosoft o Kaptio: due sistemi per viaggi di più giorni',
     lead: 'Kaptio, fondata a Reykjavik nel 2012, riunisce CRM, contrattazione, tariffazione, inventario, prenotazioni, pagamenti e operativo per crociere, treni, tour di gruppo e viaggi su misura. Traviosoft copre tutto il viaggio, dalla prima richiesta all’ultima fattura, con documenti in cinque lingue e un prezzo pubblicato.',
     card: 'Una piattaforma per i viaggi di più giorni e un unico percorso dalla richiesta alla fattura con un prezzo pubblicato.',
@@ -371,7 +371,7 @@ const compares: Cmp[] = [
     other: 'TourCMS',
     metaTitle: 'Traviosoft o TourCMS: viaggi su misura o tour e attività',
     metaDescription:
-      'TourCMS è un software di prenotazione e channel management per operatori di tour e attività. Confrontiamo a chi si rivolge ciascuno, azienda, prezzi pubblicati e lingue.',
+      'TourCMS è un software di prenotazione e channel management per tour e attività. A chi si rivolge ciascuno, azienda, prezzi pubblicati e lingue a confronto.',
     title: 'Traviosoft o TourCMS: viaggi su misura e tour e attività',
     lead: 'TourCMS, gestito da Palisis in Svizzera, offre dal 2003 prenotazioni, distribuzione e channel management agli operatori di tour e attività. Traviosoft è pensato per i viaggi su misura, dalla prima richiesta all’ultima fattura, con documenti in cinque lingue.',
     card: 'Prenotazioni e channel management per tour e attività, e un unico percorso per i viaggi su misura.',
@@ -411,7 +411,7 @@ const best: Article = {
   slug: 'migliore-gestionale-dmc',
   metaTitle: 'Il miglior gestionale per DMC e agenzie incoming (2026)',
   metaDescription:
-    'Un confronto indipendente tra Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio, GIAV ed Excel: a chi si rivolge ciascuno, prezzi pubblicati, lingue e punti di forza.',
+    'Un confronto tra Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio, GIAV ed Excel: a chi si rivolge ciascuno, prezzi pubblicati, lingue e punti di forza.',
   title: 'Il miglior gestionale per DMC e agenzie incoming (2026)',
   lead: 'Per una DMC o un’agenzia di viaggi su misura, le opzioni sono Traviosoft, Ezus, Tourplan, Tourwriter, Lemax, Kaptio e GIAV; molte agenzie cominciano anche con Excel e Word. Questa guida li confronta su dati pubblici: a chi si rivolge ciascuno, prezzo, lingue e cosa fa meglio.',
   updated: UPDATED,
@@ -424,24 +424,24 @@ const best: Article = {
     { type: 'h2', text: 'Tabella di confronto', id: 'tabella' },
     {
       type: 'table',
-      head: ['Strumento', 'A chi si rivolge', 'Dimensione del team', 'Prezzo', 'Lingue', 'Fondazione'],
+      head: ['Strumento', 'A chi si rivolge', 'Dimensione del team', 'Prezzo', 'Lingue'],
       usRow: 0,
       rows: [
-        ['Traviosoft', 'Agenzie incoming, DMC e agenzie su misura', `Due piani, ${PRICES.usersIncluded} utenti inclusi`, `Classic ${PRICES.classic.yearly} EUR, Premium ${PRICES.premium.yearly} EUR al mese, ${PRICES.usersIncluded} utenti inclusi`, 'Documenti in ES, CA, EN, FR e IT', 'Vedi la pagina Chi siamo'],
-        ['Ezus', 'DMC, agenzie incoming, tour operator e agenzie', 'Professional fino a 10 utenti; Enterprise da 30', '75 EUR per utente al mese (Professional); pacchetto di onboarding 1.990 EUR', 'Sito e assistenza in EN, FR, ES, IT, PT', '2019, Parigi'],
-        ['Tourplan', 'Tour operator e DMC affermati', 'Su richiesta', 'Su richiesta', 'Sito in inglese, spagnolo e giapponese', '1986, Nuova Zelanda'],
-        ['Tourwriter', 'DMC di lusso e travel designer', 'Da 1 a oltre 20 persone secondo il piano', 'Da 99 USD per utente al mese; configurazione da 1.199 USD', 'Inglese', '2004, Nuova Zelanda'],
-        ['Lemax', 'Tour operator e DMC medi e grandi', 'Lemax GO da 15 utenti', 'Su richiesta', 'Inglese', '1990, Croazia'],
-        ['Kaptio', 'Grandi operatori di viaggi di più giorni', 'Grandi operatori', 'Su richiesta', 'Inglese', '2012, Islanda'],
-        ['GIAV', 'Agenzie di viaggi in Spagna, con una lunga storia nel dettaglio', 'Su richiesta', 'Su richiesta', 'Spagnolo', 'Molti anni in Spagna'],
-        ['Excel + Word', 'Qualsiasi agenzia che inizia', 'Da una a tre persone, nella pratica', 'La licenza che hai già', 'Quella in cui scrivi', '1985 (Excel)']
+        ['Traviosoft', 'Agenzie incoming, DMC e agenzie su misura', `Due piani, ${PRICES.usersIncluded} utenti inclusi`, `Classic ${PRICES.classic.yearly} EUR, Premium ${PRICES.premium.yearly} EUR al mese, ${PRICES.usersIncluded} utenti inclusi`, 'Documenti in ES, CA, EN, FR e IT'],
+        ['Ezus', 'DMC, agenzie incoming, tour operator e agenzie', 'Professional fino a 10 utenti; Enterprise da 30', '75 EUR per utente al mese (Professional); pacchetto di onboarding 1.990 EUR', 'Sito e assistenza in EN, FR, ES, IT, PT'],
+        ['Tourplan', 'Tour operator e DMC affermati', 'Su richiesta', 'Su richiesta', 'Sito in inglese, spagnolo e giapponese'],
+        ['Tourwriter', 'DMC di lusso e travel designer', 'Da 1 a oltre 20 persone secondo il piano', 'Da 99 USD per utente al mese; configurazione da 1.199 USD', 'Inglese'],
+        ['Lemax', 'Tour operator e DMC medi e grandi', 'Lemax GO da 15 utenti', 'Su richiesta', 'Inglese'],
+        ['Kaptio', 'Grandi operatori di viaggi di più giorni', 'Grandi operatori', 'Su richiesta', 'Inglese'],
+        ['GIAV', 'Agenzie di viaggi in Spagna, con una lunga storia nel dettaglio', 'Su richiesta', 'Su richiesta', 'Spagnolo'],
+        ['Excel + Word', 'Qualsiasi agenzia che inizia', 'Da una a tre persone, nella pratica', 'La licenza che hai già', 'Quella in cui scrivi']
       ]
     },
     { type: 'h2', text: 'Ogni strumento e cosa fa meglio', id: 'strumenti' },
     { type: 'h3', text: 'Traviosoft' },
     {
       type: 'p',
-      text: 'Copre tutto il viaggio: richieste, un catalogo con prezzi stagionali, preventivi con margine e commissione, prenotazioni, pagamenti e fatture, con il REAV per la Spagna. Mostra il suo prezzo, e configurazione e importazione sono incluse con la fatturazione annuale.'
+      text: 'Copre tutto il viaggio: richieste, un catalogo con prezzi stagionali, preventivi con margine e commissione, prenotazioni, pagamenti e fatture, con il regime IVA delle agenzie di viaggio (REAV) per la Spagna. Mostra il suo prezzo, e configurazione e importazione sono incluse con la fatturazione annuale.'
     },
     { type: 'h3', text: 'Ezus' },
     {
@@ -503,9 +503,9 @@ const quote: Article = {
   key: 'quote-with-margins',
   kind: 'guide',
   slug: 'preventivo-viaggio-su-misura-con-margine',
-  metaTitle: 'Come si calcola il prezzo di un viaggio su misura: margine e commissione',
+  metaTitle: 'Prezzo di un viaggio su misura: margine e commissione',
   metaDescription:
-    'Come si calcola il prezzo di un viaggio su misura a partire dalle tariffe nette, con un margine sul prezzo di vendita e una commissione, in un esempio con le cifre.',
+    'Come si calcola il prezzo di un viaggio su misura dalle tariffe nette, con un margine sul prezzo di vendita e una commissione, in un esempio con le cifre.',
   title: 'Come si calcola il prezzo di un viaggio su misura',
   lead: 'Il prezzo di un viaggio su misura si costruisce con tre importi: quanto chiedono i fornitori (le tariffe nette), quanto guadagna l’agenzia (il margine) e, quando un’altra agenzia vende il viaggio, la sua commissione. Questa pagina mostra il calcolo su un esempio.',
   updated: '2026-11-14',
@@ -646,9 +646,9 @@ const fromExcel: Article = {
   key: 'from-excel',
   kind: 'guide',
   slug: 'da-excel-a-gestionale-agenzia-di-viaggi',
-  metaTitle: 'Da Excel a un gestionale per agenzie di viaggi: cosa si sposta e cosa cambia',
+  metaTitle: 'Da Excel a un gestionale per agenzie di viaggi: cosa cambia',
   metaDescription:
-    'Cosa tiene di solito un’agenzia di viaggi nei fogli di calcolo, cosa passa in un gestionale per i viaggi e cosa cambia quando i viaggi stanno in un solo sistema.',
+    'Cosa tiene di solito un’agenzia nei fogli di calcolo, cosa passa in un gestionale per i viaggi e cosa cambia quando i viaggi stanno in un solo sistema.',
   title: 'Da Excel a un gestionale per agenzie di viaggi',
   lead: 'Molte agenzie lavorano con fogli di calcolo e documenti: un elenco di prodotti, un elenco di fornitori, i clienti e un file per ogni preventivo. Un gestionale per i viaggi tiene le stesse informazioni in un solo posto, collegate a ogni viaggio.',
   updated: '2026-11-14',
@@ -701,11 +701,11 @@ const aiTools: Article = {
   key: 'ai-assistant-mcp',
   kind: 'guide',
   slug: 'assistente-ia-mcp-agenzia-di-viaggi',
-  metaTitle: 'IA per agenzie di viaggi: assistente integrato e connettore MCP per Claude, ChatGPT e Gemini',
+  metaTitle: 'IA per agenzie di viaggi: assistente e connettore MCP',
   metaDescription:
-    'Come un’agenzia di viaggi può usare l’IA sui propri dati: l’assistente integrato in Traviosoft e il connettore MCP che collega Claude, ChatGPT e altri strumenti di IA a preventivi, prenotazioni e pagamenti.',
+    'Come un’agenzia di viaggi può usare l’IA sui propri dati: l’assistente integrato in Traviosoft e il connettore MCP per Claude, ChatGPT e altri strumenti.',
   title: 'L’IA nella tua agenzia di viaggi',
-  lead: 'Traviosoft lavora con l’IA in due modi. L’assistente integrato lavora dentro l’app per ogni persona che lo usa. Il connettore MCP permette allo strumento di IA che usi già, come Claude o ChatGPT, di leggere e aggiornare i dati della tua agenzia con il tuo permesso.',
+  lead: 'Traviosoft lavora con l’IA in due modi. L’assistente integrato lavora dentro l’app per ogni persona che lo usa. Il connettore MCP permette allo strumento di IA che usi già, come Claude o ChatGPT, di leggere i dati della tua agenzia, e ti chiede il permesso prima di modificare qualsiasi cosa.',
   updated: '2026-11-14',
   card: 'L’assistente integrato, il connettore MCP per Claude e ChatGPT, e come mantieni il controllo.',
   blocks: [
@@ -727,13 +727,14 @@ const aiTools: Article = {
       type: 'list',
       items: [
         'Claude (desktop o web): Impostazioni, Connettori, Aggiungi connettore personalizzato, poi incolla il tuo indirizzo Traviosoft.',
-        'ChatGPT: Impostazioni, Connettori, Aggiungi, con lo stesso indirizzo.',
+        'ChatGPT: Impostazioni, App, Impostazioni avanzate, Modalità sviluppatore, poi crea un’app con lo stesso indirizzo.',
+        'Mistral (Le Chat): Contesto, Connettori, Aggiungi connettore, Connettore MCP personalizzato, con lo stesso indirizzo.',
         'Anche strumenti di automazione come n8n possono collegarsi, per eseguire attività in automatico.'
       ]
     },
     {
       type: 'p',
-      text: 'Lo strumento di IA ti manda su Traviosoft per accedere. Mostra cosa chiede di fare e puoi togliere la spunta a tutto ciò che preferisci non permettere.'
+      text: 'Lo strumento di IA ti manda su Traviosoft per accedere. Scegli Solo lettura, oppure Leggere e modificare, e se può anche eliminare.'
     },
     { type: 'h2', text: 'Mantieni il controllo', id: 'controllo' },
     {
@@ -742,7 +743,7 @@ const aiTools: Article = {
         'Il connettore è spento finché un amministratore non lo attiva.',
         'L’amministratore sceglie chi può collegare uno strumento di IA.',
         'Uno strumento di IA non fa mai più di ciò che la persona che l’ha collegato può fare nell’app.',
-        'In modalità sicura ogni modifica aspetta in un elenco di revisione l’approvazione di quella persona.',
+        'Claude, ChatGPT e Mistral chiedono alla persona prima di ogni modifica. Le eliminazioni, e le modifiche di altri strumenti di IA, attendono in Traviosoft l’approvazione di una persona.',
         'Ogni azione è registrata nel registro attività a nome della persona che l’ha collegato.',
         'Qualsiasi collegamento si può interrompere subito da Traviosoft.'
       ]
@@ -754,7 +755,7 @@ const aiTools: Article = {
         { q: 'Funziona con Gemini?', a: ['Il connettore funziona con qualsiasi strumento di IA che supporta MCP. Google supporta MCP nei suoi strumenti per sviluppatori Gemini. La possibilità di aggiungere un connettore personalizzato dipende dalla versione di Gemini.'] },
         { q: 'Il connettore MCP è incluso nel mio piano?', a: ['Sì. È incluso sia in Classic sia in Premium. L’assistente integrato è un’opzione su entrambi i piani, con limiti di utilizzo.'] },
         { q: 'L’IA vede tutti i nostri dati?', a: ['Vede ciò che può vedere la persona che l’ha collegata, e niente di più. Un amministratore può anche permettere solo la lettura e bloccare ogni modifica.'] },
-        { q: 'L’IA può inviare email ai clienti da sola?', a: ['In modalità sicura, attiva per impostazione predefinita, le modifiche aspettano l’approvazione di una persona. Sei tu a decidere cosa può fare.'] }
+        { q: 'L’IA può inviare email?', a: ['Preventivi e fatture arrivano ai clienti da Traviosoft. L’IA può anche scrivere a un fornitore, e prima chiede il permesso alla persona: quando lo consente, invia la richiesta di prenotazione o di disponibilità.'] }
       ]
     }
   ]

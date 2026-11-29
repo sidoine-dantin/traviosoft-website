@@ -4,11 +4,12 @@ import { PRICES } from '../prices';
 const FREE = 'Gratuito con fatturazione annuale*';
 
 export const pricing: SiteContent['pricing'] = {
-  metaTitle: `Prezzi: Classic da ${PRICES.classic.yearly} EUR al mese, Premium da ${PRICES.premium.yearly} EUR | Traviosoft`,
+  metaTitle: `Prezzi: Classic da ${PRICES.classic.yearly} EUR al mese, Premium da ${PRICES.premium.yearly} EUR`,
   metaDescription:
-    `Due piani per agenzie di viaggio su misura e DMC. Classic gestisce tutta l’agenzia da ${PRICES.classic.yearly} EUR al mese; Premium aggiunge gruppi, più team, valute, acquisti e più marchi. ${PRICES.usersIncluded} utenti inclusi, avvio gratuito con fatturazione annuale.`,
+    `Due piani per agenzie di viaggio su misura e DMC: Classic gestisce tutta l’agenzia, Premium aggiunge gruppi, team, valute e marchi. ${PRICES.usersIncluded} utenti inclusi.`,
   title: 'Prezzi',
-  lead: 'Classic copre tutta l’agenzia, dalla prima richiesta all’ultima fattura. Premium aggiunge gruppi, più team, altre valute, acquisti e più marchi.',
+  productLink: 'Vedi il prodotto',
+  lead: 'Classic copre tutta l’agenzia, dalla prima richiesta all’ultima fattura. Premium aggiunge gruppi, più team, altre valute, ordini di acquisto ai fornitori e più marchi.',
   yearly: 'Annuale',
   monthly: 'Mensile',
   yearlyNote: 'Prezzi al mese, IVA esclusa.',
@@ -42,17 +43,17 @@ export const pricing: SiteContent['pricing'] = {
         { f: 'Richieste e preventivi con il tuo margine e le commissioni', classic: true, premium: true },
         { f: 'Catalogo con prezzi per stagione', classic: true, premium: true },
         { f: 'Agenzie partner ed estratti conto delle commissioni', classic: true, premium: true },
-        { f: 'Proposta di viaggio e itinerario giorno per giorno, con il tuo logo e i tuoi colori', classic: true, premium: true },
+        { f: 'Il preventivo come pagina web e l’itinerario giorno per giorno, con il tuo logo e i tuoi colori', classic: true, premium: true },
         { f: 'Documenti nella lingua del cliente', classic: true, premium: true },
-        { f: 'Più valute', classic: false, premium: true }
+        { f: 'Preventivi e prezzi dei fornitori in altre valute', classic: false, premium: true }
       ]
     },
     {
       title: 'Prenotare',
       rows: [
-        { f: 'Pratiche e prenotazioni, con le email dei fornitori archiviate sul viaggio', classic: true, premium: true },
-        { f: 'Voucher di servizio', classic: true, premium: true },
-        { f: 'Gruppi: liste dei viaggiatori, link a un modulo e rooming list', classic: false, premium: true },
+        { f: 'Le prenotazioni di ogni preventivo accettato, con le email dei fornitori conservate sul viaggio', classic: true, premium: true },
+        { f: 'Voucher di servizio per guide, autisti e hotel', classic: true, premium: true },
+        { f: 'Gruppi: liste dei viaggiatori, modulo compilato dai viaggiatori e rooming list', classic: false, premium: true },
         { f: 'Richieste di disponibilità e ordini di acquisto ai fornitori', classic: false, premium: true }
       ]
     },
@@ -62,18 +63,18 @@ export const pricing: SiteContent['pricing'] = {
         { f: 'Scadenze di pagamento e link di pagamento', classic: true, premium: true },
         { f: 'Promemoria di pagamento automatici', classic: false, premium: true },
         { f: 'Fatture e note di credito', classic: 'In Spagna: integrate. Altrove: tramite il tuo software di fatturazione', premium: 'In Spagna: integrate. Altrove: tramite il tuo software di fatturazione' },
-        { f: 'Dashboard', classic: true, premium: true },
-        { f: 'Esportazione contabile', classic: false, premium: true }
+        { f: 'Dashboard con vendite, viaggi e cassa', classic: true, premium: true },
+        { f: 'Esportazione verso il tuo software di contabilità', classic: false, premium: true }
       ]
     },
     {
       title: 'Team e collegamenti',
       rows: [
-        { f: 'Più team', classic: false, premium: true },
-        { f: 'Ruoli personalizzati', classic: false, premium: true },
+        { f: 'Più team, ognuno con i suoi clienti e i suoi viaggi', classic: false, premium: true },
+        { f: 'Ruoli su misura: chi vede e fa cosa', classic: false, premium: true },
         { f: 'Più marchi e società in un solo account', classic: false, premium: true },
-        { f: 'Connettore MCP per i tuoi strumenti di IA (Claude, ChatGPT e altri)', classic: true, premium: true },
-        { f: 'L’assistente integrato', classic: { text: 'Opzionale, con limiti di utilizzo', option: true }, premium: { text: 'Opzionale, con limiti di utilizzo', option: true } },
+        { f: 'Lavora in Traviosoft dall’assistente AI che usi già (Claude, ChatGPT, Mistral)', classic: true, premium: true },
+        { f: 'L’assistente AI dentro Traviosoft', classic: { text: 'Opzionale, con limiti di utilizzo', option: true }, premium: { text: 'Opzionale, con limiti di utilizzo', option: true } },
         { f: 'Accesso API, per collegare il tuo sito e altri software tramite il tuo sviluppatore', classic: false, premium: true }
       ]
     },
@@ -130,7 +131,7 @@ export const pricing: SiteContent['pricing'] = {
 };
 
 export const demo: SiteContent['demo'] = {
-  metaTitle: 'Demo del software per agenzie di viaggio | Traviosoft',
+  metaTitle: 'Demo del software per agenzie di viaggio',
   metaDescription:
     'Una chiamata di 30 minuti: un viaggio di esempio in Traviosoft dalla richiesta alla fattura, poi prezzi e domande.',
   title: 'Prenota una demo',
@@ -138,7 +139,7 @@ export const demo: SiteContent['demo'] = {
   agendaTitle: 'La chiamata',
   agenda: [
     { mins: '5', title: 'La tua agenzia', body: 'Dimensione del team, cosa vendi e gli strumenti che usi oggi.' },
-    { mins: '15', title: 'Un viaggio di esempio', body: 'La richiesta, il preventivo con il margine, le prenotazioni, il programma di viaggio, il pagamento e la fattura. Un viaggio di coppia, un gruppo incentive o un safari.' },
+    { mins: '15', title: 'Un viaggio di esempio', body: 'La richiesta, il preventivo con il margine, le prenotazioni, il programma di viaggio, il pagamento e la fattura.' },
     { mins: '10', title: 'Prezzi e domande', body: 'Il piano per il tuo team, l’importazione dei tuoi dati e le tue domande.' }
   ],
   afterTitle: 'Dopo la chiamata',
@@ -152,7 +153,7 @@ export const demo: SiteContent['demo'] = {
   bookBody: 'Per ora la prenotazione avviene via email. Inviaci il nome della tua agenzia, la dimensione del team e alcuni giorni che ti vanno bene, e ti rispondiamo con un orario.',
   emailLabel: 'Scrivi a',
   bookCta: 'Scegli un orario',
-  bookCalendarBody: '30 minuti su Google Meet. L’invito arriva via email.',
+  bookCalendarBody: '30 minuti su Google Meet, in inglese o in francese. L’invito arriva via email.',
   emailAltLabel: 'Oppure scrivi a',
   email: 'hola@traviosoft.com',
   faq: [
@@ -162,7 +163,7 @@ export const demo: SiteContent['demo'] = {
     },
     {
       q: 'Chi fa la demo?',
-      a: ['Una persona del team Traviosoft, in spagnolo, inglese o francese.']
+      a: ['Una persona del team Traviosoft, in inglese o in francese.']
     },
     {
       q: 'Devo preparare qualcosa?',
@@ -176,9 +177,9 @@ export const demo: SiteContent['demo'] = {
 };
 
 export const switching: SiteContent['switching'] = {
-  metaTitle: 'Passare da Excel a Traviosoft | Traviosoft',
+  metaTitle: 'Passare da Excel a Traviosoft',
   metaDescription:
-    'Come passare da Excel, Word e WhatsApp in piena stagione: cosa importiamo, cosa controlli tu e come continuare a gestire i viaggi in corso mentre ne avvii di nuovi.',
+    'Come passare da Excel, Word e WhatsApp in piena stagione: cosa importiamo, cosa controlli tu e come continuare i viaggi in corso mentre avvii i nuovi.',
   title: 'Passare a Traviosoft',
   lead: 'Il passaggio avviene per tappe, accanto ai viaggi che stai gestendo.',
   timelineTitle: 'Come funziona',
@@ -193,7 +194,7 @@ export const switching: SiteContent['switching'] = {
     },
     {
       title: 'Il tuo primo preventivo reale',
-      body: 'Configuriamo le tue regole di margine, IVA e commissioni e il tuo marchio, poi formiamo il tuo team in videochiamata. Prepari un preventivo reale con le tue tariffe. Siamo raggiungibili via email se ti blocchi.'
+      body: 'Configuriamo le tue regole di margine, IVA e commissioni e il tuo marchio, poi formiamo il tuo team in videochiamata. Prepari un preventivo reale con le tue tariffe. Rispondiamo alle tue domande via email.'
     },
     {
       title: 'Le nuove richieste entrano nell’app',
@@ -236,7 +237,7 @@ export const switching: SiteContent['switching'] = {
 };
 
 export const faqPage: SiteContent['faqPage'] = {
-  metaTitle: 'Domande frequenti | Traviosoft',
+  metaTitle: 'Domande frequenti',
   metaDescription:
     'Cosa fa Traviosoft, quanto costa, dove sono ospitati i tuoi dati e come funziona il passaggio da Excel.',
   title: 'Domande frequenti',
@@ -247,7 +248,7 @@ export const faqPage: SiteContent['faqPage'] = {
       items: [
         {
           q: 'Cos’è Traviosoft?',
-          a: ['Un gestionale web per agenzie di viaggio su misura e DMC. Copre la richiesta, il preventivo, la pratica e le prenotazioni, l’itinerario del cliente, i pagamenti e le fatture.']
+          a: ['Un gestionale web per agenzie di viaggio su misura e DMC. Copre le richieste, i preventivi, le prenotazioni, l’itinerario del cliente, i pagamenti e le fatture.']
         },
         {
           q: 'Più fornitori possono vendere lo stesso hotel o servizio?',
@@ -255,7 +256,7 @@ export const faqPage: SiteContent['faqPage'] = {
         },
         {
           q: 'Cosa vede il mio cliente?',
-          a: ['Un preventivo pulito con i nomi pensati per lui, prezzi a persona, cosa è incluso e cosa no, nella sua lingua e con il tuo marchio. Le tue tariffe nette e i tuoi margini restano riservati al tuo team.']
+          a: ['Un preventivo con il nome che scegli per ogni servizio e i prezzi per persona, nella sua lingua e con il tuo marchio. La pagina web del preventivo indica anche cosa è incluso e non incluso. I tuoi prezzi di acquisto e i tuoi margini restano riservati al tuo team.']
         },
         {
           q: 'Le mie guide e i miei autisti possono vedere il viaggio?',
@@ -266,8 +267,12 @@ export const faqPage: SiteContent['faqPage'] = {
           a: ['Sì. Fai il preventivo all’agenzia partner, tieni il suo cliente sul viaggio, aggiungi la commissione del partner e liquidala da un estratto conto per periodo.']
         },
         {
-          q: 'C’è un assistente di IA?',
-          a: ['Sì, come opzione in entrambi i piani, con limiti di utilizzo. Chiedigli cosa richiede la tua attenzione oggi, fagli preparare un preventivo dal tuo catalogo o trasformare il listino di un fornitore in prezzi del catalogo; ogni modifica attende il tuo OK. Collegare ai tuoi dati Traviosoft l’assistente di IA che usi già è incluso in entrambi i piani.']
+          q: 'Posso usare Traviosoft da Claude o ChatGPT?',
+          a: ['Sì, in entrambi i piani. Collega Claude, ChatGPT o Mistral, poi chiedi cosa ti aspetta, fai preparare un preventivo dal tuo catalogo o registra la conferma di un fornitore. Ti chiede conferma prima di ogni modifica e fa solo ciò che può fare la persona che lo ha collegato.']
+        },
+        {
+          q: 'C’è un assistente dentro Traviosoft?',
+          a: ['Sì, come opzione in entrambi i piani, con limiti di utilizzo. Chiedigli cosa richiede la tua attenzione oggi, fagli preparare un preventivo dal tuo catalogo o trasformare il listino di un fornitore in prezzi del catalogo; ogni modifica attende il tuo OK.']
         }
       ]
     },
@@ -326,39 +331,21 @@ export const faqPage: SiteContent['faqPage'] = {
 };
 
 export const about: SiteContent['about'] = {
-  metaTitle: 'Chi siamo | Traviosoft',
+  metaTitle: 'Informazioni su Traviosoft',
   metaDescription:
-    'Traviosoft è un software gestionale per agenzie di viaggi su misura e DMC. Assistenza via email dalle persone che sviluppano il prodotto, dati ospitati nell’UE.',
+    'Gestionale per agenzie di viaggio su misura e DMC: ogni viaggio in un unico posto, dalla prima richiesta alla fattura finale, con dati ospitati nell’UE.',
   title: 'Chi siamo',
-  lead: 'Traviosoft è un software gestionale per agenzie di viaggi su misura e DMC.',
+  lead: 'Traviosoft è un software gestionale per agenzie di viaggio su misura e DMC. Ogni viaggio è in un unico posto, dalla prima richiesta alla fattura finale.',
   blocks: [
-    {
-      title: 'Cosa fa',
-      body: [
-        'Traviosoft copre tutto il viaggio: richieste, preventivi costruiti servizio per servizio dalle tariffe nette, prenotazioni con più fornitori, documenti nella lingua del cliente, pagamenti e fatture.'
-      ]
-    },
-    {
-      title: 'Assistenza',
-      body: [
-        'L’assistenza è via email dalle persone che sviluppano il prodotto.'
-      ]
-    },
-    {
-      title: 'I tuoi dati',
-      body: [
-        'Ogni agenzia ha il suo spazio separato, ospitato nell’Unione europea. Puoi esportare i tuoi dati in qualsiasi momento.'
-      ]
-    }
-  ],
-  facts: [
-    { k: 'Per', v: 'Agenzie su misura e DMC' },
-    { k: 'Dati', v: 'Uno spazio privato per agenzia, ospitato nell’UE' }
+    { title: 'Pensato per i viaggi su misura', body: ['Ogni viaggio è diverso. Traviosoft calcola ogni servizio dalla tariffa netta del fornitore, lavora con più fornitori per servizio e gestisce gruppi, valute e documenti nella lingua del cliente.'] },
+    { title: 'Un viaggio, gli stessi numeri', body: ['Il preventivo accettato genera le prenotazioni, le scadenze e le fatture. Tutta l’agenzia lavora sugli stessi numeri, inseriti una sola volta.'] },
+    { title: 'I tuoi dati', body: ['Ogni agenzia ha il proprio spazio privato. I tuoi dati sono ospitati nell’Unione europea e puoi esportarli in qualsiasi momento.'] },
+    { title: 'Lavorare con noi', body: ['Configuriamo il tuo account e importiamo i tuoi dati insieme a te. L’assistenza è via email, con le persone che sviluppano Traviosoft.'] }
   ]
 };
 
 export const resources: SiteContent['resources'] = {
-  metaTitle: 'Risorse per agenzie di viaggio su misura | Traviosoft',
+  metaTitle: 'Risorse per agenzie di viaggio su misura',
   metaDescription:
     'Confronti, guide e un glossario per agenzie su misura e DMC che scelgono un gestionale. Linguaggio semplice, senza registrazione.',
   title: 'Risorse',
@@ -371,6 +358,7 @@ export const resources: SiteContent['resources'] = {
     { kind: 'glossary', title: 'Glossario', body: 'I termini delle agenzie di viaggio e del software, una riga ciascuno.' },
   ],
   glossaryTitle: 'Glossario',
+  glossaryMetaTitle: 'Glossario dei termini dei viaggi su misura',
   glossaryMeta:
     'Definizioni semplici dei termini usati da agenzie di viaggio su misura e DMC: tariffa netta, commissione, voucher, rooming list, acconto e altro.',
   glossaryLead: 'Le parole che usi ogni giorno, e quelle del software, una riga ciascuna.'

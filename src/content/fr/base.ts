@@ -25,7 +25,9 @@ export const footer: SiteContent['footer'] = {
   privacy: 'Confidentialité',
   terms: 'Conditions',
   notice: 'Mentions légales',
-  hosted: 'Hébergé dans l’UE',
+  appPrivacy: 'Confidentialité de l’app',
+  subprocessors: 'Sous-traitants',
+  hosted: 'Hébergé sur des serveurs en France',
   rights: 'Traviosoft',
   /** blog posts shown in the footer, with short labels */
   posts: [
@@ -37,10 +39,19 @@ export const footer: SiteContent['footer'] = {
   ],
   localLinks: [],
   consent: {
-    text: 'Avec votre accord, nous utilisons des cookies publicitaires pour mesurer les visites venues de nos annonces et vous montrer nos annonces sur d’autres sites. Vous pouvez changer d’avis à tout moment en bas de chaque page.',
-    accept: 'Accepter',
-    refuse: 'Refuser',
-    more: 'En savoir plus',
+    title: 'Cookies',
+    text: 'Nous utilisons des cookies nécessaires, par exemple pour retenir votre langue. Avec votre accord, nous utilisons aussi des cookies publicitaires pour mesurer nos annonces et les afficher sur d’autres sites.',
+    accept: 'Tout accepter',
+    refuse: 'Nécessaires uniquement',
+    preferences: 'Préférences',
+    necessary: 'Nécessaires',
+    necessaryText: 'Retenir votre langue et votre choix sur les cookies.',
+    alwaysOn: 'Toujours actifs',
+    measure: 'Mesure des annonces',
+    measureText: 'Google Ads compte les visites et les démos réservées qui viennent de nos annonces.',
+    retarget: 'Annonces sur d’autres sites',
+    retargetText: 'LinkedIn, Meta et Google retiennent votre visite, pour que nos annonces vous retrouvent sur leurs sites.',
+    save: 'Enregistrer mes choix',
     settings: 'Gérer les cookies',
     policy: 'Politique de confidentialité'
   }
@@ -58,6 +69,9 @@ export const common: SiteContent['common'] = {
   backToResources: 'Toutes les ressources',
   allResources: 'Voir toutes les ressources',
   perMonth: 'EUR / mois',
+  aiAsk: 'Ou demandez à votre assistant d’IA',
+  aiSee: 'Voir comment',
+  demoLine: 'Découvrez-le sur vos propres voyages',
   notFound: {
     title: 'Page introuvable',
     body: 'Il n’y a rien à cette adresse.'
@@ -139,12 +153,12 @@ export const visuals: SiteContent['visuals'] = {
     conWebsite: 'Site web', conWebsiteSub: 'Demandes depuis votre site', conAccounting: 'Comptabilité', conAccountingSub: 'Ventes, achats, paiements', conAi: 'Assistant IA', on: 'Actif',
     numLocale: 'fr-FR', date1: '14 mars', date2: '12 avr.', date3: '9 mai',
     net: 'Coût net', commission: 'Commission partenaire 10 %', sellPrice: 'Prix de vente',
-    commTitle: 'Commissions · Viajes Norte · avril', trip2Name: 'Lisbonne → Porto, 6 jours',
+    commTitle: 'Commissions · Agence partenaire · avril', trip2Name: 'Lisbonne → Porto, 6 jours',
     rooming: 'Rooming list · Hotel Alfonso XIII', double: 'Double', twin: 'Twin', single: 'Single',
     supplierDue: 'Prestataire · échéance', toPay: 'À payer',
     mailSubject: 'Votre devis · Andalousie, 8 jours', mailBody: 'Acompte de 30 % pour confirmer le voyage.', payDeposit: 'Payer l’acompte',
     settings: 'Réglages', langs: 'Langues', currencies: 'Devises',
-    smith: 'Famille Smith', atlas: 'Atlas Travel', books: 'Votre comptabilité',
+    smith: 'Famille Whitcombe', atlas: 'Famille Brooks', books: 'Votre comptabilité',
     countryTitle: 'Réglages par pays', vatScheme: 'Régime de TVA des agences de voyages', einvoice: 'Facturation électronique', einvoiceNote: 'Selon ce qu’exige votre pays'
   }
 };

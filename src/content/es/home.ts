@@ -2,9 +2,9 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Traviosoft: software para agencias a medida y DMC',
+  metaTitle: 'Software para agencias de viajes a medida y DMC',
   metaDescription:
-    `Solicitudes, presupuestos con tu margen, reservas, itinerarios, cobros y facturas en un solo sitio. Para agencias de viajes a medida y DMC. Desde ${PRICES.classic.yearly} EUR al mes, en la UE.`,
+    `Solicitudes, presupuestos con tu margen, reservas, itinerarios, cobros y facturas en un solo sitio, para agencias de viajes a medida y DMC.`,
   title: 'Software para agencias de viajes a medida y DMC',
   sub: 'Solicitudes, presupuestos, reservas, cobros y facturas, en un solo sitio.',
   proposal: {
@@ -49,66 +49,66 @@ export const home: SiteContent['home'] = {
         "day": "Día 2 · Martes 4 de mayo",
         "k": "Actividad",
         "t": "Mezquita-Catedral de Córdoba",
-        "s": "Su guía: Lucía"
+        "s": "Su guía: Valentina"
       }
     ]
   },
   tripTitle: "El recorrido de un viaje en Traviosoft",
   moments: [
-    {"rec": "Andalucía · 2 viajeros", "title": "La solicitud", "body": "Llega a la lista de solicitudes, con cuánto tiempo lleva esperando y el siguiente paso.", "go": "Ver las solicitudes", "job": "sell"},
-    {"rec": "Margen {margin} EUR", "title": "El presupuesto", "body": "Cada línea parte del coste del proveedor. Ve el margen del viaje antes de enviar la propuesta.", "go": "Ver los presupuestos", "job": "sell"},
-    {"rec": "Hotel en Sevilla: confirmado", "title": "Las reservas", "body": "Cuando el cliente acepta, cada proveedor recibe su solicitud, y su respuesta queda guardada en la línea.", "go": "Ver las reservas", "job": "book"},
-    {"rec": "Señal {deposit} EUR: pagada", "title": "Los pagos", "body": "Los vencimientos salen del presupuesto aceptado. El cliente paga desde el enlace del correo.", "go": "Ver los pagos", "job": "get-paid"},
-    {"rec": "Factura final: {total} EUR", "title": "La factura", "body": "Recoge las líneas del presupuesto aceptado.", "go": "Ver las facturas", "job": "get-paid"}
+    {"rec": "Andalucía · 2 viajeros", "title": "La solicitud", "body": "Llega a la lista de solicitudes, con cuánto tiempo lleva esperando y el siguiente paso.", "go": "Ver las solicitudes", "job": "sell#requests"},
+    {"rec": "Margen {margin} EUR", "title": "El presupuesto", "body": "Cada línea parte del coste del proveedor. Ves tu margen en el viaje antes de enviar el presupuesto.", "go": "Ver los presupuestos", "job": "sell#quotes"},
+    {"rec": "Hotel en Sevilla: confirmado", "title": "Las reservas", "body": "Cuando el cliente acepta, cada proveedor recibe su solicitud de reserva, y su respuesta queda guardada con el viaje.", "go": "Ver las reservas", "job": "book#order"},
+    {"rec": "Señal {deposit} EUR: pagada", "title": "Los pagos", "body": "Los vencimientos salen del presupuesto aceptado. El cliente paga desde el enlace del correo.", "go": "Ver los pagos", "job": "get-paid#schedule"},
+    {"rec": "Factura final: {total} EUR", "title": "La factura", "body": "Sale del presupuesto aceptado, con los mismos importes.", "go": "Ver las facturas", "job": "get-paid#invoices"}
   ],
   sitTitle: "Según su forma de trabajar",
   situations: [
     {
       "t": "Vendo a agencias, no al viajero",
       "s": "Comisiones, tarifas netas y la agencia que trae al cliente en cada presupuesto.",
-      "job": "sell"
+      "job": "sell#partners"
     },
     {
       "t": "Trabajo con grupos",
       "s": "Lista de viajeros, rooming list y un formulario que rellena cada viajero.",
-      "job": "book"
+      "job": "book#groups"
     },
     {
       "t": "Mis proveedores facturan en dólares o en dírhams",
-      "s": "Costes en su moneda, precios en la suya, con el tipo de cambio del presupuesto guardado.",
-      "job": "sell"
+      "s": "Costes en su moneda, precios en la tuya. Cada presupuesto conserva su tipo de cambio.",
+      "job": "setup#currencies"
     },
     {
       "t": "Trabajo con guías y conductores",
-      "s": "Hoja de servicio enviada al guía, y su pago seguido con el viaje.",
-      "job": "book"
+      "s": "El guía recibe los detalles del día por correo, y lo que le debes queda con el viaje.",
+      "job": "book#suppliers"
     },
     {
       "t": "Mis clientes pagan a plazos",
       "s": "Vencimientos fijados en el presupuesto, recordatorios y pago en línea.",
-      "job": "get-paid"
+      "job": "get-paid#schedule"
     },
     {
       "t": "Facturo en el régimen especial de agencias de viajes",
-      "s": "El IVA se calcula sobre su margen, con la mención del régimen en la factura.",
-      "job": "get-paid"
+      "s": "El IVA se calcula sobre tu margen, con la mención del régimen en la factura.",
+      "job": "setup#country"
     },
     {
       "t": "Mis tarifas cambian según la temporada",
       "s": "Precios por temporada, edad o día, y el presupuesto toma el precio de las fechas del viaje.",
-      "job": "sell"
+      "job": "sell#catalogue"
     },
     {
       "t": "Tenemos varias marcas o sociedades",
-      "s": "Cada una tiene sus documentos, sus menciones y su numeración de facturas.",
-      "job": "setup"
+      "s": "Cada una tiene su logo, sus documentos y sus números de factura.",
+      "job": "setup#brands"
     }
   ],
   baTitle: 'Antes y después',
   beforeTitle: 'Hoy',
   beforeScraps: [
     { i: 'sheet', t: 'Tarifas_2026_FINAL_v3.xlsx' },
-    { i: 'doc', t: 'Presupuesto García.docx' },
+    { i: 'doc', t: 'Presupuesto Olabarri.docx' },
     { i: 'chat', t: 'WhatsApp: "¿ha confirmado el hotel?"' },
     { i: 'bank', t: '¿Señal? mirar el banco' },
     { i: 'book', t: 'Números de factura en una libreta' },

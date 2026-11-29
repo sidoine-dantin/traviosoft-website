@@ -133,6 +133,24 @@ Every colour, shape, detail and movement has a reason the visitor could guess. I
 - The base banner names no vendors and says the least the law requires (what it is for, and where to change the choice). Vendors such as LinkedIn and Meta are named only where the law requires it: the detailed preferences and the cookie and privacy policy.
 - Accept is filled and stands out; Refuse has the same size and stays fully readable (CNIL and AEPD require refusing to be as easy as accepting). "Learn more" opens the privacy policy.
 
+## 13. Motion and click targets
+Same rule as the app (`apps/web/DESIGN.md` "Motion" in the monorepo): every movement has a reason, the more often something is seen the less it moves, and nothing a visitor waits on takes longer than 250 ms. Curves are `--ease-enter` (arrive, slowing down) and `--ease-exit` (leave, faster) in `globals.css`.
+
+| What | Motion |
+|---|---|
+| Product menu, language list | 120 ms fade from 97%, closes at once |
+| Phone menu | 200 ms fade and 8 px rise |
+| Cookie banner | corner card fades in and rises 8 px in 200 ms |
+| Buttons (demo, cookie choices, language, menu) | shrink to 97% while pressed, 100 ms; text links don't |
+| Text links with an arrow | text a little bolder, underline drops and extends under the arrow, arrow moves forward; text never moves up |
+| Cards | shadow deepens on hover; the card does not lift |
+| Phone header | slides away 200 ms reading down, back 250 ms on scroll up |
+| Home reveals (seen once) | 400 ms fade and 12 px rise; the messy pile drops in one scrap after another with a small settle; the tidy side follows after 250 ms; the two price coins roll a short way into their tilt in 500 ms |
+| Hero background (circles, dotted route) | parallax while scrolling, desktop only: the large circle trails the page by 35%, the small one by 20%, the route and its stops by 10% |
+| Hero phone | still |
+
+Reduced motion turns every animation and transition off. Click targets: header links are at least 40 px tall, buttons and phone links 44 px or more (`MOBILE.md`).
+
 ## When the owner asks to remove something
 
 Delete it. Do not move it elsewhere or reword it.

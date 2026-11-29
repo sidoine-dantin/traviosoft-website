@@ -10,7 +10,7 @@ const gdpr: Article = {
   kind: 'guide',
   slug: 'gdpr-travel-agency',
   metaTitle: 'GDPR and travel agencies: what the regulation says',
-  metaDescription: 'What the GDPR (Regulation (EU) 2016/679) says on the topics a travel agency meets: principles, legal bases, health data, children, retention, rights, processors, breaches, transfers outside the EU and fines.',
+  metaDescription: 'What the GDPR says on the topics a travel agency meets: legal bases, health data, children, retention, rights, processors, breaches, transfers and fines.',
   title: 'GDPR and travel agencies: what the regulation says',
   lead: 'The General Data Protection Regulation (Regulation (EU) 2016/679) applies to the personal data of travellers, clients and contacts. This page summarises the articles that relate to the work of a travel agency, with links to the text.',
   updated: UPDATED,
@@ -63,8 +63,8 @@ const euVat: Article = {
   key: 'eu-vat-travel',
   kind: 'guide',
   slug: 'eu-vat-margin-scheme-travel-agents-vida',
-  metaTitle: 'EU VAT for travel agents: the margin scheme and VAT in the Digital Age (ViDA)',
-  metaDescription: 'The EU special VAT scheme for travel agents (articles 306 to 310 of the VAT Directive) and what the VAT in the Digital Age package adopted in 2025 sets out, with its dates.',
+  metaTitle: 'EU VAT for travel agents: margin scheme and ViDA',
+  metaDescription: 'The EU special VAT scheme for travel agents (articles 306 to 310 of the VAT Directive) and the dates set by the ViDA package adopted in 2025.',
   title: 'EU VAT for travel agents: the margin scheme and ViDA',
   lead: 'The EU VAT Directive has a special scheme for travel agents, under which VAT applies to the margin. In 2025, the EU adopted the VAT in the Digital Age package (ViDA), which brings digital reporting and e-invoicing for cross-border sales between businesses from 2030.',
   updated: UPDATED,
@@ -96,7 +96,7 @@ const euVat: Article = {
       '1 January 2035: Member States with a domestic real-time reporting obligation align their systems with the EU model and standards.'
     ] },
     { type: 'h2', text: 'In Traviosoft', id: 'traviosoft' },
-    { type: 'p', text: 'In Traviosoft, invoices are made from the trip, with the mention of the travel agency scheme when you switch it on.' },
+    { type: 'p', text: 'In Traviosoft, invoices are made from the trip, with the wording of the travel agency scheme when you switch it on.' },
     { type: 'p', text: 'Official sources: European Commission, [VAT special schemes](https://taxation-customs.ec.europa.eu/special-schemes_en), [VAT in the Digital Age](https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en) and [adoption of the ViDA package](https://taxation-customs.ec.europa.eu/news/adoption-vat-digital-age-package-2025-03-11_en).' }
   ]
 };
@@ -105,8 +105,8 @@ const netRates: Article = {
   key: 'net-commissionable-rates',
   kind: 'guide',
   slug: 'net-rates-vs-commissionable-rates',
-  metaTitle: 'Net rates and commissionable rates in travel: definitions and examples',
-  metaDescription: 'What net rates and commissionable rates mean in travel, how a markup and a commission are calculated, and the difference between markup and margin, with worked examples.',
+  metaTitle: 'Net and commissionable rates in travel, with examples',
+  metaDescription: 'What net and commissionable rates mean in travel, how a markup and a commission are calculated, and how markup differs from margin, with worked examples.',
   title: 'Net rates and commissionable rates',
   lead: 'Suppliers sell to travel agencies and DMCs in two main ways. A net rate is the price the agency pays, and the agency sets its own selling price on top. A commissionable rate is a selling price fixed by the supplier, and the agency earns a percentage of it.',
   updated: UPDATED,
@@ -130,9 +130,9 @@ const netRates: Article = {
     { type: 'p', text: 'A DMC or tour operator that sells through other agencies often works the other way round: it sets a commissionable price and pays the selling agency a commission.' },
     { type: 'p', text: 'Example: a DMC builds a trip from 1,000 EUR of net costs and prices it at 1,300 EUR for the traveller, with a 10% commission for the selling agency. The selling agency earns 130 EUR, and the DMC keeps 1,170 EUR, which is 170 EUR above its costs.' },
     { type: 'h2', text: 'Where taxes come in', id: 'taxes' },
-    { type: 'p', text: 'How VAT applies to the markup or to the commission depends on the country and on whether the agency sells in its own name or as an intermediary. The pages in "Invoicing by country" describe the rules in several countries.' },
+    { type: 'p', text: 'How VAT applies to the markup or to the commission depends on the country and on whether the agency sells in its own name or as an intermediary. The pages in “Invoicing by country” describe the rules in several countries.' },
     { type: 'h2', text: 'In Traviosoft', id: 'traviosoft' },
-    { type: 'p', text: 'In Traviosoft, a pricing procedure turns net rates into selling prices, with the margin, the VAT and the commission when a partner agency sells the trip.' },
+    { type: 'p', text: 'In Traviosoft, your pricing rules turn net rates into selling prices, with the margin, the VAT and the commission when a partner agency sells the trip.' },
     { type: 'h2', text: 'Questions', id: 'faq' },
     {
       type: 'faq',

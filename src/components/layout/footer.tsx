@@ -1,7 +1,9 @@
 import { Link } from '@/i18n/navigation';
 import { Logo } from '@/components/site/logo';
-import type { SiteContent } from '@/content/types';
+import { JOB_ORDER, type SiteContent } from '@/content/types';
 import { CookieSettingsLink } from '@/components/site/consent';
+import { Parallax } from '@/components/site/parallax';
+import { RouteTraveller } from '@/components/site/route-traveller';
 
 export default function Footer({ c }: { c: SiteContent }) {
   const f = c.footer;
@@ -11,6 +13,17 @@ export default function Footer({ c }: { c: SiteContent }) {
   const hasPost = (slug: string) => c.articles.some(a => a.slug === slug);
   return (
     <footer className="foot">
+      {/* The home hero's background, drawn the other way round: a trip route that ends here, with its last stop. */}
+      <svg className="foot-bg" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g data-depth=".3"><circle cx="1290" cy="470" r="280" fill="var(--deep)" opacity=".5" /></g>
+        <g data-depth=".18"><circle cx="120" cy="40" r="190" fill="var(--cream)" opacity=".06" /></g>
+        <g data-depth=".08">
+          <path data-route d="M-30 90 C 220 40, 360 260, 620 300 S 1000 180, 1180 330 S 1380 470, 1480 430" fill="none" stroke="var(--yellow)" strokeWidth="4" strokeDasharray="0 16" strokeLinecap="round" opacity=".3" />
+          <circle data-route-dot cx="1180" cy="330" r="9" fill="var(--yellow)" opacity=".8" />
+        </g>
+      </svg>
+      <Parallax anchor="bottom" />
+      <RouteTraveller />
       <div className="wrap">
         <div className="foot-grid">
           <div className="foot-brand">
@@ -20,7 +33,7 @@ export default function Footer({ c }: { c: SiteContent }) {
           <div>
             <h4>{f.product}</h4>
             <ul>
-              {(['sell', 'book', 'get-paid', 'setup'] as const).map(s => (
+              {JOB_ORDER.map(s => (
                 <li key={s}><Link href={`/${s}`}>{c.jobs[s].name}</Link></li>
               ))}
               <li><Link href="/pricing">{c.nav.pricing}</Link></li>
@@ -41,6 +54,8 @@ export default function Footer({ c }: { c: SiteContent }) {
               <li><Link href="/legal/privacy">{f.privacy}</Link></li>
               <li><Link href="/legal/terms">{f.terms}</Link></li>
               <li><Link href="/legal/notice">{f.notice}</Link></li>
+              <li><Link href="/legal/app-privacy">{f.appPrivacy}</Link></li>
+              <li><Link href="/legal/subprocessors">{f.subprocessors}</Link></li>
               <CookieSettingsLink label={f.consent.settings} />
             </ul>
           </div>
