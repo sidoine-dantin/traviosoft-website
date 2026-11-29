@@ -141,30 +141,46 @@ export const home: SiteContent['home'] = {
     { k: 'Datos', v: 'Un espacio privado por agencia, alojado en la UE' },
     { k: 'Idiomas', v: 'Documentos en español, catalán, inglés, francés e italiano' }
   ],
-  docs: {
-      "title": "Todos los documentos del viaje",
-      "lead": "Cada uno sale del presupuesto y lleva tu logo, así que los importes coinciden hasta la factura final.",
-      "aria": "Los documentos del viaje por Andalucía: propuesta de viaje, email de la señal, factura de señal, solicitud de reserva al hotel, bono de servicio del guía y factura final.",
-      "quote": "Propuesta de viaje",
-      "payKind": "Email",
-      "payTitle": "Señal de tu viaje",
-      "payDue": "Antes del 3 de febrero de 2027",
-      "payButton": "Pagar online",
-      "depositInvoice": "Factura de señal",
-      "depositLine": "Señal recibida",
-      "paid": "Pagada",
-      "bookingKind": "Solicitud de reserva",
-      "bookingTitle": "Hotel en el casco antiguo de Sevilla",
-      "bookingDates": "Del 3 al 6 de mayo de 2027 · 3 noches",
-      "bookingRoom": "1 habitación doble · 2 adultos",
-      "confirmed": "Confirmada",
-      "sheetKind": "Bono de servicio",
-      "sheetTitle": "Mezquita-Catedral de Córdoba",
-      "sheetWhen": "Martes 4 de mayo · 9:30",
-      "sheetMeet": "Punto de encuentro: Puerta del Perdón",
-      "sheetPax": "2 viajeros",
-      "finalInvoice": "Factura final",
-      "tripTotal": "Total del viaje",
-      "balanceDue": "A pagar"
+  fan: {
+      "title": "Propuestas de viaje con los colores de cada marca",
+      "lead": "Cada viaje pertenece a una de tus marcas, y su propuesta lleva el logo y los colores de esa marca.",
+      "aria": "Cinco propuestas de viaje de una agencia, cada una con los colores de su marca",
+      "cards": [
+          {
+              "brand": "Expediciones",
+              "trip": "Patagonia, 14 días",
+              "who": "Familia Ellis",
+              "dates": "Del 6 al 19 de diciembre de 2027",
+              "total": 14200
+          },
+          {
+              "brand": "Familias",
+              "trip": "Marrakech y el Atlas, 6 días",
+              "who": "Familia Olabarri",
+              "dates": "Del 12 al 17 de abril de 2027",
+              "total": 4380
+          },
+          {
+              "brand": "",
+              "trip": "Andalucía, 8 días",
+              "who": "Iris y Noah",
+              "dates": "Del 3 al 10 de mayo de 2027",
+              "total": 2660
+          },
+          {
+              "brand": "Lunas de miel",
+              "trip": "Costa Amalfitana, 7 días",
+              "who": "Clara y James",
+              "dates": "Del 5 al 11 de junio de 2027",
+              "total": 5940
+          },
+          {
+              "brand": "Grupos",
+              "trip": "Kioto y Tokio, 12 días",
+              "who": "Grupo Müller, 14 viajeros",
+              "dates": "Del 2 al 13 de octubre de 2027",
+              "total": 38600
+          }
+      ]
   }
 };

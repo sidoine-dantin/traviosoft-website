@@ -49,8 +49,8 @@ Every colour, shape, detail and movement has a reason the visitor could guess. I
 
 ## 5. Shape and motion
 
-- Tilt is fine when it means something: the messy "before" pile (overlapping, tilted notes), the two price circles turned in opposite directions, and the fan of one trip's documents on the home (separate documents laid side by side in the order they go out, each later one on top of the one before so every left edge stays readable). Product cards stay straight.
-- The documents fan applies on the home only. It does not apply to product pages, where each visual is one straight screen. Its documents are drawn on the surface colour with one tab colour for every document (a colour per document would read as a meaning).
+- Tilt is fine when it means something: the messy "before" pile (overlapping, tilted notes), the two price circles turned in opposite directions, and the stacked-card showcase on the home (the owner's reference method, 29 Nov 2026: one card design duplicated in several colours, turned a little and overlapped, the middle card in front). Product cards stay straight.
+- The stacked-card showcase applies on the home only; product pages keep one straight visual per topic. Its colours have a reason: each card is a proposal of another brand of the agency, in that brand's colours. It is the one place on the website with a gradient: each card shades from its colour to a darker tone of the same hue (never two hues, never to white or black).
 - Subtle motion is welcome: elements in the home hero move at different speeds as you scroll (desktop only, off when the system asks for reduced motion); link hover where the text gets slightly bolder (a light shadow, not thick), the underline drops a little and extends under the arrow as it moves forward (the text never moves up). "See how" links show no underline until hover.
 - Background dotted routes: clean organic curves without hand-drawn wobbles, continuous, wandering left and right with a few loops, spread from top to bottom, both ends off screen, always behind the content.
 
@@ -126,7 +126,7 @@ Same rule as the app (`apps/web/DESIGN.md` "Motion" in the monorepo): every move
 | Home reveals (seen once) | 400 ms fade and 12 px rise; the messy pile drops in one scrap after another with a small settle; the tidy side follows after 250 ms; the two price coins roll a short way into their tilt in 500 ms |
 | Hero background (circles, dotted route) | parallax while scrolling, desktop only: the large circle trails the page by 35%, the small one by 20%, the route and its stops by 10% |
 | Hero phone | still |
-| Documents fan (seen once) | opens from one pile into the fan in 450 ms, one document 35 ms after the other; on hover a document comes to the front and its shadow deepens (it does not lift) |
+| Stacked cards (seen once) | open from one pile into the fan in 450 ms, one card 35 ms after the other; on hover a card comes to the front and its shadow deepens (it does not lift) |
 
 Reduced motion turns every animation and transition off. Click targets: header links are at least 40 px tall, buttons and phone links 44 px or more (`MOBILE.md`).
 

@@ -141,30 +141,46 @@ export const home: SiteContent['home'] = {
     { k: 'Données', v: 'Un espace privé par agence, hébergé dans l’UE' },
     { k: 'Langues', v: 'Documents en espagnol, catalan, anglais, français et italien' }
   ],
-  docs: {
-      "title": "Tous les documents du voyage",
-      "lead": "Chacun part du devis et porte votre logo, et les montants concordent jusqu’à la facture finale.",
-      "aria": "Les documents du voyage en Andalousie : proposition de voyage, e-mail d’acompte, facture d’acompte, demande de réservation à l’hôtel, fiche de service du guide et facture finale.",
-      "quote": "Proposition de voyage",
-      "payKind": "E-mail",
-      "payTitle": "Acompte de votre voyage",
-      "payDue": "À régler avant le 3 février 2027",
-      "payButton": "Payer en ligne",
-      "depositInvoice": "Facture d’acompte",
-      "depositLine": "Acompte reçu",
-      "paid": "Payée",
-      "bookingKind": "Demande de réservation",
-      "bookingTitle": "Hôtel du centre historique de Séville",
-      "bookingDates": "Du 3 au 6 mai 2027 · 3 nuits",
-      "bookingRoom": "1 chambre double · 2 adultes",
-      "confirmed": "Confirmée",
-      "sheetKind": "Fiche de service",
-      "sheetTitle": "Mosquée-Cathédrale de Cordoue",
-      "sheetWhen": "Mardi 4 mai · 9 h 30",
-      "sheetMeet": "Rendez-vous : Puerta del Perdón",
-      "sheetPax": "2 voyageurs",
-      "finalInvoice": "Facture finale",
-      "tripTotal": "Total du voyage",
-      "balanceDue": "Reste à payer"
+  fan: {
+      "title": "Des propositions de voyage aux couleurs de chaque marque",
+      "lead": "Chaque voyage appartient à l’une de vos marques, et sa proposition porte le logo et les couleurs de cette marque.",
+      "aria": "Cinq propositions de voyage d’une agence, chacune aux couleurs de sa marque",
+      "cards": [
+          {
+              "brand": "Expéditions",
+              "trip": "Patagonie, 14 jours",
+              "who": "Famille Ellis",
+              "dates": "Du 6 au 19 décembre 2027",
+              "total": 14200
+          },
+          {
+              "brand": "Familles",
+              "trip": "Marrakech et l’Atlas, 6 jours",
+              "who": "Famille Olabarri",
+              "dates": "Du 12 au 17 avril 2027",
+              "total": 4380
+          },
+          {
+              "brand": "",
+              "trip": "Andalousie, 8 jours",
+              "who": "Iris et Noah",
+              "dates": "Du 3 au 10 mai 2027",
+              "total": 2660
+          },
+          {
+              "brand": "Voyages de noces",
+              "trip": "Côte amalfitaine, 7 jours",
+              "who": "Clara et James",
+              "dates": "Du 5 au 11 juin 2027",
+              "total": 5940
+          },
+          {
+              "brand": "Groupes",
+              "trip": "Kyoto et Tokyo, 12 jours",
+              "who": "Groupe Müller, 14 voyageurs",
+              "dates": "Du 2 au 13 octobre 2027",
+              "total": 38600
+          }
+      ]
   }
 };

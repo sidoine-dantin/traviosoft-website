@@ -299,8 +299,8 @@ export type SiteContent = {
     baTitle: string; beforeTitle: string; beforeScraps: { i: ScrapIcon; t: string }[]; afterTitle: string; afterBody: string;
     priceTitle: string; priceBody: string; priceImport: string; priceFree: string; priceFreeNote: string; extraUserLine: string; coin1: string; coin2: string; coinUsers: string; priceNote: string; priceLink: string;
     facts: { k: string; v: string }[];
-    /** The fan of documents one trip produces (DocFan), between "Before and after" and Pricing. */
-    docs: DocFanText;
+    /** The stacked-card showcase (BrandFan), between "Before and after" and Pricing. */
+    fan: BrandFanText;
   };
   jobs: Record<JobSlug, JobPage>;
   ai: AiText;
@@ -351,13 +351,8 @@ export type SiteContent = {
   glossary: GlossaryTerm[];
 };
 
-/** Words on the fanned documents of the home's sample trip (DocFan). Trip name, travellers, dates and "Total due" come from home.proposal. */
-export type DocFanText = {
+/** The stacked-card showcase on the home (BrandFan): one travel proposal card per brand of the agency. brand is empty for the main brand. */
+export type BrandFanText = {
   title: string; lead: string; aria: string;
-  quote: string;
-  payKind: string; payTitle: string; payDue: string; payButton: string;
-  depositInvoice: string; depositLine: string; paid: string;
-  bookingKind: string; bookingTitle: string; bookingDates: string; bookingRoom: string; confirmed: string;
-  sheetKind: string; sheetTitle: string; sheetWhen: string; sheetMeet: string; sheetPax: string;
-  finalInvoice: string; tripTotal: string; balanceDue: string;
+  cards: { brand: string; trip: string; who: string; dates: string; total: number }[];
 };

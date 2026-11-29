@@ -4,7 +4,7 @@ import { useEffect } from 'react';
 
 /**
  * Home page motion. Turns on html.motion (so nothing is hidden without JS or for people who ask
- * for reduced motion), then reveals [data-reveal], .scraps, the after card, the fan of documents and the price coins as each comes into view.
+ * for reduced motion), then reveals [data-reveal], .scraps, the after card, the stacked proposal cards and the price coins as each comes into view.
  */
 export function HomeMotion() {
   useEffect(() => {
@@ -24,7 +24,7 @@ export function HomeMotion() {
     // top is a fifth of the screen above the bottom edge: otherwise a tall box (the price card on a
     // phone) starts its animation while the part that moves is still below the screen.
     }, { threshold: 0, rootMargin: '0px 0px -20% 0px' });
-    document.querySelectorAll('[data-reveal], .scraps, .ba .after, .coins .coin, .fan').forEach(el => reveal.observe(el));
+    document.querySelectorAll('[data-reveal], .scraps, .ba .after, .coins .coin, .bfan').forEach(el => reveal.observe(el));
 
     return () => { reveal.disconnect(); root.classList.remove('motion'); };
   }, []);
