@@ -90,7 +90,7 @@ Every colour, shape, detail and movement has a reason the visitor could guess. I
 - Show the real output only if it matches the app. If it cannot be accurate, show nothing (the example trips page was removed for this reason).
 - No screens of the app on the site: they show too much, age fast and invite copying. The visuals are the client documents (proposal, itinerary on a phone) and text.
 - Devices are drawn generic: a phone may look phone-like but carries no maker's frame, logo or name.
-- The sample agency on documents is "Your agency". No invented brand or person names.
+- The sample agency on documents is "Your agency" (a second brand is "Your second brand"). Clients, travellers and suppliers in examples have invented names that match no real client or supplier, the same names as in the videos.
 - No third-party logos (Word, Excel, WhatsApp, banks): their brand rules forbid it. Name them in plain text and use our own grey icons.
 - No faces, names, testimonials, client logos, stars, ratings or review scores.
 
