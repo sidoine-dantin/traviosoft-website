@@ -15,7 +15,14 @@ export const SITE_ID = `${baseUrl}/#website`;
 export const SOFTWARE_ID = `${baseUrl}/#software`;
 
 /** Traviosoft's own public profiles, for the Organization schema (sameAs). Add each one once it is live. */
-export const PROFILES = ['https://www.linkedin.com/company/traviosoft'];
+export const PROFILES = [
+  'https://www.linkedin.com/company/traviosoft',
+  'https://www.facebook.com/profile.php?id=61596856733846',
+  'https://www.instagram.com/traviosoft/'
+];
+
+/** Other spellings people type for the brand, so search engines read them as the same name. */
+export const BRAND_ALT_NAMES = ['traviosoft.com', 'Travio Soft'];
 
 /** Pages that exist in every locale, with the same path. */
 export const pagePaths = [

@@ -13,7 +13,7 @@ import { ScrollTop } from '@/components/site/scroll-top';
 import { PRICES } from '@/content/prices';
 import { getContent } from '@/content';
 import { LANG_TAG, JOB_ORDER, type Locale } from '@/content/types';
-import { baseUrl, siteName, ORG_ID, SITE_ID, SOFTWARE_ID, PROFILES } from '@/lib/seo';
+import { baseUrl, siteName, ORG_ID, SITE_ID, SOFTWARE_ID, PROFILES, BRAND_ALT_NAMES } from '@/lib/seo';
 import '../globals.css';
 
 const bricolage = Bricolage_Grotesque({
@@ -116,13 +116,14 @@ export default async function LocaleLayout({ children, params }: Props) {
     '@type': 'Organization',
     '@id': ORG_ID,
     name: siteName,
+    alternateName: BRAND_ALT_NAMES,
     url: baseUrl,
     logo: { '@type': 'ImageObject', url: `${baseUrl}/logo.png`, width: 512, height: 512 },
     description: c.footer.tagline,
     email: 'contact@traviosoft.com',
     sameAs: PROFILES
   };
-  const site = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE_ID, name: siteName, url: `${baseUrl}/`, inLanguage: routing.locales, publisher: { '@id': ORG_ID } };
+  const site = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE_ID, name: siteName, alternateName: BRAND_ALT_NAMES, url: `${baseUrl}/`, inLanguage: routing.locales, publisher: { '@id': ORG_ID } };
 
   // The four product pages sit under Product; the AI assistant has its own item beside it.
   const jobs = JOB_ORDER.filter(s => s !== 'ai-assistant').map(s => ({
