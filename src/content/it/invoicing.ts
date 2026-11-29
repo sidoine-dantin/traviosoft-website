@@ -5,14 +5,16 @@ const UPDATED = '2026-11-14';
 type Country = {
   key: string; slug: string; metaTitle: string; metaDescription: string; title: string; lead: string; card: string;
   scheme: string[]; invoice: string[]; einvoice: string[]; change: string[]; tool: string; faq: Faq[]; sources: string;
+  /** Data in cui è stata scritta questa guida, se diversa dalle altre (ISO e come scritta nell’avviso). */
+  written?: { iso: string; text: string };
 };
 
 function guide(c: Country): Article {
   return {
     key: c.key, kind: 'invoicing', slug: c.slug, metaTitle: c.metaTitle, metaDescription: c.metaDescription,
-    title: c.title, lead: c.lead, updated: UPDATED, card: c.card,
+    title: c.title, lead: c.lead, updated: c.written?.iso ?? UPDATED, card: c.card,
     blocks: [
-      { type: 'callout', text: 'Informazioni generali, scritte il 14 novembre 2026. Non sono una consulenza legale o fiscale e non hanno valore legale. Regole e date cambiano: controlla le fonti ufficiali in fondo a questa pagina o rivolgiti a un consulente qualificato. Traviosoft non risponde delle decisioni prese sulla base di questa pagina.' },
+      { type: 'callout', text: `Informazioni generali, scritte il ${c.written?.text ?? '14 novembre 2026'}. Non sono una consulenza legale o fiscale e non hanno valore legale. Regole e date cambiano: controlla le fonti ufficiali in fondo a questa pagina o rivolgiti a un consulente qualificato. Traviosoft non risponde delle decisioni prese sulla base di questa pagina.` },
       { type: 'h2', text: 'Il regime IVA delle agenzie di viaggio', id: 'regime' },
       ...c.scheme.map(text => ({ type: 'p' as const, text })),
       ...(c.invoice.length ? [{ type: 'h2' as const, text: 'Cosa riporta la fattura', id: 'fattura' }, { type: 'list' as const, items: c.invoice }] : []),
@@ -149,6 +151,43 @@ const countries: Country[] = [
       { q: 'Un PDF inviato per email vale ancora tra imprese?', a: ['No, non dal 1° gennaio 2026. Deve essere una fattura elettronica strutturata.'] }
     ],
     sources: 'Fonte ufficiale: [efacture.belgium.be](https://efacture.belgium.be/fr/article/les-factures-electroniques-structurees-entre-entreprises-sont-obligatoires-depuis-2026).'
+  },
+  {
+    key: 'invoicing-italy',
+    slug: 'fatturazione-agenzia-di-viaggi-italia',
+    metaTitle: 'Fatturazione delle agenzie di viaggio in Italia: art. 74-ter',
+    metaDescription: 'Come fattura un’agenzia di viaggi in Italia: il regime dell’articolo 74-ter, l’IVA sul margine, la fattura senza IVA separata, il nuovo articolo 141 del Testo unico IVA dal 2027 e la fattura elettronica.',
+    title: 'Fatturazione per le agenzie di viaggio in Italia',
+    lead: 'In Italia, i pacchetti turistici organizzati dalle agenzie di viaggio seguono il regime speciale dell’articolo 74-ter del DPR 633/1972: l’IVA si calcola sul margine e la fattura non indica l’imposta separatamente. Dal 1° gennaio 2027 la stessa regola si trova nell’articolo 141 del nuovo Testo unico IVA.',
+    card: 'Il regime 74-ter, la fattura senza IVA separata, il Testo unico IVA dal 2027 e lo SdI.',
+    written: { iso: '2026-11-29', text: '29 novembre 2026' },
+    scheme: [
+      'L’articolo 74-ter del DPR 633/1972 considera come un’unica prestazione di servizi i pacchetti turistici che l’agenzia organizza (viaggi, vacanze, circuiti tutto compreso e servizi connessi) verso un corrispettivo globale. Si applica anche quando l’agenzia opera tramite mandatari, e non si applica all’agenzia che agisce in nome e per conto dei clienti.',
+      'La base imponibile è il margine: il corrispettivo dovuto all’agenzia meno i costi sostenuti per i beni e i servizi forniti da terzi a diretto vantaggio dei viaggiatori, al lordo della relativa IVA. L’IVA su questi costi non è detraibile.',
+      'La parte della prestazione eseguita fuori dall’Unione europea non è soggetta a imposta; dal 2027 l’articolo 141 la indica come non imponibile.',
+      'Dal 1° gennaio 2027 il Testo unico IVA (D.Lgs. 19 gennaio 2026, n. 10) sostituisce l’articolo 74-ter: la stessa disciplina si trova nell’articolo 141, intitolato «Disposizioni per le agenzie di viaggio e turismo».'
+    ],
+    invoice: [
+      'Per i pacchetti turistici la fattura si emette senza indicare separatamente l’imposta.',
+      'Il momento impositivo è il pagamento integrale del corrispettivo, oppure l’inizio del viaggio o del soggiorno se avviene prima.',
+      'Se la vendita passa da intermediari, la fattura può essere emessa entro il mese successivo; per le provvigioni corrisposte a ciascun intermediario, l’agenzia organizzatrice emette una fattura riepilogativa mensile.',
+      'La direttiva IVA europea (articolo 226) prevede in fattura la menzione «regime del margine — agenzie di viaggio».'
+    ],
+    einvoice: [
+      'Tra soggetti residenti o stabiliti in Italia le fatture si emettono solo in formato elettronico tramite il Sistema di Interscambio (SdI), anche verso i consumatori: articolo 1, comma 3, del D.Lgs. 127/2015, nel testo in vigore fino al 31 dicembre 2026.',
+      'Dal 1° gennaio 2027 il D.Lgs. 10/2026 abroga quell’articolo e riunisce le norme IVA nel Testo unico.'
+    ],
+    change: [
+      'Se il costo dei servizi cambia dopo il contratto e il margine aumenta, la maggiore imposta resta a carico dell’agenzia; se diminuisce, il viaggiatore non ha diritto al rimborso della minore imposta.',
+      'Per l’organizzazione di convegni, congressi e simili l’agenzia può applicare il regime ordinario e detrarre l’IVA sui servizi acquistati; se usa entrambi i regimi, registra le operazioni separatamente.'
+    ],
+    tool: OUTSIDE_SPAIN,
+    faq: [
+      { q: 'Cos’è il regime 74-ter?', a: ['È il regime speciale IVA delle agenzie di viaggio che organizzano pacchetti turistici: l’imposta si calcola sul margine e la fattura non la indica separatamente.'] },
+      { q: 'Cosa cambia con il Testo unico IVA?', a: ['Dal 1° gennaio 2027 le regole dell’articolo 74-ter si trovano nell’articolo 141 del Testo unico IVA (D.Lgs. 10/2026), con le stesse regole principali: IVA sul margine, fattura senza imposta separata e trattamento dei servizi resi fuori dall’Unione europea.'] },
+      { q: 'Il margine sui viaggi fuori dall’UE è tassato?', a: ['La parte della prestazione eseguita fuori dall’Unione europea non è soggetta a imposta secondo l’articolo 74-ter; dal 2027 l’articolo 141 del Testo unico IVA la indica come non imponibile.'] }
+    ],
+    sources: 'Fonti ufficiali: [articolo 74-ter del DPR 633/1972](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1972-10-26;633~art74ter), [articoli 141, 170 e 171 del Testo unico IVA, D.Lgs. 10/2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-01-19;10~art141) e [articolo 1 del D.Lgs. 127/2015](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-05;127~art1) su Normattiva; la [direttiva IVA 2006/112/CE](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:02006L0112-20250414) su EUR-Lex.'
   }
 ];
 

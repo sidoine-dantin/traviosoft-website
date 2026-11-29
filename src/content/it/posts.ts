@@ -353,7 +353,7 @@ const invoicing: Article = {
   lead: "In un’agenzia di viaggi, la fattura arriva alla fine di una catena: il preventivo che il cliente accetta, l’acconto e il saldo, il costo di ogni fornitore e poi i file che riceve il commercialista. Questa pagina segue la catena per un viaggio su misura.",
   updated: '2026-11-28',
   card: "Fatture di acconto e di saldo, note di credito, il margine per viaggio e i file per il commercialista.",
-  related: ['eu-vat-travel', 'invoicing-france', 'invoicing-spain', 'quote-with-margins', 'net-commissionable-rates'],
+  related: ['invoicing-italy', 'eu-vat-travel', 'invoicing-france', 'invoicing-spain', 'quote-with-margins', 'net-commissionable-rates'],
   blocks: [
     { type: 'callout', text: INV_DISCLAIMER },
     { type: 'h2', text: "Cosa distingue la fatturazione di un’agenzia di viaggi", id: 'specifics' },
