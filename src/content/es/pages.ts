@@ -153,7 +153,7 @@ export const demo: SiteContent['demo'] = {
   bookCta: 'Elegir una hora',
   bookCalendarBody: '30 minutos por Google Meet, en inglés o en francés. La invitación llega por email.',
   emailAltLabel: 'O escribe a',
-  email: 'hola@traviosoft.com',
+  email: 'contact@traviosoft.com',
   faq: [
     {
       q: '¿Hay prueba gratuita?',
@@ -239,7 +239,7 @@ export const faqPage: SiteContent['faqPage'] = {
   metaDescription:
     'Qué hace Traviosoft, cuánto cuesta, dónde se alojan tus datos y cómo es el paso desde Excel.',
   title: 'Preguntas frecuentes',
-  lead: 'Si tu pregunta no está aquí, escribe a hola@traviosoft.com.',
+  lead: 'Si tu pregunta no está aquí, escribe a contact@traviosoft.com.',
   groups: [
     {
       title: 'Producto',
@@ -358,6 +358,6 @@ export const resources: SiteContent['resources'] = {
   glossaryTitle: 'Glosario',
   glossaryMetaTitle: 'Glosario de términos de viajes a medida',
   glossaryMeta:
-    'Definiciones claras de los términos que usan las agencias de viajes a medida y las DMC: tarifa neta, comisión, hoja de servicio, rooming list, señal y más.',
+    'Definiciones claras de los términos que usan las agencias de viajes a medida y las DMC: tarifa neta, comisión, hoja de servicio, rooming list, anticipo y más.',
   glossaryLead: 'Las palabras que usas a diario y las que usa el software, en una línea cada una.'
 };

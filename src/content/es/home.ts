@@ -2,7 +2,7 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Software para agencias de viajes a medida y DMC',
+  metaTitle: 'Traviosoft · Software para agencias de viajes a medida y DMC',
   metaDescription:
     `Solicitudes, presupuestos con tu margen, reservas, itinerarios, cobros y facturas en un solo sitio, para agencias de viajes a medida y DMC.`,
   title: 'Software para agencias de viajes a medida y DMC',
@@ -58,7 +58,7 @@ export const home: SiteContent['home'] = {
     {"rec": "Andalucía · 2 viajeros", "title": "La solicitud", "body": "Llega a la lista de solicitudes, con cuánto tiempo lleva esperando y el siguiente paso.", "go": "Ver las solicitudes", "job": "sell#requests"},
     {"rec": "Margen {margin} EUR", "title": "El presupuesto", "body": "Cada línea parte del coste del proveedor. Ves tu margen en el viaje antes de enviar el presupuesto.", "go": "Ver los presupuestos", "job": "sell#quotes"},
     {"rec": "Hotel en Sevilla: confirmado", "title": "Las reservas", "body": "Cuando el cliente acepta, cada proveedor recibe su solicitud de reserva, y su respuesta queda guardada con el viaje.", "go": "Ver las reservas", "job": "book#order"},
-    {"rec": "Señal {deposit} EUR: pagada", "title": "Los pagos", "body": "Los vencimientos salen del presupuesto aceptado. El cliente paga desde el enlace del correo.", "go": "Ver los pagos", "job": "get-paid#schedule"},
+    {"rec": "Anticipo {deposit} EUR: pagado", "title": "Los pagos", "body": "Los vencimientos salen del presupuesto aceptado. El cliente paga desde el enlace del correo.", "go": "Ver los pagos", "job": "get-paid#schedule"},
     {"rec": "Factura final: {total} EUR", "title": "La factura", "body": "Sale del presupuesto aceptado, con los mismos importes.", "go": "Ver las facturas", "job": "get-paid#invoices"}
   ],
   sitTitle: "Según su forma de trabajar",
@@ -110,7 +110,7 @@ export const home: SiteContent['home'] = {
     { i: 'sheet', t: 'Tarifas_2026_FINAL_v3.xlsx' },
     { i: 'doc', t: 'Presupuesto Olabarri.docx' },
     { i: 'chat', t: 'WhatsApp: "¿ha confirmado el hotel?"' },
-    { i: 'bank', t: '¿Señal? mirar el banco' },
+    { i: 'bank', t: '¿Anticipo? mirar el banco' },
     { i: 'book', t: 'Números de factura en una libreta' },
     { i: 'mail', t: '42 emails sin leer' },
     { i: 'sheet', t: 'Rooming_list_Müller (2).xlsx' },
@@ -140,5 +140,47 @@ export const home: SiteContent['home'] = {
     { k: 'Para', v: 'Agencias a medida y DMC' },
     { k: 'Datos', v: 'Un espacio privado por agencia, alojado en la UE' },
     { k: 'Idiomas', v: 'Documentos en español, catalán, inglés, francés e italiano' }
-  ]
+  ],
+  fan: {
+      "title": "Propuestas de viaje con los colores de cada marca",
+      "lead": "Cada viaje pertenece a una de tus marcas, y su propuesta lleva el logo y los colores de esa marca.",
+      "aria": "Cinco propuestas de viaje de una agencia, cada una con los colores de su marca",
+      "cards": [
+          {
+              "brand": "Expediciones",
+              "trip": "Patagonia, 14 días",
+              "who": "Familia Ellis",
+              "dates": "Del 6 al 19 de diciembre de 2027",
+              "total": 14200
+          },
+          {
+              "brand": "Familias",
+              "trip": "Marrakech y el Atlas, 6 días",
+              "who": "Familia Olabarri",
+              "dates": "Del 12 al 17 de abril de 2027",
+              "total": 4380
+          },
+          {
+              "brand": "",
+              "trip": "Andalucía, 8 días",
+              "who": "Iris y Noah",
+              "dates": "Del 3 al 10 de mayo de 2027",
+              "total": 2660
+          },
+          {
+              "brand": "Lunas de miel",
+              "trip": "Costa Amalfitana, 7 días",
+              "who": "Clara y James",
+              "dates": "Del 5 al 11 de junio de 2027",
+              "total": 5940
+          },
+          {
+              "brand": "Grupos",
+              "trip": "Kioto y Tokio, 12 días",
+              "who": "Grupo Müller, 14 viajeros",
+              "dates": "Del 2 al 13 de octubre de 2027",
+              "total": 38600
+          }
+      ]
+  }
 };

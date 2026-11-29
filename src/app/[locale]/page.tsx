@@ -8,6 +8,7 @@ import { Link } from '@/i18n/navigation';
 import { getContent } from '@/content';
 import { buildMetadata } from '@/lib/seo';
 import { HeroTrip } from '@/components/site/hero-trip';
+import { BrandFan } from '@/components/site/brand-fan';
 import { PRICES } from '@/content/prices';
 
 type Props = { params: Promise<{ locale: string }> };
@@ -104,6 +105,11 @@ export default async function HomePage({ params }: Props) {
             </div>
           </div>
           <p className="setup-line" data-reveal>{h.setupLine} <Link href="/switch" className="arrow" style={{ color: 'var(--green)' }}><span className="arr-t">{c.footer.switching}</span><span className="arr" aria-hidden="true">→</span></Link></p>
+        </div>
+      </section>
+      <section className="band home-band fan-band">
+        <div className="wrap">
+          <BrandFan d={h.fan} agency={h.proposal.agency} kind={h.proposal.kind} locale={loc} cta={c.nav.demo} />
         </div>
       </section>
       <section className="band home-band">

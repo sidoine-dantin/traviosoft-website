@@ -7,7 +7,7 @@ export const siteName = 'Traviosoft';
 
 /** Date the site's pages last changed, for the sitemap. Bump it when page copy changes,
  *  so search engines can trust the dates (a new date on every build teaches them to ignore it). */
-export const SITE_UPDATED = '2026-11-27';
+export const SITE_UPDATED = '2026-11-29';
 
 /** Stable ids that tie the schema.org blocks of every page together. */
 export const ORG_ID = `${baseUrl}/#organization`;
@@ -15,7 +15,23 @@ export const SITE_ID = `${baseUrl}/#website`;
 export const SOFTWARE_ID = `${baseUrl}/#software`;
 
 /** Traviosoft's own public profiles, for the Organization schema (sameAs). Add each one once it is live. */
-export const PROFILES = ['https://www.linkedin.com/company/traviosoft'];
+export const PROFILES = [
+  'https://www.linkedin.com/company/traviosoft',
+  'https://www.facebook.com/profile.php?id=61596856733846',
+  'https://www.instagram.com/traviosoft/',
+  'https://www.youtube.com/@Traviosoft'
+];
+
+/** The same profiles as visible links in the footer, in this order. */
+export const SOCIAL_LINKS = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/traviosoft' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@Traviosoft' },
+  { label: 'Instagram', href: 'https://www.instagram.com/traviosoft/' },
+  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61596856733846' }
+];
+
+/** Other spellings people type for the brand, so search engines read them as the same name. */
+export const BRAND_ALT_NAMES = ['traviosoft.com', 'Travio Soft'];
 
 /** Pages that exist in every locale, with the same path. */
 export const pagePaths = [

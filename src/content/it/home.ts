@@ -2,7 +2,7 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Gestionale per agenzie di viaggio su misura e DMC',
+  metaTitle: 'Traviosoft · Gestionale per agenzie di viaggio su misura e DMC',
   metaDescription:
     `Richieste, preventivi con i tuoi margini, prenotazioni, itinerari, pagamenti e fatture in un unico posto, per agenzie di viaggio su misura e DMC.`,
   title: 'Gestionale per agenzie di viaggio su misura e DMC',
@@ -140,5 +140,47 @@ export const home: SiteContent['home'] = {
     { k: 'Per', v: 'Agenzie su misura e DMC' },
     { k: 'Dati', v: 'Uno spazio privato per agenzia, ospitato nell’UE' },
     { k: 'Lingue', v: 'Documenti in spagnolo, catalano, inglese, francese e italiano' }
-  ]
+  ],
+  fan: {
+      "title": "Proposte di viaggio con i colori di ogni marchio",
+      "lead": "Ogni viaggio appartiene a uno dei tuoi marchi, e la sua proposta porta il logo e i colori di quel marchio.",
+      "aria": "Cinque proposte di viaggio di un’agenzia, ognuna con i colori del suo marchio",
+      "cards": [
+          {
+              "brand": "Spedizioni",
+              "trip": "Patagonia, 14 giorni",
+              "who": "Famiglia Ellis",
+              "dates": "Dal 6 al 19 dicembre 2027",
+              "total": 14200
+          },
+          {
+              "brand": "Famiglie",
+              "trip": "Marrakech e l’Atlante, 6 giorni",
+              "who": "Famiglia Olabarri",
+              "dates": "Dal 12 al 17 aprile 2027",
+              "total": 4380
+          },
+          {
+              "brand": "",
+              "trip": "Andalusia, 8 giorni",
+              "who": "Iris e Noah",
+              "dates": "Dal 3 al 10 maggio 2027",
+              "total": 2660
+          },
+          {
+              "brand": "Viaggi di nozze",
+              "trip": "Costiera Amalfitana, 7 giorni",
+              "who": "Clara e James",
+              "dates": "Dal 5 all’11 giugno 2027",
+              "total": 5940
+          },
+          {
+              "brand": "Gruppi",
+              "trip": "Kyoto e Tokyo, 12 giorni",
+              "who": "Gruppo Müller, 14 viaggiatori",
+              "dates": "Dal 2 al 13 ottobre 2027",
+              "total": 38600
+          }
+      ]
+  }
 };

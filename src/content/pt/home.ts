@@ -2,7 +2,7 @@ import type { SiteContent } from '../types';
 import { PRICES } from '../prices';
 
 export const home: SiteContent['home'] = {
-  metaTitle: 'Software de gestão para agências de viagens à medida e DMC',
+  metaTitle: 'Traviosoft · Software de gestão para agências de viagens à medida e DMC',
   metaDescription:
     `Pedidos, orçamentos com as suas margens, reservas, itinerários, pagamentos e faturas num só lugar, para agências de viagens à medida e DMC.`,
   title: 'Software de gestão para agências de viagens à medida e DMC',
@@ -140,5 +140,47 @@ export const home: SiteContent['home'] = {
     { k: 'Para', v: 'Agências à medida e DMC' },
     { k: 'Dados', v: 'Um espaço privado por agência, alojado na UE' },
     { k: 'Línguas', v: 'Documentos em espanhol, catalão, inglês, francês e italiano' }
-  ]
+  ],
+  fan: {
+      "title": "Propostas de viagem com as cores de cada marca",
+      "lead": "Cada viagem pertence a uma das suas marcas, e a sua proposta tem o logótipo e as cores dessa marca.",
+      "aria": "Cinco propostas de viagem de uma agência, cada uma com as cores da sua marca",
+      "cards": [
+          {
+              "brand": "Expedições",
+              "trip": "Patagónia, 14 dias",
+              "who": "Família Ellis",
+              "dates": "De 6 a 19 de dezembro de 2027",
+              "total": 14200
+          },
+          {
+              "brand": "Famílias",
+              "trip": "Marraquexe e o Atlas, 6 dias",
+              "who": "Família Olabarri",
+              "dates": "De 12 a 17 de abril de 2027",
+              "total": 4380
+          },
+          {
+              "brand": "",
+              "trip": "Andaluzia, 8 dias",
+              "who": "Iris e Noah",
+              "dates": "De 3 a 10 de maio de 2027",
+              "total": 2660
+          },
+          {
+              "brand": "Luas de mel",
+              "trip": "Costa Amalfitana, 7 dias",
+              "who": "Clara e James",
+              "dates": "De 5 a 11 de junho de 2027",
+              "total": 5940
+          },
+          {
+              "brand": "Grupos",
+              "trip": "Quioto e Tóquio, 12 dias",
+              "who": "Grupo Müller, 14 viajantes",
+              "dates": "De 2 a 13 de outubro de 2027",
+              "total": 38600
+          }
+      ]
+  }
 };

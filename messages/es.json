@@ -38,7 +38,7 @@
       "item1_title": "Presupuestos que llevan horas",
       "item1_text": "Cada presupuesto se reconstruye desde cero en Excel o Word, los márgenes se recalculan a mano, y el resultado final no siempre tiene el aspecto profesional que querrías enviar al cliente.",
       "item2_title": "El seguimiento de pagos a ojo",
-      "item2_text": "¿Quién ha pagado la señal? ¿Quién falta por pagar el resto antes de la salida? Sin una herramienta dedicada, este seguimiento vive en una hoja de cálculo o en tu memoria, con el riesgo de olvidar un recordatorio.",
+      "item2_text": "¿Quién ha pagado el anticipo? ¿Quién falta por pagar el resto antes de la salida? Sin una herramienta dedicada, este seguimiento vive en una hoja de cálculo o en tu memoria, con el riesgo de olvidar un recordatorio.",
       "item3_title": "Coordinación de proveedores dispersa entre correos y mensajes",
       "item3_text": "Guías, hoteles, transportistas: cada dato importante (contacto, documento, idioma, tarifa) está disperso en hilos de conversación y archivos adjuntos."
     },
@@ -160,7 +160,7 @@
         "title": "Sabe siempre quién te debe todavía",
         "benefit": "Una vista clara de quién ha pagado, quién no, y qué debes a tus proveedores.",
         "points": [
-          "Ves de un vistazo quién ha pagado la señal y a quién le falta el resto antes de la salida",
+          "Ves de un vistazo quién ha pagado el anticipo y a quién le falta el resto antes de la salida",
           "Divides un viaje en plazos con sus fechas, y asocias un enlace de pago a cada uno",
           "Sigues tus facturas de clientes y proveedores con estados claros, en el mismo sitio"
         ],
@@ -585,7 +585,7 @@
           "heading": "Qué recogemos",
           "body": [
             "Tu cuenta: tu nombre, tu correo electrónico profesional, tu función, la agencia a la que perteneces y tus ajustes. Tu contraseña se guarda solo cifrada.",
-            "Registros de seguridad: cuando inicias sesión y usas la aplicación, registramos la fecha y la hora, tu dirección IP y tu navegador, para proteger tu cuenta y revisar usos indebidos.",
+            "Registros de seguridad: cuando inicias sesión y usas la aplicación, registramos la fecha y la hora, tu dirección IP y tu navegador, para proteger tu cuenta y revisar usos indebidos. Cuando inicias sesión desde un navegador nuevo, deducimos de tu dirección IP un lugar aproximado (ciudad y país). Ese lugar aparece en el correo que te avisa, para que reconozcas fácilmente un inicio de sesión que no es tuyo.",
             "Uso de la aplicación: si tu agencia lo deja activado, registramos qué pantallas y funciones se usan. Todos los textos y valores de la pantalla se ocultan: vemos clics y páginas, nunca los datos de tu agencia. Cuando algo falla, también recibimos un informe técnico de error.",
             "Tus mensajes: lo que escribes a nuestro soporte y las sugerencias que nos envías.",
             "El asistente de IA: cuando lo usas, tu pregunta, el historial de la conversación y los datos de la agencia que el asistente consulta para responder se envían al proveedor de IA que eligió tu agencia. Guardamos un registro de cada acción del asistente, sin las claves de acceso, los tokens ni los números de tarjeta."
@@ -616,7 +616,7 @@
           "heading": "Cuánto tiempo los guardamos",
           "body": [
             "Tu cuenta se guarda mientras exista en el espacio de tu agencia. Al terminar el contrato de la agencia, se elimina con el espacio, una vez acabado el periodo de recuperación de datos.",
-            "Los registros de seguridad se guardan 13 meses, los datos de uso un año y los informes de error 90 días. El registro de las acciones del asistente de IA se guarda 90 días. Los mensajes de soporte se guardan tres años después de nuestro último intercambio, y las facturas diez años, como exige la ley contable francesa."
+            "Los registros de seguridad se guardan como máximo mientras exista el espacio de tu agencia, los datos de uso un año y los informes de error 90 días como máximo. El registro de las acciones del asistente de IA se guarda 90 días. Los mensajes de soporte se guardan tres años después de nuestro último intercambio, y las facturas diez años, como exige la ley contable francesa."
           ]
         },
         {
@@ -634,7 +634,7 @@
       ]
     },
     "subprocessors": {
-      "intro": "Estas son las empresas que tratan datos personales por nuestra cuenta cuando una agencia usa la aplicación Traviosoft. Tenemos con cada una un acuerdo de tratamiento de datos conforme al artículo 28 del RGPD. Avisamos a nuestros clientes por correo al menos 30 días antes de añadir o sustituir una.",
+      "intro": "Estas son las empresas que tratan datos personales por nuestra cuenta cuando una agencia usa la aplicación Traviosoft. Avisamos a nuestros clientes por correo, en la dirección indicada en su hoja de pedido, al menos 15 días antes de añadir o sustituir una.",
       "sections": [
         {
           "heading": "Alojamiento y almacenamiento",
@@ -659,6 +659,7 @@
           "heading": "Traducción y direcciones",
           "body": [
             "DeepL SE (Alemania): traducción de textos cuando un usuario lo pide.",
+            "KEPTAGO LTD, con el nombre Geoapify (Chipre), datos tratados en la Unión Europea: sugerencias de direcciones mientras se escribe una dirección, y lugar aproximado (ciudad y país) de un inicio de sesión desde un navegador nuevo, deducido de la dirección IP. Recibe solo el texto escrito o la dirección IP, nunca un nombre ni una dirección de correo electrónico.",
             "komoot GmbH (Alemania): sugerencias de direcciones mientras se escribe una dirección. Recibe solo el texto escrito."
           ]
         },

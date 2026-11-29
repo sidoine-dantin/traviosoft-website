@@ -163,6 +163,8 @@ export type Article = {
   /** one line for resource cards */
   card: string;
   blocks: ArticleBlock[];
+  /** keys of articles in the same language to link at the end of this one */
+  related?: string[];
 };
 
 export type ExampleTripId = 'andalucia' | 'group' | 'safari';
@@ -276,7 +278,7 @@ export type SiteContent = {
   };
   common: {
     premium: string; next: string; onThisPage: string; pauseVideo: string; playVideo: string; updated: string; readMore: string;
-    faqTitle: string; backToResources: string; allResources: string; perMonth: string;
+    faqTitle: string; readNext: string; backToResources: string; allResources: string; perMonth: string;
     /** the AI line under some topics, and the demo line in the last band of the product pages */
     aiAsk: string; aiSee: string; demoLine: string;
     notFound: { title: string; body: string };
@@ -297,6 +299,8 @@ export type SiteContent = {
     baTitle: string; beforeTitle: string; beforeScraps: { i: ScrapIcon; t: string }[]; afterTitle: string; afterBody: string;
     priceTitle: string; priceBody: string; priceImport: string; priceFree: string; priceFreeNote: string; extraUserLine: string; coin1: string; coin2: string; coinUsers: string; priceNote: string; priceLink: string;
     facts: { k: string; v: string }[];
+    /** The stacked-card showcase (BrandFan), between "Before and after" and Pricing. */
+    fan: BrandFanText;
   };
   jobs: Record<JobSlug, JobPage>;
   ai: AiText;
@@ -345,4 +349,10 @@ export type SiteContent = {
   };
   articles: Article[];
   glossary: GlossaryTerm[];
+};
+
+/** The stacked-card showcase on the home (BrandFan): one travel proposal card per brand of the agency. brand is empty for the main brand. */
+export type BrandFanText = {
+  title: string; lead: string; aria: string;
+  cards: { brand: string; trip: string; who: string; dates: string; total: number }[];
 };

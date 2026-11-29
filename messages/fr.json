@@ -585,7 +585,7 @@
           "heading": "Ce que nous collectons",
           "body": [
             "Votre compte : votre nom, votre adresse électronique professionnelle, votre rôle, l'agence à laquelle vous appartenez et vos réglages. Votre mot de passe est conservé uniquement sous forme chiffrée.",
-            "Les journaux de sécurité : quand vous vous connectez et utilisez l'application, nous enregistrons la date et l'heure, votre adresse IP et votre navigateur, pour protéger votre compte et examiner les usages abusifs.",
+            "Les journaux de sécurité : quand vous vous connectez et utilisez l'application, nous enregistrons la date et l'heure, votre adresse IP et votre navigateur, pour protéger votre compte et examiner les usages abusifs. Quand vous vous connectez depuis un nouveau navigateur, nous déduisons de votre adresse IP un lieu approximatif (ville et pays). Ce lieu figure dans le courriel qui vous prévient, pour que vous reconnaissiez facilement une connexion qui n'est pas la vôtre.",
             "L'usage de l'application : si votre agence le laisse activé, nous enregistrons les écrans et fonctions utilisés. Tous les textes et valeurs à l'écran sont masqués : nous voyons les clics et les pages, jamais les données de votre agence. En cas d'erreur, nous recevons aussi un rapport technique.",
             "Vos messages : ce que vous écrivez à notre assistance et les suggestions que vous nous envoyez.",
             "L'assistant IA : quand vous l'utilisez, votre question, l'historique de la conversation et les données de l'agence que l'assistant consulte pour répondre sont envoyés au fournisseur d'IA choisi par votre agence. Nous gardons une trace de chaque action de l'assistant, sans les clés d'accès, jetons et numéros de carte."
@@ -616,7 +616,7 @@
           "heading": "Durée de conservation",
           "body": [
             "Votre compte est conservé tant qu'il existe dans l'espace de votre agence. À la fin du contrat de l'agence, il est supprimé avec l'espace, une fois la période de récupération des données terminée.",
-            "Les journaux de sécurité sont conservés 13 mois, les données d'usage un an et les rapports d'erreur 90 jours. La trace des actions de l'assistant IA est conservée 90 jours. Les messages d'assistance sont conservés trois ans après notre dernier échange, et les factures dix ans, comme le prévoit le droit comptable français."
+            "Les journaux de sécurité sont conservés au plus tant que l'espace de votre agence existe, les données d'usage un an et les rapports d'erreur 90 jours au plus. La trace des actions de l'assistant IA est conservée 90 jours. Les messages d'assistance sont conservés trois ans après notre dernier échange, et les factures dix ans, comme le prévoit le droit comptable français."
           ]
         },
         {
@@ -634,7 +634,7 @@
       ]
     },
     "subprocessors": {
-      "intro": "Voici les entreprises qui traitent des données personnelles pour nous quand une agence utilise l'application Traviosoft. Nous avons conclu avec chacune un accord de traitement des données conforme à l'article 28 du RGPD. Nous prévenons nos clients par courriel au moins 30 jours avant d'en ajouter ou d'en remplacer une.",
+      "intro": "Voici les entreprises qui traitent des données personnelles pour nous quand une agence utilise l'application Traviosoft. Nous prévenons nos clients par courriel, à l'adresse indiquée dans leur bon de commande, au moins 15 jours avant d'en ajouter ou d'en remplacer une.",
       "sections": [
         {
           "heading": "Hébergement et stockage",
@@ -659,6 +659,7 @@
           "heading": "Traduction et adresses",
           "body": [
             "DeepL SE (Allemagne) : traduction de textes à la demande d'un utilisateur.",
+            "KEPTAGO LTD, sous le nom Geoapify (Chypre), données traitées dans l'Union européenne : suggestions d'adresses pendant la saisie, et lieu approximatif (ville et pays) d'une connexion depuis un nouveau navigateur, déduit de l'adresse IP. Il reçoit uniquement le texte saisi ou l'adresse IP, jamais un nom ni une adresse électronique.",
             "komoot GmbH (Allemagne) : suggestions d'adresses pendant la saisie. Il reçoit uniquement le texte saisi."
           ]
         },

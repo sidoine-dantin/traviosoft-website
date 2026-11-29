@@ -585,7 +585,7 @@
           "heading": "O que recolhemos",
           "body": [
             "A sua conta: o seu nome, o seu endereço de email profissional, a sua função, a agência a que pertence e as suas definições. A sua palavra-passe é guardada apenas de forma cifrada.",
-            "Registos de segurança: quando inicia sessão e utiliza a aplicação, registamos a data e a hora, o seu endereço IP e o seu navegador, para proteger a sua conta e analisar utilizações indevidas.",
+            "Registos de segurança: quando inicia sessão e utiliza a aplicação, registamos a data e a hora, o seu endereço IP e o seu navegador, para proteger a sua conta e analisar utilizações indevidas. Quando inicia sessão a partir de um novo navegador, deduzimos do seu endereço IP um local aproximado (cidade e país). Esse local aparece no email que o avisa, para que reconheça facilmente um início de sessão que não é seu.",
             "Utilização da aplicação: se a sua agência o deixar ativo, registamos que ecrãs e funções são utilizados. Todos os textos e valores no ecrã são ocultados: vemos cliques e páginas, nunca os dados da sua agência. Quando algo falha, recebemos também um relatório técnico de erro.",
             "As suas mensagens: o que escreve ao nosso suporte e as sugestões que nos envia.",
             "O assistente de IA: quando o utiliza, a sua pergunta, o histórico da conversa e os dados da agência que o assistente consulta para responder são enviados ao fornecedor de IA escolhido pela sua agência. Guardamos um registo de cada ação do assistente, sem chaves de acesso, tokens e números de cartão."
@@ -616,7 +616,7 @@
           "heading": "Durante quanto tempo os guardamos",
           "body": [
             "A sua conta é guardada enquanto existir no espaço da sua agência. No fim do contrato da agência, é apagada com o espaço, terminado o período de recuperação dos dados.",
-            "Os registos de segurança são guardados 13 meses, os dados de utilização um ano e os relatórios de erro 90 dias. O registo das ações do assistente de IA é guardado 90 dias. As mensagens de suporte são guardadas três anos após a nossa última troca, e as faturas dez anos, como exige a lei contabilística francesa."
+            "Os registos de segurança são guardados no máximo enquanto existir o espaço da sua agência, os dados de utilização um ano e os relatórios de erro 90 dias no máximo. O registo das ações do assistente de IA é guardado 90 dias. As mensagens de suporte são guardadas três anos após a nossa última troca, e as faturas dez anos, como exige a lei contabilística francesa."
           ]
         },
         {
@@ -634,7 +634,7 @@
       ]
     },
     "subprocessors": {
-      "intro": "Estas são as empresas que tratam dados pessoais por nossa conta quando uma agência utiliza a aplicação Traviosoft. Temos com cada uma um acordo de tratamento de dados nos termos do artigo 28.º do RGPD. Avisamos os nossos clientes por email pelo menos 30 dias antes de acrescentar ou substituir uma.",
+      "intro": "Estas são as empresas que tratam dados pessoais por nossa conta quando uma agência utiliza a aplicação Traviosoft. Avisamos os nossos clientes por email, no endereço indicado na sua nota de encomenda, pelo menos 15 dias antes de acrescentar ou substituir uma.",
       "sections": [
         {
           "heading": "Alojamento e armazenamento",
@@ -659,6 +659,7 @@
           "heading": "Tradução e moradas",
           "body": [
             "DeepL SE (Alemanha): tradução de textos a pedido de um utilizador.",
+            "KEPTAGO LTD, com o nome Geoapify (Chipre), dados tratados na União Europeia: sugestões de moradas durante a escrita, e local aproximado (cidade e país) de um início de sessão a partir de um novo navegador, deduzido do endereço IP. Recebe apenas o texto escrito ou o endereço IP, nunca um nome nem um endereço de email.",
             "komoot GmbH (Alemanha): sugestões de moradas durante a escrita. Recebe apenas o texto escrito."
           ]
         },

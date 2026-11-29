@@ -4,6 +4,7 @@ import { JOB_ORDER, type SiteContent } from '@/content/types';
 import { CookieSettingsLink } from '@/components/site/consent';
 import { Parallax } from '@/components/site/parallax';
 import { RouteTraveller } from '@/components/site/route-traveller';
+import { SOCIAL_LINKS } from '@/lib/seo';
 
 export default function Footer({ c }: { c: SiteContent }) {
   const f = c.footer;
@@ -29,6 +30,10 @@ export default function Footer({ c }: { c: SiteContent }) {
           <div className="foot-brand">
             <Logo color="var(--cream)" />
             <p style={{ marginTop: 16, maxWidth: '34ch', opacity: 0.85 }}>{f.tagline}</p>
+            {/* Our own company profiles, linked both ways so search engines tie them to this site. */}
+            <ul className="foot-social">
+              {SOCIAL_LINKS.map(l => <li key={l.label}><a href={l.href} rel="me noopener" target="_blank">{l.label}</a></li>)}
+            </ul>
           </div>
           <div>
             <h4>{f.product}</h4>

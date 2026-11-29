@@ -193,7 +193,7 @@ const getPaid: JobPage = {
   slug: 'get-paid',
   metaTitle: 'Cobrar y facturar: pagos, facturas, panel',
   metaDescription:
-    'Señal y liquidación en el presupuesto, enlaces de pago en el email, facturas y rectificativas con las mismas cifras, y un panel con ventas, cobros y pagos.',
+    'Anticipo y saldo en el presupuesto, enlaces de pago en el email, facturas y rectificativas con las mismas cifras, y un panel con ventas, cobros y pagos.',
   name: 'Cobrar',
   menuLine: 'Cobros, facturas y tus cifras',
   step: '3 de 4',
@@ -205,11 +205,11 @@ const getPaid: JobPage = {
     {
       id: 'schedule',
       kicker: 'Calendario de pagos',
-      title: 'Señal y liquidación con vencimientos',
-      lead: 'Cada presupuesto tiene sus pagos planificados: normalmente una señal y una liquidación, cada una con su fecha de vencimiento.',
+      title: 'Anticipo y saldo con vencimientos',
+      lead: 'Cada presupuesto tiene sus pagos planificados: normalmente un anticipo y un saldo, cada uno con su fecha de vencimiento.',
       visual: 'schedule',
       features: [
-        { title: 'Señal y liquidación', body: ['Un porcentaje o un importe para cada pago, con su fecha de vencimiento. Tu calendario de pagos habitual se aplica con un clic.'] },
+        { title: 'Anticipo y saldo', body: ['Un porcentaje o un importe para cada pago, con su fecha de vencimiento. Tu calendario de pagos habitual se aplica con un clic.'] },
         { title: 'Lo que vence esta semana', body: ['Una sola lista muestra todos los pagos de clientes que vencen o ya han vencido, en todos tus viajes.'] },
         { title: 'Recordatorios de pago', body: ['Traviosoft puede escribir al cliente antes y después de un vencimiento, en su idioma y con tus palabras.'], premium: true }
       ]
@@ -230,10 +230,10 @@ const getPaid: JobPage = {
       id: 'invoices',
       kicker: 'Facturas',
       title: 'Facturas desde el viaje',
-      lead: 'Las facturas de señal y final se hacen a partir del presupuesto aceptado, con sus importes y los datos del cliente.',
+      lead: 'Las facturas de anticipo y final se hacen a partir del presupuesto aceptado, con sus importes y los datos del cliente.',
       visual: 'invoices',
       features: [
-        { title: 'Facturas de señal y final', body: ['Un clic crea la factura de una señal recibida y, más adelante, la factura final, que descuenta la señal.'] },
+        { title: 'Facturas de anticipo y final', body: ['Un clic crea la factura de un anticipo recibido y, más adelante, la factura final, que descuenta el anticipo.'] },
         { title: 'Facturas rectificativas', body: ['Cuando un viaje se cancela o se modifica, una factura rectificativa anula la factura original y queda vinculada a ella.'] },
         { title: 'Listo para tu gestoría', body: ['A final de mes, exporta un resumen en Excel o un archivo zip con todas las facturas en PDF.'] }
       ]
