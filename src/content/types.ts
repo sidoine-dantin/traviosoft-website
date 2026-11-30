@@ -323,8 +323,11 @@ export type SiteContent = {
     bookTitle: string; bookBody: string; emailLabel: string; email: string;
     /** shown once the Cal.com link (CAL_LINK) is set */
     bookCta: string; bookCalendarBody: string; emailAltLabel: string;
+    /** the line under the booking card that leads to the tour page (shown once the tour video is ready) */
+    tourLine: string; tourLink: string;
     faq: Faq[];
   };
+  tour: TourText;
   switching: {
     metaTitle: string; metaDescription: string;
     title: string; lead: string;
@@ -355,4 +358,25 @@ export type SiteContent = {
 export type BrandFanText = {
   title: string; lead: string; aria: string;
   cards: { brand: string; trip: string; who: string; dates: string; total: number }[];
+};
+
+/** The tour page: a short form, then the overview video. */
+export type TourText = {
+  metaTitle: string; metaDescription: string;
+  title: string; lead: string;
+  /** what the video shows, in order */
+  showsTitle: string; shows: string[];
+  formTitle: string;
+  firstName: string; lastName: string; email: string; workEmailError: string;
+  jobTitle: string; company: string; companyType: string; choose: string;
+  /** company types; `v` is the value stored with the contact */
+  types: { v: string; label: string }[];
+  phone: string; optional: string; phoneHint: string;
+  /** unticked box: one email a month */
+  monthly: string;
+  /** {privacy} is replaced by a link labelled privacyLink */
+  privacyLine: string; privacyLink: string;
+  submit: string; sending: string; requiredError: string; sendError: string;
+  doneTitle: string; doneBody: string; demoCta: string;
+  videoLabel: string;
 };

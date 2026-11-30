@@ -925,3 +925,29 @@ html.motion .facts.in > div { opacity: 1; translate: 0 0; }
 /* the cards open from one pile, the middle one first */
 html.motion .bfan .bf-slot { transform: translate(calc((2 - var(--i)) * 19.5cqw), 3cqw) rotate(0deg); transition: transform 450ms var(--ease-enter); transition-delay: calc(var(--i) * 35ms); }
 html.motion .bfan.in .bf-slot { transform: translateY(var(--y)) rotate(var(--r)); }
+
+/* Tour page: the form, then the overview video in its place */
+.tour-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.tour-form { display: grid; gap: 18px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 3vw, 32px); }
+.tour-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.tour-field { display: grid; gap: 8px; }
+.tour-field input, .tour-field select { font: inherit; font-size: 16px; color: var(--ink); background: var(--white); border: 1px solid #C9CFCB; border-radius: 12px; min-height: 48px; padding: 10px 14px; width: 100%; }
+.tour-field select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235E6661' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-position: right 16px center; background-size: 12px 8px; background-repeat: no-repeat; padding-right: 40px; }
+.tour-field input:focus-visible, .tour-field select:focus-visible, .tour-check input:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; border-color: var(--green); }
+.tour-field [aria-invalid] { border-color: #A3341F; }
+.tour-hint { font-size: 14px; line-height: 1.45; }
+.tour-err { color: #A3341F; font-size: 14px; font-weight: 600; }
+.tour-check { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer; }
+.tour-check input { width: 22px; height: 22px; margin-top: 1px; flex-shrink: 0; accent-color: var(--green); }
+.tour-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.tour-form .lbl, .tour-form .btn { text-box-trim: trim-both; text-box-edge: cap alphabetic; }
+.tour-form .btn[disabled] { opacity: .7; cursor: progress; }
+.tour-shows ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
+.tour-shows li { background: var(--tint); border-radius: 12px; padding: 14px 18px; font-size: 17px; }
+.tour-done { display: grid; gap: 20px; max-width: 1080px; }
+.tour-video { width: 100%; aspect-ratio: 16 / 9; background: var(--green); border-radius: 12px; }
+.tour-line { margin-top: 20px; }
+@media (max-width: 760px) {
+  .tour-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) { .tour-row { grid-template-columns: minmax(0, 1fr); } }

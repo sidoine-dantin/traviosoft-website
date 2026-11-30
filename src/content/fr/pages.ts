@@ -153,6 +153,8 @@ export const demo: SiteContent['demo'] = {
   bookCta: 'Choisir un créneau',
   bookCalendarBody: '30 minutes sur Google Meet, en français ou en anglais. L’invitation arrive par e-mail.',
   emailAltLabel: 'Ou écrivez à',
+  tourLine: 'Vous préférez regarder d’abord ? La visite de 3 minutes suit un voyage d’exemple, de la demande à la facture.',
+  tourLink: 'Voir la visite',
   email: 'contact@traviosoft.com',
   faq: [
     {

@@ -4,6 +4,8 @@ import { getContent } from '@/content';
 import { buildMetadata } from '@/lib/seo';
 import { FaqList, FaqSchema } from '@/components/site/faq';
 import { BookDemo } from '@/components/site/book-demo';
+import { Link } from '@/i18n/navigation';
+import { TOUR_READY } from '@/lib/tour';
 
 /** Cal.com event ("user/event"), opened over the page. Empty: booking by email. */
 // One Cal.com event per language: each event's "Interface language" is set to that language in Cal.com,
@@ -58,6 +60,9 @@ export default async function DemoPage({ params }: Props) {
             <p style={{ marginTop: CAL_LINK ? 16 : 8 }}><span className="lbl" style={{ opacity: 0.75 }}>{CAL_LINK ? d.emailAltLabel : d.emailLabel}</span><br />
               <a href={`mailto:${d.email}`} style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: CAL_LINK ? 19 : 24, fontWeight: 700, color: 'var(--cream)', overflowWrap: 'anywhere' }}>{d.email}</a></p>
           </div>
+          {TOUR_READY && (
+            <p className="tour-line">{d.tourLine} <Link href="/tour" style={{ fontWeight: 650 }}>{d.tourLink}</Link></p>
+          )}
         </div>
       </section>
       <section className="on-cream2 band">

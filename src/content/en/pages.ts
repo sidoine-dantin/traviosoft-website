@@ -153,6 +153,8 @@ export const demo: SiteContent['demo'] = {
   bookCta: 'Choose a time',
   bookCalendarBody: '30 minutes on Google Meet, in English or French. The invitation arrives by email.',
   emailAltLabel: 'Or write to',
+  tourLine: 'Rather look first? The 3-minute tour follows one sample trip from request to invoice.',
+  tourLink: 'Watch the tour',
   email: 'contact@traviosoft.com',
   faq: [
     {
